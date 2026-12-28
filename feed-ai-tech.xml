@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+<channel>
+    <title>Global News Desk - AI & Tech</title>
+    <link>https://slametalbarkah.github.io/allnews/</link>
+    <description>Curated English news feed for AI & Tech.</description>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 28 Dec 2026 20:59:04 +0700</lastBuildDate>
+    <pubDate>Mon, 28 Dec 2026 20:59:04 +0700</pubDate>
+    
+            <item>
+                <title>Where The Next Yield Improvement Comes From: AI Across Materials And Fab Operations</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/where-the-next-yield-improvement-comes-from-ai-across-materials-a-2219.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/where-the-next-yield-improvement-comes-from-ai-across-materials-a-2219.html</guid>
+                <pubDate>Mon, 28 Dec 2026 20:45:00 +0700</pubDate>
+                <description>Jayashree Arunkumar is a Distinguished Member of Technical Staff, driving enterprise-scale AI adoption as part of the Technology Advisory. Industry observers note that in recent conversations with fab stakeholders—leaders and engineers involved in semiconductor fabrication—one qu...</description>
+            </item>
+            <item>
+                <title>Arabic-first AI tools: where English-first tools break, and what to use instead</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/arabic-first-ai-tools-where-english-first-tools-break-and-what-to-1299.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/arabic-first-ai-tools-where-english-first-tools-break-and-what-to-1299.html</guid>
+                <pubDate>Mon, 28 Dec 2026 20:41:29 +0700</pubDate>
+                <description>Industry observers note that most AI tools are built for English first, and Arabic is added afterwards as a translation layer. That is fine for a chat window. It falls apart the moment Arabic text has to keep its shape: copied out of a PDF, turned into subtitles, searched, OCR'd,...</description>
+            </item>
+            <item>
+                <title>Breaking: Claude Desktop Trojan: How to Check for umber-finch.bin (It Can Read Env Vars)</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/breaking-claude-desktop-trojan-how-to-check-for-umber-finchbin-it-1311.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/breaking-claude-desktop-trojan-how-to-check-for-umber-finchbin-it-1311.html</guid>
+                <pubDate>Mon, 28 Dec 2026 20:40:02 +0700</pubDate>
+                <description>Claude Desktop shipped with an encrypted device-fingerprinting program inside it that you couldn't read from the installer. The key wasn't in the app. It came from Anthropic's server after you logged in, and the result went back encrypted to a key only Anthropic holds. If you'd p...</description>
+            </item>
+            <item>
+                <title>Breaking: Why I stopped trusting AI to parse supplier PDF price lists blindly (and the 5-node n8n workflow I built instead)</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/breaking-why-i-stopped-trusting-ai-to-parse-supplier-pdf-price-li-1322.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/breaking-why-i-stopped-trusting-ai-to-parse-supplier-pdf-price-li-1322.html</guid>
+                <pubDate>Mon, 28 Dec 2026 20:38:27 +0700</pubDate>
+                <description>In a recent development, wholesale pricing tools, ERPs, and inventory sheets all expect clean .xlsx or .csv files. Yet suppliers still email monthly price updates as multi-page PDFs with missing SKUs, "Call for price" rows, and mixed number formats. Recent findings suggest that t...</description>
+            </item>
+            <item>
+                <title>LiteLoaderCC Verifies Umber Finch Removal From Claude Desktop</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/liteloadercc-verifies-umber-finch-removal-from-claude-desktop-1348.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/liteloadercc-verifies-umber-finch-removal-from-claude-desktop-1348.html</guid>
+                <pubDate>Mon, 28 Dec 2026 20:36:04 +0700</pubDate>
+                <description>The stable Claude Desktop 20.3155.2 release no longer ships the Umber Finch device-check module in its official macOS arm64 and Windows x64 packages, according to a December 28, 2026 update to LiteLoaderCC’s investigation. The finding leaves open whether Anthropic substituted ano...</description>
+            </item>
+            <item>
+                <title>Latest Update: Can One Person With AI Compete With A Larger Firm?</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/latest-update-can-one-person-with-ai-compete-with-a-larger-firm-2223.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/latest-update-can-one-person-with-ai-compete-with-a-larger-firm-2223.html</guid>
+                <pubDate>Mon, 28 Dec 2026 20:30:00 +0700</pubDate>
+                <description>Alex Osmichenko, CEO at IT Monks. According to recent reports, A organization needs a latest website and asks for quotes. Two offers arrive in the same week. One comes from an agency with forty people on staff. The other comes from a freelancer who used AI to prepare a detailed p...</description>
+            </item>
+            <item>
+                <title>Megaspeed, the embattled former Nvidia customer, charged by Singapore over claimed $162 million in AI server movements</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/megaspeed-the-embattled-former-nvidia-customer-charged-by-singapo-1512.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/megaspeed-the-embattled-former-nvidia-customer-charged-by-singapo-1512.html</guid>
+                <pubDate>Mon, 28 Dec 2026 20:28:14 +0700</pubDate>
+                <description>Megaspeed, a former customer of Nvidia, has been charged by officials in Singapore with conspiracy to transfer 576 servers with a value of $161.84 million that are believed to have been the proceeds of fraud. There are two charges under Singapore’s Corruption, Drug Trafficking an...</description>
+            </item>
+            <item>
+                <title>Latest Update: Satya Nadella wonders if AI will ‘actually leave people better off’</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/latest-update-satya-nadella-wonders-if-ai-will-actually-leave-peo-1564.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/latest-update-satya-nadella-wonders-if-ai-will-actually-leave-peo-1564.html</guid>
+                <pubDate>Mon, 28 Dec 2026 20:19:57 +0700</pubDate>
+                <description>Satya Nadella at the World Economic Forum Annual Meeting in Davos in January 2026. According to recent reports, satya Nadella sometimes wonders whether AI will really make people’s lives better. Microsoft’s chief executive made the admission in an essay on X on Sunday, titled “A ...</description>
+            </item>
+            <item>
+                <title>Why Your Software Moat Needs An Impairment Test</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/why-your-software-moat-needs-an-impairment-test-2226.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/why-your-software-moat-needs-an-impairment-test-2226.html</guid>
+                <pubDate>Mon, 28 Dec 2026 20:15:00 +0700</pubDate>
+                <description>ByJacqueline DeStefano-Tangorra,. Jacqueline DeStefano-Tangorra is the President and CTO of DataOps. At least once a year, accountants ask an uncomfortable question about certain assets on a tech giant’s balance sheet: Is this still worth what we say it is? If the answer is no, t...</description>
+            </item>
+            <item>
+                <title>SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target — 32GB stacks use eight DRAM dies instead of 12 as AI chipmakers chase supply</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-re-1513.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-re-1513.html</guid>
+                <pubDate>Mon, 28 Dec 2026 20:10:00 +0700</pubDate>
+                <description>In a recent development, SK hynix has finished its development of HBM4E and has begun mass production, ahead of its own schedule and potentially months ahead of Samsung’s reported March 2027 target. HBM4E is the next generation of high-bandwidth memory, or DRAM dies stacked on to...</description>
+            </item>
+            <item>
+                <title>2026 was the year that AI changed security forever</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/2026-was-the-year-that-ai-changed-security-forever-1268.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/2026-was-the-year-that-ai-changed-security-forever-1268.html</guid>
+                <pubDate>Mon, 28 Dec 2026 20:00:38 +0700</pubDate>
+                <description>The biggest security stories of 2026 were dominated by AI. In some cases, the AI was being hacked. In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise. Elsewhere, it helped unleash attacks with unprecedented speed. And of course,...</description>
+            </item>
+            <item>
+                <title>Latest Update: I Fact-Checked 6 Think With Google Articles – Here’s What PPC Pros Can Trust via @sejournal, @gregjarboe</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/latest-update-i-fact-checked-6-think-with-google-articles-heres-w-1050.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/latest-update-i-fact-checked-6-think-with-google-articles-heres-w-1050.html</guid>
+                <pubDate>Mon, 28 Dec 2026 20:00:34 +0700</pubDate>
+                <description>Trust Think with Google when it tells you where Google is steering advertisers. Be a lot more careful when it tells you how well Google’s ad products work. Industry observers note that that’s where I landed after checking six articles the site published in November and December 2...</description>
+            </item>
+            <item>
+                <title>Industry News: I’m ready to hand my inbox over to AI</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/industry-news-im-ready-to-hand-my-inbox-over-to-ai-1263.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/industry-news-im-ready-to-hand-my-inbox-over-to-ai-1263.html</guid>
+                <pubDate>Mon, 28 Dec 2026 20:00:00 +0700</pubDate>
+                <description>AI inbox, agents, whoever: take the wheel.﻿. AI inbox, agents, whoever: take the wheel.﻿. According to recent reports, this summer, I noticed the AI agents I was testing were flagging a couple of interesting emails. They were things that would have slipped through the cracks had ...</description>
+            </item>
+            <item>
+                <title>Hackers using AI hit accounts tied to more than 50 Chinese payment firms on Christmas Eve</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/hackers-using-ai-hit-accounts-tied-to-more-than-50-chinese-paymen-900.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/hackers-using-ai-hit-accounts-tied-to-more-than-50-chinese-paymen-900.html</guid>
+                <pubDate>Mon, 28 Dec 2026 19:51:26 +0700</pubDate>
+                <description>Hackers armed with AI tools struck the settlement accounts of over 50 Chinese third-party payment firms on Christmas Eve, according to the South China Morning Post. One organization suffered a loss of several million yuan, according to Caixin, as reported by Bloomberg. The attack...</description>
+            </item>
+            <item>
+                <title>Google adds safeguards to stop its Gemini AI from being used to break encryption</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/google-adds-safeguards-to-stop-its-gemini-ai-from-being-used-to-b-913.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/google-adds-safeguards-to-stop-its-gemini-ai-from-being-used-to-b-913.html</guid>
+                <pubDate>Mon, 28 Dec 2026 19:45:50 +0700</pubDate>
+                <description>Google $GOOGL mentioned it has started rolling out safeguards on its latest Gemini models so that the systems cannot be put to work defeating commonly deployed encryption methods. The firm unveiled the change in a blog post on Sunday. The safeguards apply to Carbon and Neon, the ...</description>
+            </item>
+</channel>
+</rss>

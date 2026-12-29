@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS timeline-scope: One Scroll, Multiple Carousels</title>
+    <meta name="description" content="It has been revealed that an animation timeline can only be of service to the element that defines it, and to that element’s descendants. However, with the">
+    <meta name="keywords" content="timeline, scope, scroll, multiple, carousels">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews/artikel/css-timeline-scope-one-scroll-multiple-carousels-2840.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="CSS timeline-scope: One Scroll, Multiple Carousels">
+    <meta property="og:description" content="It has been revealed that an animation timeline can only be of service to the element that defines it, and to that element’s descendants. However, with the">
+    <meta property="og:image" content="https://css-tricks.com/wp-content/uploads/2019/12/carousel-slides.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews/artikel/css-timeline-scope-one-scroll-multiple-carousels-2840.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-29T08:29:46+07:00">
+    <meta name="pubdate" content="2026-11-30T21:51:09+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "CSS timeline-scope: One Scroll, Multiple Carousels", "image": ["https://css-tricks.com/wp-content/uploads/2019/12/carousel-slides.png"], "datePublished": "2026-11-30T21:51:09+07:00", "dateModified": "2026-12-29T08:29:46+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews/artikel/css-timeline-scope-one-scroll-multiple-carousels-2840.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnews/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "CSS timeline-scope: One Scroll, Multiple Carousels", "item": "https://slametalbarkah.github.io/allnews/artikel/css-timeline-scope-one-scroll-multiple-carousels-2840.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding CSS timeline-scope: One Scroll, Multiple Carousels?", "acceptedAnswer": {"@type": "Answer", "text": "It has been revealed that an animation timeline can only be of service to the element that defines it, and to that element’s descendants. However, with the timeline-scope CSS property, a named animation timeline is within reach of any element sharing an ancestor with the element that defines it, onc"}}, {"@type": "Question", "name": "What are the key details about CSS timeline-scope: One Scroll, Multiple Carousels?", "acceptedAnswer": {"@type": "Answer", "text": "Put another way: When an element tracks a timeline, like a scroll timeline or view timeline, that timeline can drive an animation in any of the parent element’s children or descendants because they’re all in scope."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-11-30T21:51:09+07:00">
+    <meta property="article:modified_time" content="2026-12-29T08:29:46+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="CSS timeline-scope: One Scroll, Multiple Carousels">
+    <meta name="twitter:description" content="It has been revealed that an animation timeline can only be of service to the element that defines it, and to that element’s descendants. However, with the">
+    <meta name="twitter:image" content="https://css-tricks.com/wp-content/uploads/2019/12/carousel-slides.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>CSS timeline-scope: One Scroll, Multiple Carousels</h1>
+        <div class="meta-line">🌐 Source: <strong>Css-tricks</strong> &bull; 📅 <time datetime="2026-11-30T21:51:09+07:00">30 Nov 2026, 21:51 (28 days ago)</time> &bull; ⏱️ 4 min read (832 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=CSS timeline-scope: One Scroll, Multiple Carousels%20https://slametalbarkah.github.io/allnews/artikel/css-timeline-scope-one-scroll-multiple-carousels-2840.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=CSS timeline-scope: One Scroll, Multiple Carousels&url=https://slametalbarkah.github.io/allnews/artikel/css-timeline-scope-one-scroll-multiple-carousels-2840.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>It has been revealed that an animation timeline can only be of service to the element that defines it, and to that element’s descendants.</li><li style='margin-bottom:6px;'>Put another way: When an element tracks a timeline, like a scroll timeline or view timeline, that timeline can drive an animation in any of the parent element’s children or descendants because they’re all in scope.</li><li style='margin-bottom:6px;'>This is typically useful in creating user interfaces — like progress indicators for scrollable sections of a page — to provide visual effects as elements come and go out of view.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-2840"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-2840"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-2840"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="CSS timeline-scope: One Scroll, Multiple Carousels" loading="lazy" src="https://css-tricks.com/wp-content/uploads/2019/12/carousel-slides.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-2840">It has been revealed that an animation timeline can only be of service to the element that defines it, and to that element’s descendants. However, with the timeline-scope CSS property, a named animation timeline is within reach of any element sharing an ancestor with the element that defines it, once that ancestor is fitted with a timeline scope for the same.</p>
+<p>Put another way: When an element tracks a timeline, like a scroll timeline or view timeline, that timeline can drive an animation in any of the parent element’s children or descendants because they’re all in scope.</p>
+<p>This is typically useful in creating user interfaces — like progress indicators for scrollable sections of a page — to provide visual effects as elements come and go out of view. Another example: highlighting position markers as different parts of a page are scrolled to.</p>
+<p>Sources indicate that in this article, we’re going to look at an example where scrolling through one carousel triggers an animation on another element with timeline-scope doing all the lifting. As you’ll see, It’s a nice animation effect. But it can also be useful for browsing through multiple visual focal points with a single scrolling by the user.</p>
+<p>Some examples where you might have seen similar effects: In a racing game, when you select a car, its specifications roll through as you browse through the cars. In a TV match, player profiles are rotated through, along with their statistics. Essentially, multiple carousels are displayed in sync with a primary one.</p>
+<p>Note: Since timeline-scope is not yet Baseline, I recommend its use for parts of a page that are decorative rather than crucial functionality.</p>
+<p>Recent findings suggest that first, we lay down a typical horizontal carousel, and a secondary one where scrolling is not needed. They’re in reverse order in the markup because of how we want them positioned.</p>
+<p>Notice what we’re doing next in the CSS: allowing the primary carousel’s content to overflow and scroll in the horizontal direction. We’ll sprinkle in a little scroll snapping to make sure each carousel item doesn’t get skipped. Meanwhile, we’re clipping the secondary carousel’s overflow to prevent it from scrolling at all.</p>
+<p>So far, we have two carousels: one that scrolls and one that does not.</p>
+<p id="sec-mid-2840">Recent findings suggest that next up, we need to define the keyframe animation that we’re going to apply to the secondary carousel. This is the timeline that’ll be in its scope, allowing the element to move from right to left in a way where one carousel item is displayed at a time as scrolling happens on the primary carousel.</p>
+<p>Note: We’re using the very new CSS sibling-count() function. It does what it says and counts the number of direct children inside an element. Its support is nearing Baseline, but I want to call it out because it’s still rolling out and not prime time for production. Another way to go about it is to use CSS variables to index items directly in the markup — which is definitely more cumbersome and why we really need sibling-count() (not to mention sibling-index()).</p>
+<p>OK, let’s apply that animation to the secondary carousel:.</p>
+<p>Recent findings suggest that the animation is then applied to each slide in the secondary carousel. Since this animation needs to reflect the scrolling in the primary carousel, a scroll timeline, --carousel-scroll, is defined over the horizontal axis in the primary carousel, and the same timeline is assigned as the animation timeline in the secondary carousel.</p>
+<p>Industry observers note that you might be used to setting a duration or delay on the animation to control its speed. But that’s unnecessary when we’re dealing with scroll animations because the animation’s progress is based on the scroll position, not a standard timeline. So, let’s register that scroll timeline on the primary carousel. All it takes is the scroll-timeline property with a custom ident as the value that we’ll reference on the secondary carousel with the animation-timeline property.</p>
+<p>In a recent development, now we’re tracking scrolling on the primary carousel. And just as I promised earlier, we can use the primary carousel’s scrolling progress to trigger the animation we defined on the secondary carousel.</p>
+<p>Industry observers note that all we have to do is hoist up the primary carousel’s scroll timeline to the  element. Why the ? Because that’s the parent the two carousels have in common. If we scope the timeline to the body, then we’re essentially passing it to both carousels since they are both direct children.</p>
+<p>But, hey, we could literally do the same thing if the carousels were children of another container if that’s how the markup is structured, say .carousels:.</p>
+<p id="sec-end-2840">And we could technically do this same thing for as many children as we want! And they don’t have to all use the same animation either. It’s a wild idea that we can trigger one or many animations from a user’s scroll position in one or many elements. All in vanilla CSS.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="rootman-the-dev-the-entire-distro-hopping-saga-summed-up-in-one-g-2735.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Rootman The Dev - 🎮 The entire distro hopping saga summed up in one game!</a></li><li><a href="kid-proof-your-tablets-phones-a-rugged-case-costs-less-than-one-r-2405.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Kid-Proof Your Tablets &amp; Phones – A Rugged Case Costs Less Than One Repair</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://css-tricks.com/css-timeline-scope-multiple-carousels/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="fix-ravendb-librvnpal-error-in-hr-block-business-tax-software-454.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #454. Fix RavenDB librvnpal Error in H&amp;R Block Business Tax S</a></div>
+        <div><a href="amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-mic-934.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #934. Amazon launches AI-native Docs, Sheets, and Slides to c &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="latest-update-finding-your-way-back-to-one-another-while-raising--2967.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2967. Latest Update: Finding Your Way Back to One Another While Raising Teenagers
+        </a>
+        
+        <a href="lets-create-random-css-shapes-2830.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2830. Let’s Create random() CSS Shapes
+        </a>
+        
+        <a href="7-css-features-i-use-for-writing-concise-code-2822.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2822. 7 CSS Features I Use For Writing Concise Code
+        </a>
+        
+        <a href="industry-news-styling-audio-and-video-with-css-2819.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2819. Industry News: Styling <audio> and <video> with CSS
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="robbins-llp-urges-ptlo-stockholders-to-contact-the-firm-for-infor-2613.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2613. Robbins LLP Urges PTLO Stockholders to Contact the Firm for Information About the Portillo&#x27;s Inc. Class Action Lawsuit</a></li><li style="margin-bottom:5px;"><a href="empty-nest-move-the-kids-share-of-your-budget-into-your-401k-2404.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2404. Empty Nest? Move the Kids’ Share of Your Budget Into Your 401(k)</a></li><li style="margin-bottom:5px;"><a href="industry-news-hackers-breach-ansible-galaxy-automation-workflow-r-2681.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2681. Industry News: Hackers breach Ansible Galaxy automation workflow registry</a></li><li style="margin-bottom:5px;"><a href="rootman-the-dev-the-entire-distro-hopping-saga-summed-up-in-one-g-2735.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2735. Rootman The Dev - 🎮 The entire distro hopping saga summed up in one game!</a></li><li style="margin-bottom:5px;"><a href="itoribridge-v215-control-your-iphones-from-windows-in-33-language-2743.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2743. iToriBridge v2.1.5: Control Your iPhones from Windows in 33 Languages</a></li><li style="margin-bottom:5px;"><a href="a-30-line-pool-heating-calculator-and-why-the-physics-is-the-easy-2745.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2745. A 30-line pool heating calculator, and why the physics is the easy part</a></li><li style="margin-bottom:5px;"><a href="handling-long-running-magi-2-api-video-jobs-with-safe-polling-tim-2749.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2749. Handling Long-Running MAGI-2 API Video Jobs With Safe Polling &amp; Timeout Audits</a></li><li style="margin-bottom:5px;"><a href="how-to-run-hugging-face-trl-agents-in-kosa8-2757.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2757. How to run Hugging Face TRL agents in kosa8</a></li><li style="margin-bottom:5px;"><a href="pla-cost-per-gram-why-3d-print-shops-underprice-matte-silk-multi--2762.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2762. PLA Cost Per Gram: Why 3D Print Shops Underprice Matte, Silk &amp; Multi-Color Spools (Real Math)</a></li><li style="margin-bottom:5px;"><a href="i-built-a-1-minute-sleep-burnout-type-quiz-with-zero-backend-no-s-2767.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2767. I Built a 1-Minute Sleep &amp; Burnout Type Quiz With Zero Backend (No Sign-Up, No Cookies)</a></li><li style="margin-bottom:5px;"><a href="latest-update-nuscale-power-corporation-class-action-reminder-rob-2617.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2617. Latest Update: NuScale Power Corporation Class Action Reminder - Robbins LLP Encourages SMR Investors to Contact the Firm for Information About Their Rights</a></li><li style="margin-bottom:5px;"><a href="sandisk-stock-was-a-laggard-today-does-that-make-it-a-sell-2377.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2377. Sandisk Stock Was a Laggard Today, Does That Make it a Sell?</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

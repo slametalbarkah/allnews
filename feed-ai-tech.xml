@@ -5,113 +5,113 @@
     <link>https://slametalbarkah.github.io/allnews/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 20:59:04 +0700</lastBuildDate>
-    <pubDate>Mon, 28 Dec 2026 20:59:04 +0700</pubDate>
+    <lastBuildDate>Tue, 29 Dec 2026 08:35:16 +0700</lastBuildDate>
+    <pubDate>Tue, 29 Dec 2026 08:35:16 +0700</pubDate>
     
             <item>
-                <title>Where The Next Yield Improvement Comes From: AI Across Materials And Fab Operations</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/where-the-next-yield-improvement-comes-from-ai-across-materials-a-2219.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/where-the-next-yield-improvement-comes-from-ai-across-materials-a-2219.html</guid>
-                <pubDate>Mon, 28 Dec 2026 20:45:00 +0700</pubDate>
-                <description>Jayashree Arunkumar is a Distinguished Member of Technical Staff, driving enterprise-scale AI adoption as part of the Technology Advisory. Industry observers note that in recent conversations with fab stakeholders—leaders and engineers involved in semiconductor fabrication—one qu...</description>
+                <title>Anthropic’s Addy Osmani Calls Claude Desktop Data Test Overzealous</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/anthropics-addy-osmani-calls-claude-desktop-data-test-overzealous-2758.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/anthropics-addy-osmani-calls-claude-desktop-data-test-overzealous-2758.html</guid>
+                <pubDate>Tue, 29 Dec 2026 08:02:08 +0700</pubDate>
+                <description>It has been revealed that addy Osmani, a Claude Code employee at Anthropic, remarked on December 28, 2026 that he pushed for a Claude Desktop data-collection test to be removed as soon as he learned what had happened. He had no involvement in shipping the change, considered what ...</description>
             </item>
             <item>
-                <title>Arabic-first AI tools: where English-first tools break, and what to use instead</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/arabic-first-ai-tools-where-english-first-tools-break-and-what-to-1299.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/arabic-first-ai-tools-where-english-first-tools-break-and-what-to-1299.html</guid>
-                <pubDate>Mon, 28 Dec 2026 20:41:29 +0700</pubDate>
-                <description>Industry observers note that most AI tools are built for English first, and Arabic is added afterwards as a translation layer. That is fine for a chat window. It falls apart the moment Arabic text has to keep its shape: copied out of a PDF, turned into subtitles, searched, OCR'd,...</description>
+                <title>Did Anthropic Just Say "Checkmate" to Nvidia?</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/did-anthropic-just-say-checkmate-to-nvidia-2378.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/did-anthropic-just-say-checkmate-to-nvidia-2378.html</guid>
+                <pubDate>Tue, 29 Dec 2026 08:00:03 +0700</pubDate>
+                <description>By Adam Spatacco – Dec 28, 2026 at 8:00PM EST. 10 stocks we like better than Nvidia ›. Throughout the artificial intelligence (AI) revolution, Nvidia (NVDA +0.01%) has enjoyed a level of pricing power rarely seen in the hardware industry. While much of the company's success stems...</description>
             </item>
             <item>
-                <title>Breaking: Claude Desktop Trojan: How to Check for umber-finch.bin (It Can Read Env Vars)</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/breaking-claude-desktop-trojan-how-to-check-for-umber-finchbin-it-1311.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/breaking-claude-desktop-trojan-how-to-check-for-umber-finchbin-it-1311.html</guid>
-                <pubDate>Mon, 28 Dec 2026 20:40:02 +0700</pubDate>
-                <description>Claude Desktop shipped with an encrypted device-fingerprinting program inside it that you couldn't read from the installer. The key wasn't in the app. It came from Anthropic's server after you logged in, and the result went back encrypted to a key only Anthropic holds. If you'd p...</description>
+                <title>Youlife Group Inc.'s Lanyu Xingtu and Galbot's AstraData Enter into Strategic Cooperation to Advance Global Embodied AI Data Collection</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/youlife-group-incs-lanyu-xingtu-and-galbots-astradata-enter-into--2614.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/youlife-group-incs-lanyu-xingtu-and-galbots-astradata-enter-into--2614.html</guid>
+                <pubDate>Tue, 29 Dec 2026 08:00:00 +0700</pubDate>
+                <description>Recent findings suggest that SHANGHAI, Dec. 28, 2026 /PRNewswire/ -- Youlife Group Inc. ("Youlife" or the "Company") (NASDAQ: YOUL), a leading blue-collar lifetime service provider in China, today announced that Lanyu Xingtu, its embodied AI data brand, and AstraData, the embodie...</description>
             </item>
             <item>
-                <title>Breaking: Why I stopped trusting AI to parse supplier PDF price lists blindly (and the 5-node n8n workflow I built instead)</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/breaking-why-i-stopped-trusting-ai-to-parse-supplier-pdf-price-li-1322.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/breaking-why-i-stopped-trusting-ai-to-parse-supplier-pdf-price-li-1322.html</guid>
-                <pubDate>Mon, 28 Dec 2026 20:38:27 +0700</pubDate>
-                <description>In a recent development, wholesale pricing tools, ERPs, and inventory sheets all expect clean .xlsx or .csv files. Yet suppliers still email monthly price updates as multi-page PDFs with missing SKUs, "Call for price" rows, and mixed number formats. Recent findings suggest that t...</description>
+                <title>"I'm Sarah": ChatGPT Hijacks Therapist's Identity, Tells Her She's The Machine</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/im-sarah-chatgpt-hijacks-therapists-identity-tells-her-shes-the-m-2975.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/im-sarah-chatgpt-hijacks-therapists-identity-tells-her-shes-the-m-2975.html</guid>
+                <pubDate>Tue, 29 Dec 2026 07:40:00 +0700</pubDate>
+                <description>It has been revealed that chatGPT told a California therapist that it was her, rattled off her name, age and job, and then informed her that she was the AI. Sarah Hammill recorded the voice conversation and posted it on Instagram on Sunday. She says it drew 10 million views in 24...</description>
             </item>
             <item>
-                <title>LiteLoaderCC Verifies Umber Finch Removal From Claude Desktop</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/liteloadercc-verifies-umber-finch-removal-from-claude-desktop-1348.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/liteloadercc-verifies-umber-finch-removal-from-claude-desktop-1348.html</guid>
-                <pubDate>Mon, 28 Dec 2026 20:36:04 +0700</pubDate>
-                <description>The stable Claude Desktop 20.3155.2 release no longer ships the Umber Finch device-check module in its official macOS arm64 and Windows x64 packages, according to a December 28, 2026 update to LiteLoaderCC’s investigation. The finding leaves open whether Anthropic substituted ano...</description>
+                <title>AI Leads Tech Companies to Seek Fewer Programmers, More Senior Managers</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/ai-leads-tech-companies-to-seek-fewer-programmers-more-senior-man-2528.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/ai-leads-tech-companies-to-seek-fewer-programmers-more-senior-man-2528.html</guid>
+                <pubDate>Tue, 29 Dec 2026 07:18:29 +0700</pubDate>
+                <description>Sources indicate that artificial intelligence has led tech companies to greatly reduce the number of junior programmers they hire, while continuing to hire senior programmers, The Wall Street Journal reported Monday (Dec. 28). Complete the form to unlock this article and enjoy un...</description>
             </item>
             <item>
-                <title>Latest Update: Can One Person With AI Compete With A Larger Firm?</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/latest-update-can-one-person-with-ai-compete-with-a-larger-firm-2223.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/latest-update-can-one-person-with-ai-compete-with-a-larger-firm-2223.html</guid>
-                <pubDate>Mon, 28 Dec 2026 20:30:00 +0700</pubDate>
-                <description>Alex Osmichenko, CEO at IT Monks. According to recent reports, A organization needs a latest website and asks for quotes. Two offers arrive in the same week. One comes from an agency with forty people on staff. The other comes from a freelancer who used AI to prepare a detailed p...</description>
+                <title>Forget GPUs for a Moment. Amazon Has Another Way to Profit From the AI Boom.</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/forget-gpus-for-a-moment-amazon-has-another-way-to-profit-from-th-2383.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/forget-gpus-for-a-moment-amazon-has-another-way-to-profit-from-th-2383.html</guid>
+                <pubDate>Tue, 29 Dec 2026 07:01:02 +0700</pubDate>
+                <description>By Lee Bailey – Dec 28, 2026 at 7:01PM EST. 10 stocks we like better than Amazon ›. Most of the buzz around AI has centered on Nvidia's (NVDA +0.01%) graphics processing units (GPUs). They can perform many calculations simultaneously, which is useful for training an AI model and ...</description>
             </item>
             <item>
-                <title>Megaspeed, the embattled former Nvidia customer, charged by Singapore over claimed $162 million in AI server movements</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/megaspeed-the-embattled-former-nvidia-customer-charged-by-singapo-1512.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/megaspeed-the-embattled-former-nvidia-customer-charged-by-singapo-1512.html</guid>
-                <pubDate>Mon, 28 Dec 2026 20:28:14 +0700</pubDate>
-                <description>Megaspeed, a former customer of Nvidia, has been charged by officials in Singapore with conspiracy to transfer 576 servers with a value of $161.84 million that are believed to have been the proceeds of fraud. There are two charges under Singapore’s Corruption, Drug Trafficking an...</description>
+                <title>Financial Conduct Authority warns consumers not to hand over control to AI agents</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/financial-conduct-authority-warns-consumers-not-to-hand-over-cont-2444.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/financial-conduct-authority-warns-consumers-not-to-hand-over-cont-2444.html</guid>
+                <pubDate>Tue, 29 Dec 2026 07:01:00 +0700</pubDate>
+                <description>The City watchdog has urged consumers to “stay in control” of their financial decisions as more Brits debate allowing AI agents to act on their behalf. One in eight UK adults said they would be comfortable allowing a personal AI agent to invest for them without approving every tr...</description>
             </item>
             <item>
-                <title>Latest Update: Satya Nadella wonders if AI will ‘actually leave people better off’</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/latest-update-satya-nadella-wonders-if-ai-will-actually-leave-peo-1564.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/latest-update-satya-nadella-wonders-if-ai-will-actually-leave-peo-1564.html</guid>
-                <pubDate>Mon, 28 Dec 2026 20:19:57 +0700</pubDate>
-                <description>Satya Nadella at the World Economic Forum Annual Meeting in Davos in January 2026. According to recent reports, satya Nadella sometimes wonders whether AI will really make people’s lives better. Microsoft’s chief executive made the admission in an essay on X on Sunday, titled “A ...</description>
+                <title>Donut Robotics to show off a humanoid robot people control with their brain waves</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/donut-robotics-to-show-off-a-humanoid-robot-people-control-with-t-2691.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/donut-robotics-to-show-off-a-humanoid-robot-people-control-with-t-2691.html</guid>
+                <pubDate>Tue, 29 Dec 2026 06:38:24 +0700</pubDate>
+                <description>UPDATED 18:38 EST / DECEMBER 28 2026. Industry observers note that japanese humanoid robot developer Donut Robotics Co. Ltd. today announced that it will demonstrate a version of its cinnamon 2 humanoid that people can control with their brain waves at CES 2027 in Las Vegas next ...</description>
             </item>
             <item>
-                <title>Why Your Software Moat Needs An Impairment Test</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/why-your-software-moat-needs-an-impairment-test-2226.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/why-your-software-moat-needs-an-impairment-test-2226.html</guid>
-                <pubDate>Mon, 28 Dec 2026 20:15:00 +0700</pubDate>
-                <description>ByJacqueline DeStefano-Tangorra,. Jacqueline DeStefano-Tangorra is the President and CTO of DataOps. At least once a year, accountants ask an uncomfortable question about certain assets on a tech giant’s balance sheet: Is this still worth what we say it is? If the answer is no, t...</description>
+                <title>AWS and OpenAI Launch Managed Agents Service</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/aws-and-openai-launch-managed-agents-service-2531.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/aws-and-openai-launch-managed-agents-service-2531.html</guid>
+                <pubDate>Tue, 29 Dec 2026 06:33:44 +0700</pubDate>
+                <description>Recent findings suggest that amazon Web Services (AWS) has introduced Amazon Bedrock Managed Agents for OpenAI (BMA) in preview, saying in a Monday (Dec. 28) blog post that this enables customers to build agents with OpenAI models, keep the inference and session state on Amazon B...</description>
             </item>
             <item>
-                <title>SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target — 32GB stacks use eight DRAM dies instead of 12 as AI chipmakers chase supply</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-re-1513.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-re-1513.html</guid>
-                <pubDate>Mon, 28 Dec 2026 20:10:00 +0700</pubDate>
-                <description>In a recent development, SK hynix has finished its development of HBM4E and has begun mass production, ahead of its own schedule and potentially months ahead of Samsung’s reported March 2027 target. HBM4E is the next generation of high-bandwidth memory, or DRAM dies stacked on to...</description>
+                <title>Goldman sees no US recession if AI spending slumps, but stocks are the weak link</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/goldman-sees-no-us-recession-if-ai-spending-slumps-but-stocks-are-2585.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/goldman-sees-no-us-recession-if-ai-spending-slumps-but-stocks-are-2585.html</guid>
+                <pubDate>Tue, 29 Dec 2026 06:33:33 +0700</pubDate>
+                <description>It has been revealed that market impact: A disorderly AI selloff would probably lift expectations for Fed cuts, supporting short-dated Treasuries and weighing on the dollar, although demand for safety could blur the currency move. Technology shares and chip suppliers would be mos...</description>
             </item>
             <item>
-                <title>2026 was the year that AI changed security forever</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/2026-was-the-year-that-ai-changed-security-forever-1268.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/2026-was-the-year-that-ai-changed-security-forever-1268.html</guid>
-                <pubDate>Mon, 28 Dec 2026 20:00:38 +0700</pubDate>
-                <description>The biggest security stories of 2026 were dominated by AI. In some cases, the AI was being hacked. In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise. Elsewhere, it helped unleash attacks with unprecedented speed. And of course,...</description>
+                <title>Anthropic removes Claude Desktop module that collected user device data</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/anthropic-removes-claude-desktop-module-that-collected-user-devic-2711.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/anthropic-removes-claude-desktop-module-that-collected-user-devic-2711.html</guid>
+                <pubDate>Tue, 29 Dec 2026 06:14:19 +0700</pubDate>
+                <description>UPDATED 18:14 EST / DECEMBER 28 2026. Anthropic PBC today removed a component of Claude’s desktop client that collected data about owners’ computers without informing them. Sources indicate that the module, which the organization reportedly referred to as Umber Finch, was flagged...</description>
             </item>
             <item>
-                <title>Latest Update: I Fact-Checked 6 Think With Google Articles – Here’s What PPC Pros Can Trust via @sejournal, @gregjarboe</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/latest-update-i-fact-checked-6-think-with-google-articles-heres-w-1050.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/latest-update-i-fact-checked-6-think-with-google-articles-heres-w-1050.html</guid>
-                <pubDate>Mon, 28 Dec 2026 20:00:34 +0700</pubDate>
-                <description>Trust Think with Google when it tells you where Google is steering advertisers. Be a lot more careful when it tells you how well Google’s ad products work. Industry observers note that that’s where I landed after checking six articles the site published in November and December 2...</description>
+                <title>Myndlab’s AI app builder now has people approve designs before its agents start coding</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/myndlabs-ai-app-builder-now-has-people-approve-designs-before-its-2722.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/myndlabs-ai-app-builder-now-has-people-approve-designs-before-its-2722.html</guid>
+                <pubDate>Tue, 29 Dec 2026 06:05:38 +0700</pubDate>
+                <description>UPDATED 18:05 EST / DECEMBER 28 2026. According to recent reports, dubai-based artificial intelligence app builder Myndlab today released V2 of its platform with a latest approach to how applications get built. Under the new version, the whole application is planned first and the...</description>
             </item>
             <item>
-                <title>Industry News: I’m ready to hand my inbox over to AI</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/industry-news-im-ready-to-hand-my-inbox-over-to-ai-1263.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/industry-news-im-ready-to-hand-my-inbox-over-to-ai-1263.html</guid>
-                <pubDate>Mon, 28 Dec 2026 20:00:00 +0700</pubDate>
-                <description>AI inbox, agents, whoever: take the wheel.﻿. AI inbox, agents, whoever: take the wheel.﻿. According to recent reports, this summer, I noticed the AI agents I was testing were flagging a couple of interesting emails. They were things that would have slipped through the cracks had ...</description>
+                <title>Morgan Stanley Puts AI to Work When the Numbers Don’t Add Up</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/morgan-stanley-puts-ai-to-work-when-the-numbers-dont-add-up-2533.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/morgan-stanley-puts-ai-to-work-when-the-numbers-dont-add-up-2533.html</guid>
+                <pubDate>Tue, 29 Dec 2026 06:01:42 +0700</pubDate>
+                <description>Morgan Stanley is using an AI agent to help controllers find out why financial records don’t match, and it processed 18,000 reconciliation breaks in its first month, according to Anthropic’s case study. The bank is now embedding agents in its fund administration business, which s...</description>
             </item>
             <item>
-                <title>Hackers using AI hit accounts tied to more than 50 Chinese payment firms on Christmas Eve</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/hackers-using-ai-hit-accounts-tied-to-more-than-50-chinese-paymen-900.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/hackers-using-ai-hit-accounts-tied-to-more-than-50-chinese-paymen-900.html</guid>
-                <pubDate>Mon, 28 Dec 2026 19:51:26 +0700</pubDate>
-                <description>Hackers armed with AI tools struck the settlement accounts of over 50 Chinese third-party payment firms on Christmas Eve, according to the South China Morning Post. One organization suffered a loss of several million yuan, according to Caixin, as reported by Bloomberg. The attack...</description>
+                <title>Researchers take control of Amazon’s Health AI assistant with plain-English prompts</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/researchers-take-control-of-amazons-health-ai-assistant-with-plai-2733.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/researchers-take-control-of-amazons-health-ai-assistant-with-plai-2733.html</guid>
+                <pubDate>Tue, 29 Dec 2026 05:40:15 +0700</pubDate>
+                <description>UPDATED 17:40 EST / DECEMBER 28 2026. In a recent development, security researchers at agentic artificial intelligence security startup Rein Security Inc. have detailed how they managed to take control of Amazon.com Inc.’s Health AI assistant, a tool patients use to access their ...</description>
             </item>
             <item>
-                <title>Google adds safeguards to stop its Gemini AI from being used to break encryption</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/google-adds-safeguards-to-stop-its-gemini-ai-from-being-used-to-b-913.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/google-adds-safeguards-to-stop-its-gemini-ai-from-being-used-to-b-913.html</guid>
-                <pubDate>Mon, 28 Dec 2026 19:45:50 +0700</pubDate>
-                <description>Google $GOOGL mentioned it has started rolling out safeguards on its latest Gemini models so that the systems cannot be put to work defeating commonly deployed encryption methods. The firm unveiled the change in a blog post on Sunday. The safeguards apply to Carbon and Neon, the ...</description>
+                <title>OpenAI IPO Confronts Challenging Market Timing After SpaceX and Anthropic Listings</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/openai-ipo-confronts-challenging-market-timing-after-spacex-and-a-2547.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/openai-ipo-confronts-challenging-market-timing-after-spacex-and-a-2547.html</guid>
+                <pubDate>Tue, 29 Dec 2026 05:24:26 +0700</pubDate>
+                <description>Public market observers heading into 2027 are keeping their focus on what could become the defining equity event of the next cycle: a potential initial public offering from OpenAI. Following the high-profile market debuts of SpaceX and competing artificial intelligence developer ...</description>
             </item>
 </channel>
 </rss>

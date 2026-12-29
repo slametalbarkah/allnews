@@ -5,113 +5,113 @@
     <link>https://slametalbarkah.github.io/allnews/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 21:37:08 +0700</lastBuildDate>
-    <pubDate>Tue, 29 Dec 2026 21:37:08 +0700</pubDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:10:17 +0700</lastBuildDate>
+    <pubDate>Wed, 30 Dec 2026 06:10:17 +0700</pubDate>
     
             <item>
-                <title>Cloud Cost Optimization: How to Cut Your AWS and Azure Bill</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/cloud-cost-optimization-how-to-cut-your-aws-and-azure-bill-3324.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/cloud-cost-optimization-how-to-cut-your-aws-and-azure-bill-3324.html</guid>
-                <pubDate>Tue, 29 Dec 2026 21:27:09 +0700</pubDate>
-                <description>According to recent reports, I once found €400 a month of a cloud bill sitting on a load balancer nobody had opened in a year. It was in front of the data centre. It was load-bearing. It was also a load balancer running at 2% CPU because the service behind it had moved to a small...</description>
+                <title>Shared Hosting to Cloud Hosting Migration Checklist</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/shared-hosting-to-cloud-hosting-migration-checklist-3823.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/shared-hosting-to-cloud-hosting-migration-checklist-3823.html</guid>
+                <pubDate>Wed, 30 Dec 2026 06:00:19 +0700</pubDate>
+                <description>Originally published on techialogy.com. A shared hosting to cloud hosting migration checklist helps you move a website without discovering critical dependencies after the domain changes. The task is not simply copying folders. You need a working copy of the application, a recover...</description>
             </item>
             <item>
-                <title>Tech Report: OpenAI retires its realtime and audio models Jan 20 and Whisper Feb 26: a 40-line audit script and a call-hour calculator</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/tech-report-openai-retires-its-realtime-and-audio-models-jan-20-a-3357.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/tech-report-openai-retires-its-realtime-and-audio-models-jan-20-a-3357.html</guid>
-                <pubDate>Tue, 29 Dec 2026 21:23:51 +0700</pubDate>
-                <description>Industry observers note that TL;DR: OpenAI shuts down nine realtime and audio model IDs on Jan 20, 2027 and every speech-to-text model except the newest ones on Feb 26, 2027, plus the /v1/audio/translations endpoint. Each has a named replacement, but the Jan 6 text-to-speech shut...</description>
+                <title>21 Million Consumers Let AI Triage Bills While Hidden Terms Cost Providers Cash</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/21-million-consumers-let-ai-triage-bills-while-hidden-terms-cost--3677.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/21-million-consumers-let-ai-triage-bills-while-hidden-terms-cost--3677.html</guid>
+                <pubDate>Wed, 30 Dec 2026 05:59:22 +0700</pubDate>
+                <description>Roughly 21 million adults in the United States living paycheck to paycheck have turned to artificial intelligence to decide which bill gets paid first when cash runs short, according to the PYMNTS Intelligence report “Pay Me First: How AI Picks Which Bills Win,” the December edit...</description>
             </item>
             <item>
-                <title>Anthropic Apologizes for Claude Device Fingerprinting Test</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/anthropic-apologizes-for-claude-device-fingerprinting-test-3336.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/anthropic-apologizes-for-claude-device-fingerprinting-test-3336.html</guid>
-                <pubDate>Tue, 29 Dec 2026 21:20:02 +0700</pubDate>
-                <description>Anthropic is deleting device information gathered during fraud-prevention tests in Claude apps and has apologized for shipping code that was broader than necessary. Addy Osmani, who works on Claude Code at Anthropic, apologized publicly on December 29, 2026 and confirmed that the...</description>
+                <title>An AI checker called 300 words 100% AI and the full essay around them 100% human</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/an-ai-checker-called-300-words-100-ai-and-the-full-essay-around-t-3832.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/an-ai-checker-called-300-words-100-ai-and-the-full-essay-around-t-3832.html</guid>
+                <pubDate>Wed, 30 Dec 2026 05:58:07 +0700</pubDate>
+                <description>Recent findings suggest that freddie deBoer gave an AI checker about 300 words from his own old essay, and it mentioned a machine wrote every one of them. He claims he never uses AI for his writing. I would not change a word to fix that score, and what happened to the rest of his...</description>
             </item>
             <item>
-                <title>Massive Tech offers up to $295,000 a year salaries for community managers to win over residents near data centers — Anthropic, OpenAI, and Meta ramp up local outreach amid over 500 bans and moratoriums</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/massive-tech-offers-up-to-295000-a-year-salaries-for-community-ma-3394.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/massive-tech-offers-up-to-295000-a-year-salaries-for-community-ma-3394.html</guid>
-                <pubDate>Tue, 29 Dec 2026 21:15:49 +0700</pubDate>
-                <description>Leading AI tech companies are willing to spend hundreds of thousands of dollars to hire community managers to build rapport and trust with the communities around their data centers. According to Business Insider, some of the companies offering these kinds of high-paying local pos...</description>
+                <title>Tech Report: OpenBMB Open-Sources MiniCPM-o 5.5, an AI Model That Listens, Watches and Acts at Once</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/tech-report-openbmb-open-sources-minicpm-o-55-an-ai-model-that-li-3863.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/tech-report-openbmb-open-sources-minicpm-o-55-an-ai-model-that-li-3863.html</guid>
+                <pubDate>Wed, 30 Dec 2026 05:52:57 +0700</pubDate>
+                <description>OpenBMB open-sourced MiniCPM-o 5.5 on 29 December 2026 at 23:14 SGT. The model listens to live audio and watches live video while it speaks, reasons and uses tools. Its hosted API had been available since 23 December, according to the GitHub repository. Industry observers note th...</description>
             </item>
             <item>
-                <title>​Why Human Review Won't Catch Your AI's Bias</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/why-human-review-wont-catch-your-ais-bias-3493.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/why-human-review-wont-catch-your-ais-bias-3493.html</guid>
-                <pubDate>Tue, 29 Dec 2026 21:15:00 +0700</pubDate>
-                <description>Alma Jones is a VP leading cloud, automation, governance, and engineering. Many organizations rely on human review as their primary safeguard against AI bias. A person reviews the recommendation, applies judgment and makes the final decision. Recent research shows significant gap...</description>
+                <title>Meta AI chief states 'humans are so stupid' in leaked comments</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/meta-ai-chief-states-humans-are-so-stupid-in-leaked-comments-3817.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/meta-ai-chief-states-humans-are-so-stupid-in-leaked-comments-3817.html</guid>
+                <pubDate>Wed, 30 Dec 2026 05:49:58 +0700</pubDate>
+                <description>He also described the organization’s previous AI work as a “s**t show.”. Meta's Chief AI Officer Alexandr Wang is apparently among the AI executives who believe AI will replace human workers, who he described as "stupid" and "retards." Wang's comments were reported by The Fresh Y...</description>
             </item>
             <item>
-                <title>The Year Consumers Push Back on AI: 5 Cyber Security Predictions for 2027</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/the-year-consumers-push-back-on-ai-5-cyber-security-predictions-f-3249.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/the-year-consumers-push-back-on-ai-5-cyber-security-predictions-f-3249.html</guid>
-                <pubDate>Tue, 29 Dec 2026 21:13:00 +0700</pubDate>
-                <description>AI privacy backlash, calls for stronger consumer protections, and growing pressure on digital service providers:F-Secure experts warn that trust will become one of the biggest challenges of 2027. Sources indicate that LOS ANGELES, Dec. 29, 2026 /PRNewswire/ -- AI is moving fast. ...</description>
+                <title>Tech Report: Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/tech-report-metas-ai-chief-called-humans-stupid-and-predicted-a-p-3809.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/tech-report-metas-ai-chief-called-humans-stupid-and-predicted-a-p-3809.html</guid>
+                <pubDate>Wed, 30 Dec 2026 05:44:41 +0700</pubDate>
+                <description>Alexandr Wang notes his comments made to explore potential scenarios were ‘clearly taken out of context.’. Alexandr Wang says his comments made to explore potential scenarios were ‘clearly taken out of context.’. Alexandr Wang, Meta’s 29-year-old AI chief, told a room of startup ...</description>
             </item>
             <item>
-                <title>XtalPi Reports Early Ovarian Cancer Signal for AI-Designed SIGX1094</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/xtalpi-reports-early-ovarian-cancer-signal-for-ai-designed-sigx10-3345.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/xtalpi-reports-early-ovarian-cancer-signal-for-ai-designed-sigx10-3345.html</guid>
-                <pubDate>Tue, 29 Dec 2026 21:07:04 +0700</pubDate>
-                <description>Signet Therapeutics’ SIGX1094, the first clinical candidate from its organoid-and-AI collaboration with XtalPi, has shown early activity in one patient with advanced ovarian cancer, XtalPi reported on December 29, 2026. China’s National Medical Products Administration also cleare...</description>
+                <title>Industry News: Anthropic Disables System-Scanning Software on Claude Apps</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/industry-news-anthropic-disables-system-scanning-software-on-clau-3848.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/industry-news-anthropic-disables-system-scanning-software-on-clau-3848.html</guid>
+                <pubDate>Wed, 30 Dec 2026 05:15:22 +0700</pubDate>
+                <description>As many were recovering from Christmas present-opening hangovers and anticipating Fresh Year’s celebrations, Anthropic was apologizing for a significant privacy overreach in its Claude apps. Industry observers note that the company issued a blog post on Dec. 28 to explain itself ...</description>
             </item>
             <item>
-                <title>Tech Report: ​Seven For ’27: Predicting How Tech And AI Will Impact Businesses In The Year Ahead</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/tech-report-seven-for-27-predicting-how-tech-and-ai-will-impact-b-3499.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/tech-report-seven-for-27-predicting-how-tech-and-ai-will-impact-b-3499.html</guid>
-                <pubDate>Tue, 29 Dec 2026 21:00:00 +0700</pubDate>
-                <description>Steve Karp is Chief Innovation Officer at Unanet with 30+ years of experience in enterprise software, fintech and product innovation. When OpenAI unleashed ChatGPT upon the world in late 2022, it changed the technology landscape in profound and lasting ways.​ It also immediately ...</description>
+                <title>Tech Report: Would Warren Buffett Buy Anthropic Right Now?</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/tech-report-would-warren-buffett-buy-anthropic-right-now-3590.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/tech-report-would-warren-buffett-buy-anthropic-right-now-3590.html</guid>
+                <pubDate>Wed, 30 Dec 2026 04:30:02 +0700</pubDate>
+                <description>By Prosper Junior Bakiny – Dec 29, 2026 at 4:30PM EST. 10 stocks we like better than Anthropic ›. According to recent reports, warren Buffett's investment philosophy is relatively easy to state. Buffett, who died on Dec. 1, championed buying shares in relatively simple, predictab...</description>
             </item>
             <item>
-                <title>Accessible by Design: Using Governance, Collaboration, and AI to Sustain Inclusivity</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/accessible-by-design-using-governance-collaboration-and-ai-to-sus-3301.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/accessible-by-design-using-governance-collaboration-and-ai-to-sus-3301.html</guid>
-                <pubDate>Tue, 29 Dec 2026 21:00:00 +0700</pubDate>
-                <description>A design that is accessible on launch day can stop being accessible by the next release: a fresh custom component does not follow the conventions, a seasonal update changes behavior, or an AI assistant generates something that only looks right on the surface. Keeping your archite...</description>
+                <title>3 of My Favorite AI Stocks for 2027</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/3-of-my-favorite-ai-stocks-for-2027-3589.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/3-of-my-favorite-ai-stocks-for-2027-3589.html</guid>
+                <pubDate>Wed, 30 Dec 2026 04:30:02 +0700</pubDate>
+                <description>By Geoffrey Seiler – Dec 29, 2026 at 4:30PM EST. 10 stocks we like better than Alphabet ›. Three of my favorite AI stocks entering 2027 are Alphabet (GOOGL -1.59%) (GOOG -1.40%), Amazon (AMZN -0.02%), and Broadcom (AVGO -1.52%), although only one of them was featured as a pick in...</description>
             </item>
             <item>
-                <title>Discover Your Body's Melody with Zilo's Next-Generation AI Smart Rings at CES 2027</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/discover-your-bodys-melody-with-zilos-next-generation-ai-smart-ri-3259.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/discover-your-bodys-melody-with-zilos-next-generation-ai-smart-ri-3259.html</guid>
-                <pubDate>Tue, 29 Dec 2026 21:00:00 +0700</pubDate>
-                <description>LAS VEGAS, Dec. 29, 2026 /PRNewswire/ -- Zilo, a ComBodied AI brand, will introduce its Zilo ONE and Zilo Air smart rings at CES 2027 alongside BodyMelody, an AI framework grounded in inflammation research that helps people understand their individual physiological patterns and m...</description>
+                <title>Breaking: Google Confirms Gemini Code Theft And Anti-Distillation Sampling via @sejournal, @martinibuster</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/breaking-google-confirms-gemini-code-theft-and-anti-distillation--3783.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/breaking-google-confirms-gemini-code-theft-and-anti-distillation--3783.html</guid>
+                <pubDate>Wed, 30 Dec 2026 04:25:48 +0700</pubDate>
+                <description>Google has confirmed the details of a cyber intrusion into its AI testing environment. Unknown attackers exploited an employee’s credentials to facilitate the theft of code from two publicly available Gemini models. In a recent development, the announcement indicated that there i...</description>
             </item>
             <item>
-                <title>Latest Update: Moore Threads Details MTT S6000 and 100,000-GPU AI Cluster Design</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/latest-update-moore-threads-details-mtt-s6000-and-100000-gpu-ai-c-3351.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/latest-update-moore-threads-details-mtt-s6000-and-100000-gpu-ai-c-3351.html</guid>
-                <pubDate>Tue, 29 Dec 2026 20:58:04 +0700</pubDate>
-                <description>Moore Threads has disclosed plans to release the MTT S6000, its next flagship GPU for cloud-based large-model training and inference, and the MTT T1000 for data-center inference. The products remained in technical-integration and order-demand discussions with some key customers a...</description>
+                <title>Anthropic (ANT) Stock: Slides as Claude Ends Device Tracking Test, Pledges Data Deletion</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/anthropic-ant-stock-slides-as-claude-ends-device-tracking-test-pl-3706.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/anthropic-ant-stock-slides-as-claude-ends-device-tracking-test-pl-3706.html</guid>
+                <pubDate>Wed, 30 Dec 2026 04:25:30 +0700</pubDate>
+                <description>Anthropic (ANT) shares fell 2.48% to $150.34 as the organization ended a controversial fraud prevention test within Claude Desktop. The stock recovered 0.25% to $150.71 in after-hours trading. The company also pledged to delete the collected data and remove the test code from its...</description>
             </item>
             <item>
-                <title>Phones Are Leaving Classrooms and AI Is Arriving. CENTEGIX Predicts 2027 Is the Year School Districts Answer, "Who's Watching?"</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/phones-are-leaving-classrooms-and-ai-is-arriving-centegix-predict-3264.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/phones-are-leaving-classrooms-and-ai-is-arriving-centegix-predict-3264.html</guid>
-                <pubDate>Tue, 29 Dec 2026 20:55:00 +0700</pubDate>
-                <description>CENTEGIX's 2027 School Safety Predictions, drawn from more than 346,000 calls for help in 2026, points to rising privacy expectations and a new challenge: who calls for help when phone bans are in place. ATLANTA, Dec. 29, 2026 /PRNewswire/ -- CENTEGIXÂ®, the leader in rapid incid...</description>
+                <title>Anthropic and OpenAI Put Banks on the Encryption Clock</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/anthropic-and-openai-put-banks-on-the-encryption-clock-3692.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/anthropic-and-openai-put-banks-on-the-encryption-clock-3692.html</guid>
+                <pubDate>Wed, 30 Dec 2026 04:04:30 +0700</pubDate>
+                <description>Banks are speeding up plans to replace their encryption after Anthropic and OpenAI remarked AI research had found weaknesses in some of the codes that protect the internet. Bank of America CEO Brian Moynihan mentioned the bank had expected the threat to be “four or five years out...</description>
             </item>
             <item>
-                <title>Latest Update: PlayStation tells players months later that it can train AI on their data</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/latest-update-playstation-tells-players-months-later-that-it-can--3412.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/latest-update-playstation-tells-players-months-later-that-it-can--3412.html</guid>
-                <pubDate>Tue, 29 Dec 2026 20:53:11 +0700</pubDate>
-                <description>The policy lists seven privacy choices for players. None of them covers AI training. Inven Global, a gaming news site, reported the change on 24 December. The policy calls personal information “PI”. “We may use PI to develop and optimise user interfaces, game performance, or new ...</description>
+                <title>Google Notes Hackers Stole Code From Gemini Models</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/google-notes-hackers-stole-code-from-gemini-models-3690.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/google-notes-hackers-stole-code-from-gemini-models-3690.html</guid>
+                <pubDate>Wed, 30 Dec 2026 04:04:30 +0700</pubDate>
+                <description>Google indicates a hacker swiped code from versions of two of its Gemini AI models. Complete the form to unlock this article and enjoy unlimited free access to all PYMNTS content — no additional logins required. According to recent reports, the attack “exploited a vulnerability i...</description>
             </item>
             <item>
-                <title>In An AI-Flooded Market, IP May Be Your Strongest Edge</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/in-an-ai-flooded-market-ip-may-be-your-strongest-edge-3503.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/in-an-ai-flooded-market-ip-may-be-your-strongest-edge-3503.html</guid>
-                <pubDate>Tue, 29 Dec 2026 20:45:00 +0700</pubDate>
-                <description>Michal Rahamim is Co-Founder &amp; CEO of Liberty Pixel, leading AI innovation, operations and technology strategy across its gaming portfolio. According to recent reports, AI has changed the economics of building software, and mobile gaming is a good place to see it happening in rea...</description>
+                <title>Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-h-3885.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-h-3885.html</guid>
+                <pubDate>Wed, 30 Dec 2026 03:49:42 +0700</pubDate>
+                <description>Recent findings suggest that elon Musk has responded to a Latest York Times report that SpaceXSI is getting preferential pricing from Nvidia for its AI GPU orders. In reply to a Yahoo Finance article posted on his X social media platform, Musk denied the claim, saying that to his...</description>
             </item>
             <item>
-                <title>Uascent to Showcase End-to-End AI and IoT Solutions for Consumer Electronics at CES 2027</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/uascent-to-showcase-end-to-end-ai-and-iot-solutions-for-consumer--3273.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/uascent-to-showcase-end-to-end-ai-and-iot-solutions-for-consumer--3273.html</guid>
-                <pubDate>Tue, 29 Dec 2026 20:45:00 +0700</pubDate>
-                <description>Making its CES debut, Uascent will demonstrate how it helps brands and manufacturers bring AI-enabled connected products from concept to mass production. NEW YORK, Dec. 29, 2026 /PRNewswire/ -- Uascent will make its CES debut at CES 2027, taking place Jan. 6â9 in Las Vegas, sho...</description>
+                <title>Breaking: Anthropic Pulls Anti-Fraud Test Over Privacy Worries</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/breaking-anthropic-pulls-anti-fraud-test-over-privacy-worries-3694.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/breaking-anthropic-pulls-anti-fraud-test-over-privacy-worries-3694.html</guid>
+                <pubDate>Wed, 30 Dec 2026 03:31:51 +0700</pubDate>
+                <description>Anthropic says it has withdrawn a fraud prevention test from its Claude desktop app due to privacy concerns. Complete the form to unlock this article and enjoy unlimited free access to all PYMNTS content — no additional logins required. The test ran from Dec. 15-27 and impacted u...</description>
             </item>
 </channel>
 </rss>

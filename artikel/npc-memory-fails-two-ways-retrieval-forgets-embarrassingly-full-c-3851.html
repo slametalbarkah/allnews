@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NPC memory fails two ways: retrieval forgets embarrassingly, full-context remembers embarrassingly</title>
+    <meta name="description" content="Recent findings suggest that we build a mobile game where NPCs are generated, not scripted: the continuation of every scene is written under the player's w">
+    <meta name="keywords" content="memory, fails, ways, retrieval, forgets, embarrassingly">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews/artikel/npc-memory-fails-two-ways-retrieval-forgets-embarrassingly-full-c-3851.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="NPC memory fails two ways: retrieval forgets embarrassingly, full-context remembers embarrassingly">
+    <meta property="og:description" content="Recent findings suggest that we build a mobile game where NPCs are generated, not scripted: the continuation of every scene is written under the player's w">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnuov9q9e60um7au5eyuh.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews/artikel/npc-memory-fails-two-ways-retrieval-forgets-embarrassingly-full-c-3851.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-30T06:04:34+07:00">
+    <meta name="pubdate" content="2026-12-30T05:55:11+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "NPC memory fails two ways: retrieval forgets embarrassingly, full-context remembers embarrassingly", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnuov9q9e60um7au5eyuh.png"], "datePublished": "2026-12-30T05:55:11+07:00", "dateModified": "2026-12-30T06:04:34+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews/artikel/npc-memory-fails-two-ways-retrieval-forgets-embarrassingly-full-c-3851.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnews/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "NPC memory fails two ways: retrieval forgets embarrassingly, full-context remembers embarrassingly", "item": "https://slametalbarkah.github.io/allnews/artikel/npc-memory-fails-two-ways-retrieval-forgets-embarrassingly-full-c-3851.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding NPC memory fails two ways: retrieval forgets embarrassingly, full-context rememb?", "acceptedAnswer": {"@type": "Answer", "text": "Recent findings suggest that we build a mobile game where NPCs are generated, not scripted: the continuation of every scene is written under the player's whole chain of past decisions, and the characters in those scenes have to act like they remember being there. The memory architecture we run in pr"}}, {"@type": "Question", "name": "What are the key details about NPC memory fails two ways: retrieval forgets embarrassingly, full-context rememb?", "acceptedAnswer": {"@type": "Answer", "text": "The standard design is retrieval. You embed everything the player has ever said or done, and at scene time you pull the top-k most similar fragments into context. It is cheap, it scales, and it demos beautifully for exactly the length of a demo."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-30T05:55:11+07:00">
+    <meta property="article:modified_time" content="2026-12-30T06:04:34+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="NPC memory fails two ways: retrieval forgets embarrassingly, full-context remembers embarrassingly">
+    <meta name="twitter:description" content="Recent findings suggest that we build a mobile game where NPCs are generated, not scripted: the continuation of every scene is written under the player's w">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnuov9q9e60um7au5eyuh.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>NPC memory fails two ways: retrieval forgets embarrassingly, full-context remembers embarrassingly</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-30T05:55:11+07:00">30 Dec 2026, 05:55 (14 mins ago)</time> &bull; ⏱️ 5 min read (1054 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=NPC memory fails two ways: retrieval forgets embarrassingly, full-context remembers embarrassingly%20https://slametalbarkah.github.io/allnews/artikel/npc-memory-fails-two-ways-retrieval-forgets-embarrassingly-full-c-3851.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=NPC memory fails two ways: retrieval forgets embarrassingly, full-context remembers embarrassingly&url=https://slametalbarkah.github.io/allnews/artikel/npc-memory-fails-two-ways-retrieval-forgets-embarrassingly-full-c-3851.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Recent findings suggest that we build a mobile game where NPCs are generated, not scripted: the continuation of every scene is written under the player's whole chain of past decisions, and the characters in those scenes have to act like they remember being there.</li><li style='margin-bottom:6px;'>You embed everything the player has ever said or done, and at scene time you pull the top-k most similar fragments into context.</li><li style='margin-bottom:6px;'>Then production happens, and you learn what top-k retrieval actually does to a character: it makes memory relevance-ranked, and relevance is not how human memory works.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-3851"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-3851"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-3851"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="NPC memory fails two ways: retrieval forgets embarrassingly, full-context remembers embarrassingly" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnuov9q9e60um7au5eyuh.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-3851">Recent findings suggest that we build a mobile game where NPCs are generated, not scripted: the continuation of every scene is written under the player's whole chain of past decisions, and the characters in those scenes have to act like they remember being there. The memory architecture we run in production is neither of the two standard ones, because both standard ones fail in opposite directions — and the failure directions are worth understanding before you pick.</p>
+<p>The standard design is retrieval. You embed everything the player has ever said or done, and at scene time you pull the top-k most similar fragments into context. It is cheap, it scales, and it demos beautifully for exactly the length of a demo.</p>
+<p>Then production happens, and you learn what top-k retrieval actually does to a character: it makes memory relevance-ranked, and relevance is not how human memory works. The player's offhand joke in chapter two is not semantically similar to anything in chapter nine — until the moment it is the only thing that matters. The promise made in a throwaway line, the small kindness, the lie told to a merchant three towns back: these are low-similarity, high-consequence facts. Retrieval ranks them below whatever is topically near the current scene, which is usually scenery. Your NPC ends up remembering the furniture and forgetting the betrayal.</p>
+<p>It has been revealed that the embarrassing part is the shape of the forgetting. It isn't random noise, which would merely be sloppiness — it's inconsistent personhood. The character clearly remembers some things and blankly contradicts others, and the player reads that the only way a player can: not as a technical limitation, but as the character not caring. In a detective story this is annoying. In a romance — the genre where memory is the product — it's fatal.</p>
+<p>The obvious fix is to skip retrieval: keep everything in context, always. With long-context models this is physically possible for a single story arc. It fixes the forgetting. It introduces a problem nobody warns you about.</p>
+<p>The NPC now remembers everything — including the things a person would have the social grace to let go of. The joke the player made before the boss fight. The awkward phrasing. The lie the player told, which a human partner might decide, for the sake of the relationship, not to weaponize at the first opportunity. Total memory without judgment produces characters who are technically consistent and socially insufferable: they treat every past utterance as equally load-bearing. Picture talking to an archivist with a grudge.</p>
+<p>The real insight: human memory is not a storage system, it's an editing system. What makes a character feel like a person is not that they remember — it's that they clearly choose what to carry. Retrieval forgets embarrassingly; full-context remembers embarrassingly. Personhood is the layer that decides.</p>
+<p id="sec-mid-3851">Our production architecture is a hybrid, and the load-bearing decision is when the compression happens. The player's recent scenes — the last few exchanges — stay in context as full text, exactly as they happened. Everything older enters the context only as a compressed account. The vital part: that account is written by the model at the time the scene happens, as part of the same generation that writes the fiction. Not extracted afterwards, not embedded, not retrieved — authored. The scene and its compression are one creative act, which means the weighting of what matters is applied by the one entity that actually knows what the scene was doing.</p>
+<p>In a recent development, this is a different thing from both standard designs, and the difference is exactly the editing layer. A retrieval system decides what mattered later, by similarity, blind to authorial intent. A write-time compression decides in the moment, with full access to what the scene meant. The promise in the throwaway line gets weighted as a promise at the moment it's made — because the model writing the scene knows it's a promise — instead of hoping an embedding preserves it.</p>
+<p>Two properties fell out of this that we didn't fully design but now wouldn't give up:.</p>
+<p>It has been revealed that noise dies of natural causes. Because older scenes exist only as compressed accounts, the texture of trivial moments decays the way it does in a person. The joke before the boss fight fades unless it mattered. The system gets the social grace of forgetting without any explicit forgetting logic — compression is the forgetting, and it happens in the right direction: detail dies, meaning survives.</p>
+<p>Sources indicate that the failure mode changed direction. When the compressed account is wrong, it's wrong coherently — the NPC acts on a slightly-off reading of the relationship, the way a person with a biased memory does. Players forgive that instantly, because it's a human-shaped error. What they don't forgive is the database-shaped error: remembering the wrong thing at the wrong time with full confidence.</p>
+<p>In a recent development, the uncomfortable truth about NPC memory is that players can't tell you directly whether it's working. Nobody writes a review saying "the memory compression was well-weighted." They write "the characters feel alive" or "the game doesn't care what I do" — the memory system is invisible inside the texture of the whole. Which means you can't evaluate it by asking, and you can't evaluate it by benchmarks, because the failure is distributed across hundreds of small moments of disbelief.</p>
+<p>In a recent development, what you can do is the subtraction test: take scenes where memory should matter — a promise, a lie, a sacrifice — and remove the memory layer. If the scene reads the same, the memory was decoration. The majority of "memory" features in shipped games fail this test by construction: the scene was written to work without memory, because it had to ship either way, and the memory is a garnish. The test is brutal and worth it, because the scenes that genuinely change when memory is removed are the only ones your players are actually paying attention to.</p>
+<p id="sec-end-3851">Memory is the product. In any genre where relationships are the content — and that's most of interactive fiction worth playing — the memory system is the game, wearing the story as a costume. Build it like you believe that, and test it like you don't.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="what-is-a-context-window-why-an-ai-model-forgets-the-start-of-a-l-710.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">What Is a Context Window? Why an AI Model Forgets the Start of a Long Chat</a></li><li><a href="5-ways-amex-corporate-can-help-companies-better-handle-spending-3579.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">5 Ways Amex Corporate™ Can Help Companies Better Handle Spending</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/inkandchoice/npc-memory-fails-two-ways-retrieval-forgets-embarrassingly-full-context-remembers-embarrassingly-4gg6" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="lively-hsa-review-2027-fees-investing-and-interest-rates-3610.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #3610. Lively HSA Review 2027: Fees, Investing and Interest Ra</a></div>
+        <div><a href="could-csl-shares-outperform-the-asx-200-in-2027-3637.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #3637. Could CSL shares outperform the ASX 200 in 2027? &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="what-is-a-context-window-why-an-ai-model-forgets-the-start-of-a-l-710.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #710. What Is a Context Window? Why an AI Model Forgets the Start of a Long Chat
+        </a>
+        
+        <a href="peru-smelter-pollution-plaintiffs-secure-150-million-payout-after-3976.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3976. Peru smelter pollution plaintiffs secure $150 million payout after two-decade legal battle
+        </a>
+        
+        <a href="breaking-ego-24-inch-two-stage-cordless-snow-blower-hits-1499-low-3952.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3952. Breaking: EGO 24-inch two-stage cordless snow blower hits $1,499 low + others from $299, 48V 14-inch Greenworks chainsaw kit $179, more
+        </a>
+        
+        <a href="an-ai-checker-called-300-words-100-ai-and-the-full-essay-around-t-3832.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3832. An AI checker called 300 words 100% AI and the full essay around them 100% human
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="industry-news-china-is-using-7300-tons-of-molten-salt-to-make-roo-3937.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3937. Industry News: China is using 7,300 tons of molten salt to make room for wind and solar</a></li><li style="margin-bottom:5px;"><a href="displayport-vs-hdmi-for-gaming-laptop-which-should-you-use-3819.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3819. DisplayPort vs HDMI for Gaming Laptop: Which Should You Use?</a></li><li style="margin-bottom:5px;"><a href="industry-news-algorand-faces-resistance-at-011-needs-a-breakout-h-3650.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3650. Industry News: Algorand faces resistance at $0.11 – Needs a breakout HERE to establish uptrend</a></li><li style="margin-bottom:5px;"><a href="shared-hosting-to-cloud-hosting-migration-checklist-3823.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3823. Shared Hosting to Cloud Hosting Migration Checklist</a></li><li style="margin-bottom:5px;"><a href="cut-cloudflare-r2-storage-costs-move-cold-data-keep-the-abort-rul-3827.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3827. Cut Cloudflare R2 Storage Costs: Move Cold Data, Keep the Abort Rule</a></li><li style="margin-bottom:5px;"><a href="metlife-pet-insurance-review-one-policy-for-three-pets-but-pricey-3603.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3603. MetLife Pet Insurance Review – One Policy for Three Pets, but Pricey for One</a></li><li style="margin-bottom:5px;"><a href="industry-news-attitude-is-everything-jim-rohn-3580.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3580. Industry News: Attitude is Everything | Jim Rohn</a></li><li style="margin-bottom:5px;"><a href="21-million-consumers-let-ai-triage-bills-while-hidden-terms-cost--3677.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3677. 21 Million Consumers Let AI Triage Bills While Hidden Terms Cost Providers Cash</a></li><li style="margin-bottom:5px;"><a href="an-ai-checker-called-300-words-100-ai-and-the-full-essay-around-t-3832.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3832. An AI checker called 300 words 100% AI and the full essay around them 100% human</a></li><li style="margin-bottom:5px;"><a href="i-rebuilt-my-city-as-a-driving-game-167-drives-later-only-10-cars-3836.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3836. I Rebuilt My City as a Driving Game. 167 Drives Later, Only 10 Cars Have Parked.</a></li><li style="margin-bottom:5px;"><a href="latest-update-checking-sms-opt-out-records-before-game-order-rece-3845.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3845. Latest Update: Checking SMS Opt-Out Records Before Game Order Receipts — A Backend Decision</a></li><li style="margin-bottom:5px;"><a href="lively-hsa-review-2027-fees-investing-and-interest-rates-3610.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3610. Lively HSA Review 2027: Fees, Investing and Interest Rates</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

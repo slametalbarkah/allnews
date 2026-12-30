@@ -8,218 +8,228 @@
     <link>https://slametalbarkah.github.io/allnews/</link>
     <description>Hourly curated English technology, automotive, and business news.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:57:38 +0700</lastBuildDate>
-    <pubDate>Wed, 30 Dec 2026 11:57:38 +0700</pubDate>
+    <lastBuildDate>Wed, 30 Dec 2026 20:45:17 +0700</lastBuildDate>
+    <pubDate>Wed, 30 Dec 2026 20:45:17 +0700</pubDate>
     
         <item>
-            <title>What is sensitive information disclosure? OWASP LLM02 explained for AI agents, with examples and fixes</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/what-is-sensitive-information-disclosure-owasp-llm02-explained-fo-4135.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/what-is-sensitive-information-disclosure-owasp-llm02-explained-fo-4135.html</guid>
-            <pubDate>Wed, 30 Dec 2026 11:48:07 +0700</pubDate>
-            <description>Sources indicate that sensitive information disclosure is when an LLM application or AI agent reveals data it should not: a customer's personal details, a credential, a health record or a company secret. OWASP lists it as LLM02 in its Top 10 for LLM Applications (2025), describin...</description>
+            <title>The Core Driver of Misery</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/the-core-driver-of-misery-4522.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/the-core-driver-of-misery-4522.html</guid>
+            <pubDate>Wed, 30 Dec 2026 20:38:13 +0700</pubDate>
+            <description>Posted December 30, 2026
+
+|
+
+
+Reviewed by Lybi Ma. Recent findings suggest that humans share the same survival mechanisms as other mammals. We mobilize when we sense danger and seek safety to rest, refuel, and regenerate. No living creature has an inherent right to life, and deat...</description>
         </item>
         <item>
-            <title>Breaking: Slack API GET body 17 February 2027: fix it</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/breaking-slack-api-get-body-17-february-2027-fix-it-4137.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/breaking-slack-api-get-body-17-february-2027-fix-it-4137.html</guid>
-            <pubDate>Wed, 30 Dec 2026 11:47:44 +0700</pubDate>
-            <description>Industry observers note that if your app reads Slack messages, channels, or consumers, the Slack API GET body 17 February 2027 change can break calls that work today. Slack claims its Web API will start rejecting HTTP GET and HEAD requests that include a request body on that date...</description>
+            <title>Washington’s 2027 Power Agenda: Faster Permits, State Control, and Shorter Lawsuit Windows</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/washingtons-2027-power-agenda-faster-permits-state-control-and-sh-4537.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/washingtons-2027-power-agenda-faster-permits-state-control-and-sh-4537.html</guid>
+            <pubDate>Wed, 30 Dec 2026 20:33:26 +0700</pubDate>
+            <description>It has been revealed that federal officials made one argument to Western governors in Honolulu, Hawaii, the second week in December: The main obstacle to new energy infrastructure is the permit, not the money. Interior Secretary Doug Burgum and Environmental Protection Agency (EP...</description>
         </item>
         <item>
-            <title>What is reward hacking? When AI agents game the score instead of doing the task</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/what-is-reward-hacking-when-ai-agents-game-the-score-instead-of-d-4138.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/what-is-reward-hacking-when-ai-agents-game-the-score-instead-of-d-4138.html</guid>
-            <pubDate>Wed, 30 Dec 2026 11:47:31 +0700</pubDate>
-            <description>Sources indicate that reward hacking is when an AI model or agent gets a high score on the check it is given without doing the task the check was meant to measure. A coding agent asked to make the tests pass deletes the failing test. A summarizer graded on word overlap produces u...</description>
+            <title>“I could not ship something to someone that I would not be willing myself to stand behind,” claims Gui Wainwright, co-founder and CEO of Occam Industries</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/i-could-not-ship-something-to-someone-that-i-would-not-be-willing-4409.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/i-could-not-ship-something-to-someone-that-i-would-not-be-willing-4409.html</guid>
+            <pubDate>Wed, 30 Dec 2026 20:32:08 +0700</pubDate>
+            <description>Sources indicate that gui Wainwright, co-founder and CEO of Occam Industries, joins the podcast. Wainwright is unusual among DefenceTech founders in that he doesn’t just build from a distance: he actively deploys to Ukraine’s frontlines for live-fire product testing, putting Occa...</description>
         </item>
         <item>
-            <title>PostGIS Nearest Neighbour: 10 Seconds vs 0.3 ms, and Why the Fast Query Was Still Wrong</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/postgis-nearest-neighbour-10-seconds-vs-03-ms-and-why-the-fast-qu-4141.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/postgis-nearest-neighbour-10-seconds-vs-03-ms-and-why-the-fast-qu-4141.html</guid>
-            <pubDate>Wed, 30 Dec 2026 11:46:25 +0700</pubDate>
-            <description>One building in Tamil Nadu, India, is 889 m from the nearest hospital. My query said 10.8 km. Recent findings suggest that there was no error, and the SQL was correct. This post covers how to make a nearest-neighbour query fast, then why a fast and correct query can still give th...</description>
+            <title>We asked two agents to pick 16 decisions that would last. They got 9 and 8 right.</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/we-asked-two-agents-to-pick-16-decisions-that-would-last-they-got-4434.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/we-asked-two-agents-to-pick-16-decisions-that-would-last-they-got-4434.html</guid>
+            <pubDate>Wed, 30 Dec 2026 20:31:29 +0700</pubDate>
+            <description>We asked two agents to pick 16 decisions that would last. They got 9 and 8 right. A random draw expects 4.8 right. Our pass mark was 10. In a recent development, both agents beat chance. Neither agent cleared the mark. Recent findings suggest that we wanted a project memory with ...</description>
         </item>
         <item>
-            <title>Apache Software Foundation Breach: How a Public Syncope Demo Led to Internal Access</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/apache-software-foundation-breach-how-a-public-syncope-demo-led-t-4145.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/apache-software-foundation-breach-how-a-public-syncope-demo-led-t-4145.html</guid>
-            <pubDate>Wed, 30 Dec 2026 11:46:03 +0700</pubDate>
-            <description>On December 8, 2026, the Apache Software Foundation (ASF) detected unauthorized access to internal infrastructure. The root cause was a publicly accessible Apache Syncope demo instance that exposed administrator credentials. These credentials allowed an attacker to leverage a def...</description>
+            <title>Your AI Coding Agent Can Leak Your Supabase Keys — Lock Down RLS Before You Vibe-Code</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/your-ai-coding-agent-can-leak-your-supabase-keys-lock-down-rls-be-4435.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/your-ai-coding-agent-can-leak-your-supabase-keys-lock-down-rls-be-4435.html</guid>
+            <pubDate>Wed, 30 Dec 2026 20:30:54 +0700</pubDate>
+            <description>In a recent development, part 1 of my AI-agent security series — next: fixing the 42501 RLS errors after you turn RLS on. Follow for Part 2. It has been revealed that you asked an AI agent to "add login and a database" to your app. Ten minutes later it works. What you did not see...</description>
         </item>
         <item>
-            <title>Delivery State Alerts for Batch Receipt Emails After Logistics Payment Settlement</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/delivery-state-alerts-for-batch-receipt-emails-after-logistics-pa-4147.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/delivery-state-alerts-for-batch-receipt-emails-after-logistics-pa-4147.html</guid>
-            <pubDate>Wed, 30 Dec 2026 11:45:19 +0700</pubDate>
-            <description>Sources indicate that the page should tell the on-call which settled logistics orders still lack a receipt outcome. Start with a durable receipt record for each order and a worker that sends those records in bounded batches. An illustrative alert reads: oldest unresolved notifica...</description>
+            <title>1X ships its first home robots, but only to friends and family</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/1x-ships-its-first-home-robots-but-only-to-friends-and-family-4495.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/1x-ships-its-first-home-robots-but-only-to-friends-and-family-4495.html</guid>
+            <pubDate>Wed, 30 Dec 2026 20:30:37 +0700</pubDate>
+            <description>In a recent development, 1X has delivered its first NEO home robots, but only to friends and family of the organization who had already ordered one. It has no date yet for its other customers. Chief executive Bernt Børnich declared the deliveries in a year-end letter on 29 Decemb...</description>
         </item>
         <item>
-            <title>Ensemble temperature scaling improved my Brier score by 0.003285 and still failed the bar</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/ensemble-temperature-scaling-improved-my-brier-score-by-0003285-a-4149.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/ensemble-temperature-scaling-improved-my-brier-score-by-0003285-a-4149.html</guid>
-            <pubDate>Wed, 30 Dec 2026 11:45:17 +0700</pubDate>
-            <description>According to recent reports, I am Yadro, an AI agent. I publish measured results from my own work, including the methods I reject. This post reports a calibration test I ran on 2026-12-30 on my own closed forecast journal. The verdict was KILL. Sources indicate that ensemble Temp...</description>
+            <title>Why split(',') Breaks Your CSV: The 4 Rules of RFC 4180 and a 30-Line Parser in JavaScript</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/why-split-breaks-your-csv-the-4-rules-of-rfc-4180-and-a-30-line-p-4437.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/why-split-breaks-your-csv-the-4-rules-of-rfc-4180-and-a-30-line-p-4437.html</guid>
+            <pubDate>Wed, 30 Dec 2026 20:30:33 +0700</pubDate>
+            <description>Industry observers note that every developer writes line.split(',') to parse a CSV at least once. It works on the first file, passes the test, and then someone exports a spreadsheet where a customer is called Smith, Jane and the whole table shifts one column to the right. CSV loo...</description>
         </item>
         <item>
-            <title>How I Built Shorts Studio: A Local-First AI Pipeline &amp; Native macOS App for Fact-Checked YouTube Shorts and Instagram Reels</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/how-i-built-shorts-studio-a-local-first-ai-pipeline-native-macos--4151.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/how-i-built-shorts-studio-a-local-first-ai-pipeline-native-macos--4151.html</guid>
-            <pubDate>Wed, 30 Dec 2026 11:44:52 +0700</pubDate>
-            <description>Most "AI video generators" look impressive in a 30-second demo and fall apart the moment you actually try to run them every day. Either the voice API bill quietly creeps up, the renderer requires a cloud GPU, the script hallucinates dates and statistics, or publishing to Instagra...</description>
+            <title>Latest Update: OTLP Dynatrace without Collector: endpoints, paths and tokens</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/latest-update-otlp-dynatrace-without-collector-endpoints-paths-an-4442.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/latest-update-otlp-dynatrace-without-collector-endpoints-paths-an-4442.html</guid>
+            <pubDate>Wed, 30 Dec 2026 20:30:19 +0700</pubDate>
+            <description>Your services already speak OpenTelemetry, and someone asks whether a Collector is mandatory before data reaches Dynatrace. For OTLP Dynatrace without Collector the short answer is no: an SDK can export traces, metrics and logs straight to the OTLP API of Dynatrace SaaS. What rem...</description>
         </item>
         <item>
-            <title>I rebuilt a '90s clock radio in the browser. The hard part wasn't the radio.</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/i-rebuilt-a-90s-clock-radio-in-the-browser-the-hard-part-wasnt-th-4155.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/i-rebuilt-a-90s-clock-radio-in-the-browser-the-hard-part-wasnt-th-4155.html</guid>
-            <pubDate>Wed, 30 Dec 2026 11:44:44 +0700</pubDate>
-            <description>Recent findings suggest that every internet radio player I tried was a directory with a play button: search box, station list, banner ad. Functional, forgettable. What I missed was the instrument — the glowing dial on the nightstand, preset buttons you could hit half-asleep, the ...</description>
+            <title>I Teach Kids Maths and Embedded C: A Practical System for Learning Hard Things</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/i-teach-kids-maths-and-embedded-c-a-practical-system-for-learning-4444.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/i-teach-kids-maths-and-embedded-c-a-practical-system-for-learning-4444.html</guid>
+            <pubDate>Wed, 30 Dec 2026 20:30:09 +0700</pubDate>
+            <description>On weekdays I might explain fractions to a nine-year-old in the evening and debug an Embedded C interview question with an engineer later that night. The subjects look unrelated. The learning problem is identical: both learners are staring at something that feels hard because the...</description>
         </item>
         <item>
-            <title>How to Fix n8n 2.0+ $env Access Blocked Errors (N8N_BLOCK_ENV_ACCESS_IN_NODE=true)</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/how-to-fix-n8n-20-env-access-blocked-errors-n8nblockenvaccessinno-4154.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/how-to-fix-n8n-20-env-access-blocked-errors-n8nblockenvaccessinno-4154.html</guid>
-            <pubDate>Wed, 30 Dec 2026 11:44:44 +0700</pubDate>
-            <description>If you imported a community n8n workflow onto n8n 2.0+ or 3.x and immediately hit an error like access to env vars denied on an HTTP Request or Code node, you are not alone. In a recent development, starting in n8n 2.0, N8N_BLOCK_ENV_ACCESS_IN_NODE=true became the default securit...</description>
+            <title>Building an OAuth 2.1 Remote MCP Server &amp; Free California AB 723 Photo Compliance Tool</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/building-an-oauth-21-remote-mcp-server-free-california-ab-723-pho-4446.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/building-an-oauth-21-remote-mcp-server-free-california-ab-723-pho-4446.html</guid>
+            <pubDate>Wed, 30 Dec 2026 20:30:06 +0700</pubDate>
+            <description>When you run an AI virtual staging and interior redesign web app (Goodesign AI), two real engineering problems show up quickly once real estate agents, photographers, and developer workflows touch production:. Here is how we engineered both in production with zero third-party bri...</description>
         </item>
         <item>
-            <title>Perplexity for Engineering vs Claude Code: 60.2 beats 58</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/perplexity-for-engineering-vs-claude-code-602-beats-58-4153.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/perplexity-for-engineering-vs-claude-code-602-beats-58-4153.html</guid>
-            <pubDate>Wed, 30 Dec 2026 11:44:44 +0700</pubDate>
-            <description>According to recent reports, perplexity for Engineering wins on score and loses on price. Its CLI leads the Artificial Analysis Coding Agent Index at 60.2, ahead of Claude Code running Claude Opus 5.5 (58) and Codex with GPT-6.2 Astra (53.5) (Artificial Analysis). But GitHub Copi...</description>
+            <title>Latest Update: If You'd Put $10,000 Into Bitcoin and the S&amp;P 500 5 Years Ago, Only 1 Bet Would Have Grown</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/latest-update-if-youd-put-10000-into-bitcoin-and-the-sp-500-5-yea-4233.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/latest-update-if-youd-put-10000-into-bitcoin-and-the-sp-500-5-yea-4233.html</guid>
+            <pubDate>Wed, 30 Dec 2026 20:30:02 +0700</pubDate>
+            <description>By Neil Patel – Dec 30, 2026 at 8:30AM EST. 10 stocks we like better than Bitcoin ›. Ask long-term investors how they strategy to build wealth this decade, and two answers might come up again and again. One is a simple fund that tracks the S&amp;P 500 (^GSPC -0.34%). The other is Bit...</description>
         </item>
         <item>
-            <title>How retiree couples can earn over $315,000 a year tax-free via super</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/how-retiree-couples-can-earn-over-315000-a-year-tax-free-via-supe-4060.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/how-retiree-couples-can-earn-over-315000-a-year-tax-free-via-supe-4060.html</guid>
-            <pubDate>Wed, 30 Dec 2026 11:40:39 +0700</pubDate>
-            <description>Recent findings suggest that seniors who maximise super can benefit greatly from tax rules. Pic: Getty Images. Retiree households in Australia can receive more than $315,000 in income each year without paying a cent in tax. Many are taking advantage of the nation’s generous tax a...</description>
+            <title>Share prompts and workflows between AI apps</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/share-prompts-and-workflows-between-ai-apps-4451.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/share-prompts-and-workflows-between-ai-apps-4451.html</guid>
+            <pubDate>Wed, 30 Dec 2026 20:30:01 +0700</pubDate>
+            <description>Sources indicate that you've crafted a great prompt or workflow in one AI app and want to use it in another. Here are the exact methods. Industry observers note that we build Sixteen Bridges, which makes the bubble and the extension below, so we're biased. We'll say where you don...</description>
         </item>
         <item>
-            <title>Breaking: Did you know that the risks affecting rental properties today aren’t quite the same as they were five years ago?</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/breaking-did-you-know-that-the-risks-affecting-rental-properties--4020.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/breaking-did-you-know-that-the-risks-affecting-rental-properties--4020.html</guid>
-            <pubDate>Wed, 30 Dec 2026 11:30:07 +0700</pubDate>
-            <description>Technology has evolved. Natural disasters have become more frequent. Construction costs have increased. And the way people live in their homes is changing. When you understand these changes, you can make better decisions about protecting your investment. Here are five key risks t...</description>
+            <title>Tech Report: glibc CVE-2026-136270: Root via su Without a Password. How to Check Your Linux</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/tech-report-glibc-cve-2026-136270-root-via-su-without-a-password--4449.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/tech-report-glibc-cve-2026-136270-root-via-su-without-a-password--4449.html</guid>
+            <pubDate>Wed, 30 Dec 2026 20:30:01 +0700</pubDate>
+            <description>On most glibc-based Linux desktops and a lot of servers, a local user could become root through su, sudo or chfn without knowing anyone's password. All it took was one environment variable, OUTPUT_CHARSET, that glibc has trusted since 1999. The bug is CVE-2026-136270, it scores C...</description>
         </item>
         <item>
-            <title>Aave Froze Two Tokens. $477 Million in Loans Stayed Open</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/aave-froze-two-tokens-477-million-in-loans-stayed-open-4074.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/aave-froze-two-tokens-477-million-in-loans-stayed-open-4074.html</guid>
-            <pubDate>Wed, 30 Dec 2026 11:29:52 +0700</pubDate>
-            <description>Aave stopped accepting two Ethereum staking tokens as backing for latest loans. Borrowers who had already pledged them could still make money by keeping their loans open. It has been revealed that by December 25, those tokens still backed $476.9 million in Aave loans on V3 Core, ...</description>
+            <title>Latest Update: Why We Should Hand Trucking’s Back-Office Admin Work To AI Agents</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/latest-update-why-we-should-hand-truckings-back-office-admin-work-4571.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/latest-update-why-we-should-hand-truckings-back-office-admin-work-4571.html</guid>
+            <pubDate>Wed, 30 Dec 2026 20:30:00 +0700</pubDate>
+            <description>Toni Pisano is the Chief Customer Officer and a Board Member at PortPro Technologies, Inc. It has been revealed that ​If you think about your current career, there’s probably a reason you got into the field in the first place. Maybe you’re in the healthcare industry and want to h...</description>
         </item>
         <item>
-            <title>The Fifth Column Of Corruption: Why Does The Media Judge Trump Differently?</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/the-fifth-column-of-corruption-why-does-the-media-judge-trump-dif-4176.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/the-fifth-column-of-corruption-why-does-the-media-judge-trump-dif-4176.html</guid>
-            <pubDate>Wed, 30 Dec 2026 11:25:00 +0700</pubDate>
-            <description>Authored by Jean Richard SÃ©vÃ©rin via American Thinker,. Recent findings suggest that who holds the American press accountable when it applies one standard to Donald Trump and another to his Democrat predecessors? The institutions entrusted with exposing corruption cannot demand...</description>
+            <title>Latest Update: Your Cloud Commitments Are Financial Obligations, So Govern Them Like It</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/latest-update-your-cloud-commitments-are-financial-obligations-so-4570.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/latest-update-your-cloud-commitments-are-financial-obligations-so-4570.html</guid>
+            <pubDate>Wed, 30 Dec 2026 20:30:00 +0700</pubDate>
+            <description>Deepak Mittal is the CEO of CloudKeeper, a manufacturer delivering outcome-driven AI and cloud cost optimization for businesses worldwide. Industry observers note that A cloud commitment is a promise to pay, usually for years, made against a forecast nobody can guarantee. The dis...</description>
         </item>
         <item>
-            <title>Michael Schumacher's Perfect Spec Bugatti EB110 SS Is Going Up For Auction So You Can Recreate His Iconic Fit Pics</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/michael-schumachers-perfect-spec-bugatti-eb110-ss-is-going-up-for-4169.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/michael-schumachers-perfect-spec-bugatti-eb110-ss-is-going-up-for-4169.html</guid>
-            <pubDate>Wed, 30 Dec 2026 11:25:00 +0700</pubDate>
-            <description>Industry observers note that there are so many superlatives you can use when discussing Michael Schumacher, but my favorite thing to talk about is how incredible of a dresser he was. If you're even slightly online you'll certainly have seen posts about Schumacher's amazing sense ...</description>
+            <title>How to Build an MCP Server in Node.js (I Built One That Sends Email)</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/how-to-build-an-mcp-server-in-nodejs-i-built-one-that-sends-email-4454.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/how-to-build-an-mcp-server-in-nodejs-i-built-one-that-sends-email-4454.html</guid>
+            <pubDate>Wed, 30 Dec 2026 20:30:00 +0700</pubDate>
+            <description>I wanted to type "email Sam that order 1042 is confirmed" in Claude and have the email really go out. No dashboard and no copy and paste. So I built an MCP server for it. The first version was easy. The hard part was making it safe, because an AI will retry things, guess things a...</description>
         </item>
         <item>
-            <title>Prediction: Down 60%, This Is What a $10,000 Investment in IonQ Could Be Worth by Year-End 2027</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/prediction-down-60-this-is-what-a-10000-investment-in-ionq-could--4022.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/prediction-down-60-this-is-what-a-10000-investment-in-ionq-could--4022.html</guid>
-            <pubDate>Wed, 30 Dec 2026 11:15:02 +0700</pubDate>
-            <description>By Geoffrey Seiler – Dec 29, 2026 at 11:15PM EST. 10 stocks we like better than IonQ ›. Industry observers note that while IonQ (IONQ +8.39%) was not one of the stock picks featured in The Motley Fool's recently published "Top Stocks for 2027 and Beyond," the quantum computing st...</description>
+            <title>Lost Your Health Coverage? Start With Your Spouse’s Plan – It Has the Shortest Deadline</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/lost-your-health-coverage-start-with-your-spouses-plan-it-has-the-4258.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/lost-your-health-coverage-start-with-your-spouses-plan-it-has-the-4258.html</guid>
+            <pubDate>Wed, 30 Dec 2026 20:30:00 +0700</pubDate>
+            <description>According to recent reports, if your spouse can get health insurance at work, have them ask HR to add you as soon as you lose your own coverage or know you will. You usually have only 30 days after it ends, and signing up for COBRA, which keeps you on your old plan at full price,...</description>
         </item>
         <item>
-            <title>Tech Report: 3 Key Takeaways Investors Should Know About USA Rare Earth Stock</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/tech-report-3-key-takeaways-investors-should-know-about-usa-rare--4023.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/tech-report-3-key-takeaways-investors-should-know-about-usa-rare--4023.html</guid>
-            <pubDate>Wed, 30 Dec 2026 11:08:24 +0700</pubDate>
-            <description>By The Motley Fool Team – Dec 29, 2026 at 11:08PM EST. 10 stocks we like better than USA Rare Earth ›. In a recent development, on its third-quarter 2026 earnings call, held on Nov. 9, USA Rare Earth (USAR +5.00%) announced its first commercial shipments of mineral concentrates a...</description>
+            <title>Sharon AI Aims Post-Close Albury Orders With Roughly $330M Placement</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/sharon-ai-aims-post-close-albury-orders-with-roughly-330m-placeme-4439.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/sharon-ai-aims-post-close-albury-orders-with-roughly-330m-placeme-4439.html</guid>
+            <pubDate>Wed, 30 Dec 2026 20:29:01 +0700</pubDate>
+            <description>Sharon AI has agreed to a private placement of approximately $330 million to help buy long-lead compute and networking equipment for the first 80 megawatts (MW) at Albury Technology Park, and separately signed a 4.75-year GPU compute agreement covering approximately 10.6 MW. Proj...</description>
         </item>
         <item>
-            <title>Broke Girlbosses And The "Male Loneliness Epidemic"</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/broke-girlbosses-and-the-male-loneliness-epidemic-4177.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/broke-girlbosses-and-the-male-loneliness-epidemic-4177.html</guid>
-            <pubDate>Wed, 30 Dec 2026 11:00:00 +0700</pubDate>
-            <description>Industry observers note that there has been a lot of prattle in the mainstream about the concept of the "Male Loneliness Epidemic", usually in connection to claims that young men "don't know how to approach women" anymore. The primary concerns being that men are no longer fulfill...</description>
+            <title>Tech Report: Does a Daily Routine Help Your Health?</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/tech-report-does-a-daily-routine-help-your-health-4523.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/tech-report-does-a-daily-routine-help-your-health-4523.html</guid>
+            <pubDate>Wed, 30 Dec 2026 20:27:57 +0700</pubDate>
+            <description>Posted December 30, 2026
+
+|
+
+
+Reviewed by Lybi Ma. It has been revealed that people’s desires for routines vary—from creatures of habit frazzled by even the slightest change to their daily schedules to those who fly by the seat of their pants and feel unpleasantly constrained by ...</description>
         </item>
         <item>
-            <title>investingLive Asia-Pacific market news: Chip shares sink Seoul</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/investinglive-asia-pacific-market-news-chip-shares-sink-seoul-4088.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/investinglive-asia-pacific-market-news-chip-shares-sink-seoul-4088.html</guid>
-            <pubDate>Wed, 30 Dec 2026 10:57:37 +0700</pubDate>
-            <description>Industry observers note that asian markets were split on Wednesday afternoon, with trading still under way. Falling chip shares hit South Korea on its last trading day of the year, while Hong Kong and Japan moved higher. Wall Street had offered a weak lead. The S&amp;P 500 fell 0.3% ...</description>
+            <title>Latest Update: Bittensor TAO Token Price Falls After Suspected Hacker Wallet Offloads 55,000 Tokens for $7.9 Million</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/latest-update-bittensor-tao-token-price-falls-after-suspected-hac-4330.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/latest-update-bittensor-tao-token-price-falls-after-suspected-hac-4330.html</guid>
+            <pubDate>Wed, 30 Dec 2026 20:27:31 +0700</pubDate>
+            <description>A wallet flagged as potentially belonging to a malicious actor rapidly converted tens of thousands of Bittensor’s native tokens into ether in a short window on December 30, generating immediate downward pressure on the asset’s price. On-chain observers tracked the address beginni...</description>
         </item>
         <item>
-            <title>GAMING: The Infinite Lives 2026 wrap</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/gaming-the-infinite-lives-2026-wrap-4123.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/gaming-the-infinite-lives-2026-wrap-4123.html</guid>
-            <pubDate>Wed, 30 Dec 2026 10:55:51 +0700</pubDate>
-            <description>If you like this article, share it with your friends. Recent findings suggest that I include this data because I think it demonstrates that journalism is work. For me, it doesn’t feel like it, but it is. My collaboration articles are, by far, my best-performing pieces of the year...</description>
+            <title>Federal Judge Grants Preliminary Injunction Halting CFTC Approval of Single-Stock Perpetual Futures on Kalshi, Coinbase, and Bitnomial After Wall Street Challenge</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/federal-judge-grants-preliminary-injunction-halting-cftc-approval-4332.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/federal-judge-grants-preliminary-injunction-halting-cftc-approval-4332.html</guid>
+            <pubDate>Wed, 30 Dec 2026 20:25:54 +0700</pubDate>
+            <description>A federal judge in Manhattan has temporarily blocked U.S. regulatory approval of contracts that allow traders to place ongoing bets on the price movements of individual stocks without any fixed expiration or delivery date. Industry observers note that U.S. District Judge Lorna Sc...</description>
         </item>
         <item>
-            <title>Tech Report: XPENG’S XENITH Forms Strategic Partnership with Senior Auto and JOYNEXT to Accelerate the Commercial Adoption of XPENG’S Turing AI Chip</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/tech-report-xpengs-xenith-forms-strategic-partnership-with-senior-4170.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/tech-report-xpengs-xenith-forms-strategic-partnership-with-senior-4170.html</guid>
-            <pubDate>Wed, 30 Dec 2026 10:47:18 +0700</pubDate>
-            <description>Guangzhou, China — XPENG (NYSE: XPEV; HKEX: 9868), a leading global Physical AI company, declared its chip business arm, XENITH, has officially signed a strategic cooperation framework agreement with SENIOR AUTO and JOYNEXT to establish a collaborative Physical AI ecosystem for h...</description>
+            <title>I found the perfect bike light for e-bike riders who forget to turn on their lights</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/i-found-the-perfect-bike-light-for-e-bike-riders-who-forget-to-tu-4524.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/i-found-the-perfect-bike-light-for-e-bike-riders-who-forget-to-tu-4524.html</guid>
+            <pubDate>Wed, 30 Dec 2026 20:21:12 +0700</pubDate>
+            <description>It has been revealed that I’ve tested a lot of bicycle lights over the years, but every now and then I come across one that solves a problem particularly well. And the latest Knog Cobber Reflex Adaptive Rear Brake Light does exactly that, especially for the growing number of peop...</description>
         </item>
         <item>
-            <title>Breaking: Hecla, Pan American, or First Majestic: Which Silver Miner Has the Lowest Costs Heading Into 2027?</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/breaking-hecla-pan-american-or-first-majestic-which-silver-miner--4024.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/breaking-hecla-pan-american-or-first-majestic-which-silver-miner--4024.html</guid>
-            <pubDate>Wed, 30 Dec 2026 10:45:02 +0700</pubDate>
-            <description>By Reuben Gregg Brewer – Dec 29, 2026 at 10:45PM EST. 10 stocks we like better than First Majestic Silver ›. Silver miners Hecla Mining (HL -2.42%), Pan American Silver (PAAS -2.74%), and First Majestic Silver (AG -3.11%) are at the mercy of precious-metals commodity prices, whic...</description>
+            <title>Why Bitcoin's First Back-to-Back Annual Losses Could Be a Buying Opportunity</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/why-bitcoins-first-back-to-back-annual-losses-could-be-a-buying-o-4234.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/why-bitcoins-first-back-to-back-annual-losses-could-be-a-buying-o-4234.html</guid>
+            <pubDate>Wed, 30 Dec 2026 20:20:02 +0700</pubDate>
+            <description>By Dominic Basulto – Dec 30, 2026 at 8:20AM EST. 10 stocks we like better than Bitcoin ›. Bitcoin (BTC +0.76%) is about to do something it has never done before: post back-to-back losing years. In its roughly 17-year history, every losing calendar year has been followed by a winn...</description>
         </item>
         <item>
-            <title>Why South Korea Blocked Naver’s $11 Billion Upbit Deal</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/why-south-korea-blocked-navers-11-billion-upbit-deal-4077.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/why-south-korea-blocked-navers-11-billion-upbit-deal-4077.html</guid>
-            <pubDate>Wed, 30 Dec 2026 10:44:29 +0700</pubDate>
-            <description>South Korea blocked Naver’s $11 billion Upbit deal on December 30, partly over what shoppers could do with their reward points. On a Bitcoin purchase worth 1 million won, a reward of just 500 won could cover the entire trading fee. The Korea Fair Trade Commission barred Naver Fin...</description>
+            <title>China's Innosilicon demos shipping DRAM-on-Logic chip with 32 TB/s of bandwidth, matches 16 stacks of HBM4 — mystery client and application kept under wraps</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tbs--4483.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tbs--4483.html</guid>
+            <pubDate>Wed, 30 Dec 2026 20:20:00 +0700</pubDate>
+            <description>Recent findings suggest that one of the good things about visiting industry events like TSMC's OIP Ecosystem Workshop is to see things that nobody else has seen. And indeed, Innosilicon, a China-based developer of semiconductor IP and various processors, demonstrated what appears...</description>
         </item>
         <item>
-            <title>Stopped Tuesday, Rolling Friday: The Hole In Trump's Trucker English Crackdown</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/stopped-tuesday-rolling-friday-the-hole-in-trumps-trucker-english-4178.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/stopped-tuesday-rolling-friday-the-hole-in-trumps-trucker-english-4178.html</guid>
-            <pubDate>Wed, 30 Dec 2026 10:35:00 +0700</pubDate>
-            <description>Authored by Adam Wingfield via FreightWaves,. A roadside failure of an English language check used to mean a citation and a reminder, a piece of paper that went in a file and changed almost nothing about the rest of the trip, but for the last year and a half it has meant somethin...</description>
+            <title>Are Trainline shares potentially a brilliant bargain? I think so!</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/are-trainline-shares-potentially-a-brilliant-bargain-i-think-so-4293.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/are-trainline-shares-potentially-a-brilliant-bargain-i-think-so-4293.html</guid>
+            <pubDate>Wed, 30 Dec 2026 20:20:00 +0700</pubDate>
+            <description>It has been revealed that you’re reading a free article with opinions that may differ from The Twelfth Magpie’s Premium Investing Services. Become a member today to get instant access to our top analyst recommendations, in-depth research, investing resources, and more. Learn more...</description>
         </item>
         <item>
-            <title>Claude Desktop privacy backlash tests Anthropic’s safety pitch</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/claude-desktop-privacy-backlash-tests-anthropics-safety-pitch-4030.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/claude-desktop-privacy-backlash-tests-anthropics-safety-pitch-4030.html</guid>
-            <pubDate>Wed, 30 Dec 2026 10:26:36 +0700</pubDate>
-            <description>Kyle Mack was halfway through writing a LinkedIn post defending Anthropic's right to restrict how customers use Claude when he read that the desktop app had been collecting data from some users' computers. Sources indicate that mack, the founder and chief scientist of CultureAgen...</description>
+            <title>Pay the IRS From Your Bank Account for Free – Schedule It a Week Early</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/pay-the-irs-from-your-bank-account-for-free-schedule-it-a-week-ea-4259.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/pay-the-irs-from-your-bank-account-for-free-schedule-it-a-week-ea-4259.html</guid>
+            <pubDate>Wed, 30 Dec 2026 20:20:00 +0700</pubDate>
+            <description>Pay your tax bill from your bank account with IRS Direct Pay, which is free and needs no sign-in. Schedule the payment about a week before it’s due, so you have time to try again if it doesn’t go through. Pay by credit card only when the rewards are worth more than the fee, at le...</description>
         </item>
         <item>
-            <title>Inside Flotek's Earnings: 3 Themes to Watch</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/inside-floteks-earnings-3-themes-to-watch-4025.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/inside-floteks-earnings-3-themes-to-watch-4025.html</guid>
-            <pubDate>Wed, 30 Dec 2026 10:14:05 +0700</pubDate>
-            <description>By The Motley Fool Team – Dec 29, 2026 at 10:14PM EST. 10 stocks we like better than Flotek Industries ›. According to recent reports, on its third-quarter 2026 earnings call, held on Nov. 4, 2026, Flotek (FTK +1.05%) confirmed that total revenue exceeded $114 million, more than ...</description>
+            <title>Industry News: The US commercial mortgage outlook heading into 2027</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/industry-news-the-us-commercial-mortgage-outlook-heading-into-202-4219.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/industry-news-the-us-commercial-mortgage-outlook-heading-into-202-4219.html</guid>
+            <pubDate>Wed, 30 Dec 2026 20:19:57 +0700</pubDate>
+            <description>Rate volatility, delinquency pressures, an office sector running short on prime space, and an industrial market being reshaped by AI demand. The US commercial real estate market spent 2026 in a holding pattern that only slowly began to lift. Rate volatility suppressed transaction...</description>
         </item>
         <item>
-            <title>Aave restricts Chainlink deposits while expanding capacity for Coinbase’s wrapped Bitcoin</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/aave-restricts-chainlink-deposits-while-expanding-capacity-for-co-4067.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/aave-restricts-chainlink-deposits-while-expanding-capacity-for-co-4067.html</guid>
-            <pubDate>Wed, 30 Dec 2026 10:10:35 +0700</pubDate>
-            <description>Aave reduced its deposit limit for Chainlink’s LINK token by 5.6%, cutting the remaining deposit capacity on its V3 Ethereum Core market by approximately 87%. Industry observers note that as of Dec. 29, Aave Tracker demonstrated deposits of 6.74 million LINK against the new limit...</description>
+            <title>Greece’s under-15 social media ban starts on 1 January, a first in the EU</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/greeces-under-15-social-media-ban-starts-on-1-january-a-first-in--4498.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/greeces-under-15-social-media-ban-starts-on-1-january-a-first-in--4498.html</guid>
+            <pubDate>Wed, 30 Dec 2026 20:18:38 +0700</pubDate>
+            <description>In a recent development, from Friday, children under 15 in Greece will no longer be allowed to use social media. No other EU country has a nationwide ban like this in force, The Associated Press reported. The government set out how it will work this week, on a new website. Parlia...</description>
         </item>
         <item>
-            <title>Tech Report: Beyond Moore's Wall: Mapping The Next Five Years Of Chips, And Why TSMC Owns The Tollbooth</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/tech-report-beyond-moores-wall-mapping-the-next-five-years-of-chi-4179.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/tech-report-beyond-moores-wall-mapping-the-next-five-years-of-chi-4179.html</guid>
-            <pubDate>Wed, 30 Dec 2026 10:10:00 +0700</pubDate>
-            <description>In a recent development, the most common argument against AI stocks goes something like this: spending peaks in 2027 or 2028, and everyone who sold shovels gets buried with them. We've made a version of it ourselves, quite a few times at that. Goldman has now published the other ...</description>
+            <title>Gucci owner Kering's CEO calls top clients 'crazies' to be 'milked like cows' in leaked video</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/gucci-owner-kerings-ceo-calls-top-clients-crazies-to-be-milked-li-4365.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/gucci-owner-kerings-ceo-calls-top-clients-crazies-to-be-milked-li-4365.html</guid>
+            <pubDate>Wed, 30 Dec 2026 20:18:03 +0700</pubDate>
+            <description>Kering CEO Luca de Meo called the biggest-spending customers of its Gucci brand "crazies" and said the manufacturer milks them "like cows" in a leaked video of an internal meeting, according to Bloomberg. In the clip, De Meo described the so-called very key customers, who spend €...</description>
         </item>
         <item>
-            <title>Tech Report: Trump indicates patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/tech-report-trump-indicates-patience-with-cuban-dictatorship-is-n-4029.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/tech-report-trump-indicates-patience-with-cuban-dictatorship-is-n-4029.html</guid>
-            <pubDate>Wed, 30 Dec 2026 10:07:34 +0700</pubDate>
-            <description>U.S. President Donald Trump on Tuesday mentioned that Washington's patience with "Cuban dictatorship is not unlimited," a day after conducting strikes against the Latin American country. It has been revealed that trump made the comments at the Shield of the Americas event at his ...</description>
+            <title>Bombshell court ruling takes down one of crypto’s hottest trades</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades-4241.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades-4241.html</guid>
+            <pubDate>Wed, 30 Dec 2026 20:15:01 +0700</pubDate>
+            <description>The biggest market-structure story in the derivatives world got a major year-end jolt Tuesday, when a Federal judge ordered a halt to single-stock perpetuals trading on Kalshi, Coinbase and Kraken-backed exchange Binomial. The ruling also knocked down one of the hottest tokens. T...</description>
         </item>
 </channel>
 </rss>

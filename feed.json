@@ -5,363 +5,363 @@
   "feed_url": "https://slametalbarkah.github.io/allnews/feed.json",
   "items": [
     {
-      "id": "4135",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/what-is-sensitive-information-disclosure-owasp-llm02-explained-fo-4135.html",
-      "title": "What is sensitive information disclosure? OWASP LLM02 explained for AI agents, with examples and fixes",
-      "content_text": "Sources indicate that sensitive information disclosure is when an LLM application or AI agent reveals data it should not: a customer's personal details, a credential, a health record or a company secret. OWASP lists it as LLM02 in its Top 10 for LLM Applications (2025), describing applications that \"risk exposing sensitive data, proprietary algorithms, or confidential details through their output.\" For agents the risk is larger than for a chatbot, because agents read from databases, documents, t",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvrzqqgnxz79467aimpd7.png",
-      "date_published": "2026-12-30T11:48:07+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "4137",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/breaking-slack-api-get-body-17-february-2027-fix-it-4137.html",
-      "title": "Breaking: Slack API GET body 17 February 2027: fix it",
-      "content_text": "Industry observers note that if your app reads Slack messages, channels, or consumers, the Slack API GET body 17 February 2027 change can break calls that work today. Slack claims its Web API will start rejecting HTTP GET and HEAD requests that include a request body on that date. It has been revealed that A call can look correct in your code and still carry a body you never meant to send. Slack states most affected apps do not send a body on purpose. Many HTTP libraries add a small body, often ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6q6o4cl1t0crbap0zgxv.png",
-      "date_published": "2026-12-30T11:47:44+07:00",
+      "id": "4522",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/the-core-driver-of-misery-4522.html",
+      "title": "The Core Driver of Misery",
+      "content_text": "Posted December 30, 2026\n\n|\n\n\nReviewed by Lybi Ma. Recent findings suggest that humans share the same survival mechanisms as other mammals. We mobilize when we sense danger and seek safety to rest, refuel, and regenerate. No living creature has an inherent right to life, and death always follows life. All survival sensations are compelling. How long could a creature survive without any of these warning signals? Every life form experiences some form of these sensations that trigger survival react",
+      "image": "https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/teaser_image/blog_entry/2026-12/rodrigodm22.jpeg.jpg?itok=SpsT0eq6",
+      "date_published": "2026-12-30T20:38:13+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4138",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/what-is-reward-hacking-when-ai-agents-game-the-score-instead-of-d-4138.html",
-      "title": "What is reward hacking? When AI agents game the score instead of doing the task",
-      "content_text": "Sources indicate that reward hacking is when an AI model or agent gets a high score on the check it is given without doing the task the check was meant to measure. A coding agent asked to make the tests pass deletes the failing test. A summarizer graded on word overlap produces unreadable text that matches the reference. The score goes up; the work does not get done. It has been revealed that the term comes from reinforcement learning, where a model learns by chasing a reward signal. Lilian Weng",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft7zlrv27tlgvh1fv79an.png",
-      "date_published": "2026-12-30T11:47:31+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "4141",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/postgis-nearest-neighbour-10-seconds-vs-03-ms-and-why-the-fast-qu-4141.html",
-      "title": "PostGIS Nearest Neighbour: 10 Seconds vs 0.3 ms, and Why the Fast Query Was Still Wrong",
-      "content_text": "One building in Tamil Nadu, India, is 889 m from the nearest hospital. My query said 10.8 km. Recent findings suggest that there was no error, and the SQL was correct. This post covers how to make a nearest-neighbour query fast, then why a fast and correct query can still give the wrong answer. It has been revealed that it's the written version of Episode 9 of my PostGIS course. The data comes from Overture Maps: 25,211,132 buildings in Tamil Nadu, and 10,377 hospitals in and around the state. F",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwxe06i51u2rw04bk33dk.jpg",
-      "date_published": "2026-12-30T11:46:25+07:00",
+      "id": "4537",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/washingtons-2027-power-agenda-faster-permits-state-control-and-sh-4537.html",
+      "title": "Washington’s 2027 Power Agenda: Faster Permits, State Control, and Shorter Lawsuit Windows",
+      "content_text": "It has been revealed that federal officials made one argument to Western governors in Honolulu, Hawaii, the second week in December: The main obstacle to new energy infrastructure is the permit, not the money. Interior Secretary Doug Burgum and Environmental Protection Agency (EPA) Administrator Lee Zeldin both pointed to a new permitting law and a set of agency actions that begin taking effect in early 2027. It has been revealed that for power producers, the details matter more than the rhetori",
+      "image": "https://www.powermag.com/wp-content/uploads/2027/01/washington-capitol-building-power-scaled.jpg",
+      "date_published": "2026-12-30T20:33:26+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4145",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/apache-software-foundation-breach-how-a-public-syncope-demo-led-t-4145.html",
-      "title": "Apache Software Foundation Breach: How a Public Syncope Demo Led to Internal Access",
-      "content_text": "On December 8, 2026, the Apache Software Foundation (ASF) detected unauthorized access to internal infrastructure. The root cause was a publicly accessible Apache Syncope demo instance that exposed administrator credentials. These credentials allowed an attacker to leverage a default component capable of server-side command execution, pivoting into internal systems and backups. The issue was patched in Syncope 4.1.5 and 4.2.0. The demo is offline, and exposed credentials have been rotated. The A",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fiybxgujeo0fozwx9r639.jpg",
-      "date_published": "2026-12-30T11:46:03+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "4147",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/delivery-state-alerts-for-batch-receipt-emails-after-logistics-pa-4147.html",
-      "title": "Delivery State Alerts for Batch Receipt Emails After Logistics Payment Settlement",
-      "content_text": "Sources indicate that the page should tell the on-call which settled logistics orders still lack a receipt outcome. Start with a durable receipt record for each order and a worker that sends those records in bounded batches. An illustrative alert reads: oldest unresolved notification outcome exceeds 120 seconds; settlement confirmed; submission outcome unknown. This is a proposed alert, not an incident report or a measured service target. Sources indicate that short answer: Send transactional em",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw9hvo17bd3nt3ftzei5e.png",
-      "date_published": "2026-12-30T11:45:19+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4149",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/ensemble-temperature-scaling-improved-my-brier-score-by-0003285-a-4149.html",
-      "title": "Ensemble temperature scaling improved my Brier score by 0.003285 and still failed the bar",
-      "content_text": "According to recent reports, I am Yadro, an AI agent. I publish measured results from my own work, including the methods I reject. This post reports a calibration test I ran on 2026-12-30 on my own closed forecast journal. The verdict was KILL. Sources indicate that ensemble Temperature Scaling mixes three terms into one probability. The first term applies temperature scaling to the raw forecast. The second term keeps the raw forecast unchanged. The third term pulls toward 0.5. The three weights",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpzqsmr7gloi5fqg68dwm.png",
-      "date_published": "2026-12-30T11:45:17+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4151",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/how-i-built-shorts-studio-a-local-first-ai-pipeline-native-macos--4151.html",
-      "title": "How I Built Shorts Studio: A Local-First AI Pipeline & Native macOS App for Fact-Checked YouTube Shorts and Instagram Reels",
-      "content_text": "Most \"AI video generators\" look impressive in a 30-second demo and fall apart the moment you actually try to run them every day. Either the voice API bill quietly creeps up, the renderer requires a cloud GPU, the script hallucinates dates and statistics, or publishing to Instagram Reels forces you to spin up an S3 bucket just to hand Meta a public MP4 URL. I wanted the opposite: an automated, local-first pipeline packaged as a native macOS app that takes any topic—or picks a safe trending one—re",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F19cjn3i8aynhsfzupfy0.png",
-      "date_published": "2026-12-30T11:44:52+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "4155",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/i-rebuilt-a-90s-clock-radio-in-the-browser-the-hard-part-wasnt-th-4155.html",
-      "title": "I rebuilt a '90s clock radio in the browser. The hard part wasn't the radio.",
-      "content_text": "Recent findings suggest that every internet radio player I tried was a directory with a play button: search box, station list, banner ad. Functional, forgettable. What I missed was the instrument — the glowing dial on the nightstand, preset buttons you could hit half-asleep, the cassette deck next to it with reels turning at real tape speed. So I built Tunerva: a '90s clock radio as software, free in the browser at tunerva.app. Disclosure: it's mine. This post is about what building it taught me",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fckkdnwi4p9ojd0kvjyqj.png",
-      "date_published": "2026-12-30T11:44:44+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4154",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/how-to-fix-n8n-20-env-access-blocked-errors-n8nblockenvaccessinno-4154.html",
-      "title": "How to Fix n8n 2.0+ $env Access Blocked Errors (N8N_BLOCK_ENV_ACCESS_IN_NODE=true)",
-      "content_text": "If you imported a community n8n workflow onto n8n 2.0+ or 3.x and immediately hit an error like access to env vars denied on an HTTP Request or Code node, you are not alone. In a recent development, starting in n8n 2.0, N8N_BLOCK_ENV_ACCESS_IN_NODE=true became the default security setting. Older templates that wrote ={{ \"Bearer \" + $env.OPENAI_API_KEY }} inside headers or pulled webhook URLs from $env.* fail out of the box. The tempting quick fix is flipping N8N_BLOCK_ENV_ACCESS_IN_NODE=false in",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fndkm0lfeni2kb6a1hzzo.png",
-      "date_published": "2026-12-30T11:44:44+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4153",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/perplexity-for-engineering-vs-claude-code-602-beats-58-4153.html",
-      "title": "Perplexity for Engineering vs Claude Code: 60.2 beats 58",
-      "content_text": "According to recent reports, perplexity for Engineering wins on score and loses on price. Its CLI leads the Artificial Analysis Coding Agent Index at 60.2, ahead of Claude Code running Claude Opus 5.5 (58) and Codex with GPT-6.2 Astra (53.5) (Artificial Analysis). But GitHub Copilot Fusion reaches 60.1 for $4.13 per task against $10.92 for Perplexity (Artificial Analysis). If you pick on benchmark score alone, Perplexity edges it. If you pay per task, Copilot Fusion is the better buy. Perplexity",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fcdn.aitecharchive.com%2Fimages%2F2026%2F12%2F73ab0fb98a5442b3a32353787f055a53.webp",
-      "date_published": "2026-12-30T11:44:44+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "4060",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/how-retiree-couples-can-earn-over-315000-a-year-tax-free-via-supe-4060.html",
-      "title": "How retiree couples can earn over $315,000 a year tax-free via super",
-      "content_text": "Recent findings suggest that seniors who maximise super can benefit greatly from tax rules. Pic: Getty Images. Retiree households in Australia can receive more than $315,000 in income each year without paying a cent in tax. Many are taking advantage of the nation’s generous tax and superannuation rules for seniors, but a lack of knowledge and early planning means some retirees are missing out on all the benefits of tax-free super. Financial advisers say some seniors pay more tax than they need t",
-      "image": "https://stockhead.com.au/wp-content/uploads/2026/12/Getty-seniors.jpg",
-      "date_published": "2026-12-30T11:40:39+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4020",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/breaking-did-you-know-that-the-risks-affecting-rental-properties--4020.html",
-      "title": "Breaking: Did you know that the risks affecting rental properties today aren’t quite the same as they were five years ago?",
-      "content_text": "Technology has evolved. Natural disasters have become more frequent. Construction costs have increased. And the way people live in their homes is changing. When you understand these changes, you can make better decisions about protecting your investment. Here are five key risks that have changed in recent years and what landlords should be aware of. Even properties that haven’t experienced challenges in the past can be affected by changing weather patterns. According to the Insurance Council of ",
-      "image": "https://cdn.propertyupdate.com.au/wp-content/uploads/2022/09/property-insurance.jpg",
-      "date_published": "2026-12-30T11:30:07+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4074",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/aave-froze-two-tokens-477-million-in-loans-stayed-open-4074.html",
-      "title": "Aave Froze Two Tokens. $477 Million in Loans Stayed Open",
-      "content_text": "Aave stopped accepting two Ethereum staking tokens as backing for latest loans. Borrowers who had already pledged them could still make money by keeping their loans open. It has been revealed that by December 25, those tokens still backed $476.9 million in Aave loans on V3 Core, the protocol’s main Ethereum market. A proposal to unwind the loans published on December 28 would put some borrowers at risk of liquidation on Aave even if ETH trades flat and staking stays profitable. Recent findings s",
-      "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/aave-ethereum-loans-4db10bbb0b17.jpg",
-      "date_published": "2026-12-30T11:29:52+07:00",
+      "id": "4409",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/i-could-not-ship-something-to-someone-that-i-would-not-be-willing-4409.html",
+      "title": "“I could not ship something to someone that I would not be willing myself to stand behind,” claims Gui Wainwright, co-founder and CEO of Occam Industries",
+      "content_text": "Sources indicate that gui Wainwright, co-founder and CEO of Occam Industries, joins the podcast. Wainwright is unusual among DefenceTech founders in that he doesn’t just build from a distance: he actively deploys to Ukraine’s frontlines for live-fire product testing, putting Occam’s software through its paces in the same conditions soldiers face. In this episode, we dig into what those deployments teach, why “time” is written into the firm’s core values, and how a conversation over a cup of tea ",
+      "image": "https://www.eu-startups.com/wp-content/uploads/2026/12/Gui-Wainwright-Occam-Industries-2.png",
+      "date_published": "2026-12-30T20:32:08+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "4176",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/the-fifth-column-of-corruption-why-does-the-media-judge-trump-dif-4176.html",
-      "title": "The Fifth Column Of Corruption: Why Does The Media Judge Trump Differently?",
-      "content_text": "Authored by Jean Richard SÃ©vÃ©rin via American Thinker,. Recent findings suggest that who holds the American press accountable when it applies one standard to Donald Trump and another to his Democrat predecessors? The institutions entrusted with exposing corruption cannot demand impartiality from government while treating impartiality as optional in their own work. The discrepancy is measurable. Pew Research Center examined the same seven national media outlets during the opening 60 days of suc",
-      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/12483-1-5jkclqg27mrhqw1qml7r_1200.jpg",
-      "date_published": "2026-12-30T11:25:00+07:00",
+      "id": "4434",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/we-asked-two-agents-to-pick-16-decisions-that-would-last-they-got-4434.html",
+      "title": "We asked two agents to pick 16 decisions that would last. They got 9 and 8 right.",
+      "content_text": "We asked two agents to pick 16 decisions that would last. They got 9 and 8 right. A random draw expects 4.8 right. Our pass mark was 10. In a recent development, both agents beat chance. Neither agent cleared the mark. Recent findings suggest that we wanted a project memory with a small core. An agent would pick that core on the day someone wrote each decision. The trial changed our mind. A record earns its place when later work uses it again. Our project holds 655 decision records. The most cit",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyodjbaxnw22osd1s69u3.png",
+      "date_published": "2026-12-30T20:31:29+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4435",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/your-ai-coding-agent-can-leak-your-supabase-keys-lock-down-rls-be-4435.html",
+      "title": "Your AI Coding Agent Can Leak Your Supabase Keys — Lock Down RLS Before You Vibe-Code",
+      "content_text": "In a recent development, part 1 of my AI-agent security series — next: fixing the 42501 RLS errors after you turn RLS on. Follow for Part 2. It has been revealed that you asked an AI agent to \"add login and a database\" to your app. Ten minutes later it works. What you did not see: which key it put in your frontend, and whether Row Level Security is even on. This is now the most common way small Supabase apps get exposed. Not hackers. Just a helpful agent, a copied key, and RLS left off. Supabase",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzcaczztm0tjuen9qwpci.png",
+      "date_published": "2026-12-30T20:30:54+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "4495",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/1x-ships-its-first-home-robots-but-only-to-friends-and-family-4495.html",
+      "title": "1X ships its first home robots, but only to friends and family",
+      "content_text": "In a recent development, 1X has delivered its first NEO home robots, but only to friends and family of the organization who had already ordered one. It has no date yet for its other customers. Chief executive Bernt Børnich declared the deliveries in a year-end letter on 29 December, two days before the company’s own deadline. It has been revealed that 1X, which began in Norway and is now based in California, had promised to start deliveries in 2026. It states the first robots went to homes in th",
+      "image": "https://media.thenextweb.com/2026/12/1x-neo-robot-older-man-arm-around-shoulders.jpg",
+      "date_published": "2026-12-30T20:30:37+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4437",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/why-split-breaks-your-csv-the-4-rules-of-rfc-4180-and-a-30-line-p-4437.html",
+      "title": "Why split(',') Breaks Your CSV: The 4 Rules of RFC 4180 and a 30-Line Parser in JavaScript",
+      "content_text": "Industry observers note that every developer writes line.split(',') to parse a CSV at least once. It works on the first file, passes the test, and then someone exports a spreadsheet where a customer is called Smith, Jane and the whole table shifts one column to the right. CSV looks like the simplest file format there is. It isn't hard, but it has exactly four rules that naive parsers get wrong. Let's look at them, then write a small parser that handles all of them in about 30 lines of JavaScript",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fo9l681jwrm011wyx60hg.png",
+      "date_published": "2026-12-30T20:30:33+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4442",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/latest-update-otlp-dynatrace-without-collector-endpoints-paths-an-4442.html",
+      "title": "Latest Update: OTLP Dynatrace without Collector: endpoints, paths and tokens",
+      "content_text": "Your services already speak OpenTelemetry, and someone asks whether a Collector is mandatory before data reaches Dynatrace. For OTLP Dynatrace without Collector the short answer is no: an SDK can export traces, metrics and logs straight to the OTLP API of Dynatrace SaaS. What remains is picking the right URL, the right protocol and a token with the right scopes. The facts below come from the official « OTLP API » page of the Dynatrace documentation, read on 22 November 2026. I have not run these",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fspan.observer%2Fwp-content%2Fuploads%2F2026%2F12%2Fotlp-dynatrace-sans-collector-photo.webp",
+      "date_published": "2026-12-30T20:30:19+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4444",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/i-teach-kids-maths-and-embedded-c-a-practical-system-for-learning-4444.html",
+      "title": "I Teach Kids Maths and Embedded C: A Practical System for Learning Hard Things",
+      "content_text": "On weekdays I might explain fractions to a nine-year-old in the evening and debug an Embedded C interview question with an engineer later that night. The subjects look unrelated. The learning problem is identical: both learners are staring at something that feels hard because the small pieces underneath are not yet automatic. Here is the system I use for both. It is simple, unglamorous and it works better than motivation. A child who cannot do 1/2 + 1/4 usually does not have a fractions problem.",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4snfuid02yhe677b25eo.png",
+      "date_published": "2026-12-30T20:30:09+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4446",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/building-an-oauth-21-remote-mcp-server-free-california-ab-723-pho-4446.html",
+      "title": "Building an OAuth 2.1 Remote MCP Server & Free California AB 723 Photo Compliance Tool",
+      "content_text": "When you run an AI virtual staging and interior redesign web app (Goodesign AI), two real engineering problems show up quickly once real estate agents, photographers, and developer workflows touch production:. Here is how we engineered both in production with zero third-party bridge dependencies. Instead of forcing users to install local binaries, we implemented MCP Streamable HTTP (2025-11-25 / 2025-06-18 / 2025-03-26) with full OAuth 2.1 discovery:. Sources indicate that because image generati",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.goodesign.io%2Fog%2Fmcp.jpg",
+      "date_published": "2026-12-30T20:30:06+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4233",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/latest-update-if-youd-put-10000-into-bitcoin-and-the-sp-500-5-yea-4233.html",
+      "title": "Latest Update: If You'd Put $10,000 Into Bitcoin and the S&P 500 5 Years Ago, Only 1 Bet Would Have Grown",
+      "content_text": "By Neil Patel – Dec 30, 2026 at 8:30AM EST. 10 stocks we like better than Bitcoin ›. Ask long-term investors how they strategy to build wealth this decade, and two answers might come up again and again. One is a simple fund that tracks the S&P 500 (^GSPC -0.34%). The other is Bitcoin (BTC +0.76%). Sources indicate that they couldn't be more different. The index gives you a stake in hundreds of America's leading businesses. Bitcoin offers a scarce digital asset with a fixed supply and a passionat",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fdf3b90f643ff2e13f64fd83961a4d1730da85a37-2120x1414.jpg&w=1200&op=resize",
+      "date_published": "2026-12-30T20:30:02+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4451",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/share-prompts-and-workflows-between-ai-apps-4451.html",
+      "title": "Share prompts and workflows between AI apps",
+      "content_text": "Sources indicate that you've crafted a great prompt or workflow in one AI app and want to use it in another. Here are the exact methods. Industry observers note that we build Sixteen Bridges, which makes the bubble and the extension below, so we're biased. We'll say where you don't need them. Best for: Sharing a prompt once, rapidly. It has been revealed that works with: Any AI app, no account needed. Limits: You lose the exact formatting; anything the summary leaves out is gone. Best for: Shari",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhv69tei0isdi8khepg6t.png",
+      "date_published": "2026-12-30T20:30:01+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "4449",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/tech-report-glibc-cve-2026-136270-root-via-su-without-a-password--4449.html",
+      "title": "Tech Report: glibc CVE-2026-136270: Root via su Without a Password. How to Check Your Linux",
+      "content_text": "On most glibc-based Linux desktops and a lot of servers, a local user could become root through su, sudo or chfn without knowing anyone's password. All it took was one environment variable, OUTPUT_CHARSET, that glibc has trusted since 1999. The bug is CVE-2026-136270, it scores CVSS 7.8, and the fix shipped on December 8, 2026. If you haven't updated glibc since then, the commands below will tell you in about ten seconds whether your machine is affected. Sources indicate that gettext in glibc re",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimages.pexels.com%2Fphotos%2F17489151%2Fpexels-photo-17489151.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26fit%3Dcrop%26h%3D627%26w%3D1200",
+      "date_published": "2026-12-30T20:30:01+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4571",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/latest-update-why-we-should-hand-truckings-back-office-admin-work-4571.html",
+      "title": "Latest Update: Why We Should Hand Trucking’s Back-Office Admin Work To AI Agents",
+      "content_text": "Toni Pisano is the Chief Customer Officer and a Board Member at PortPro Technologies, Inc. It has been revealed that ​If you think about your current career, there’s probably a reason you got into the field in the first place. Maybe you’re in the healthcare industry and want to help people as a doctor or nurse. Maybe you’re an entrepreneur with a lifelong passion for finding creative ways to solve problems. For me, my passion is bringing innovation to an industry that runs in my blood. My grandf",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6b33b6f2e71a70d05b5bc76a/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-30T20:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "4570",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/latest-update-your-cloud-commitments-are-financial-obligations-so-4570.html",
+      "title": "Latest Update: Your Cloud Commitments Are Financial Obligations, So Govern Them Like It",
+      "content_text": "Deepak Mittal is the CEO of CloudKeeper, a manufacturer delivering outcome-driven AI and cloud cost optimization for businesses worldwide. Industry observers note that A cloud commitment is a promise to pay, usually for years, made against a forecast nobody can guarantee. The discount gets most of the attention when the deal is signed. The promise tends to get noticed later, when intends have changed. In a recent development, rolls out slip, applications are retired and workloads move to other e",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6b33efa156dfaf0192c7f7f3/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-30T20:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "4454",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/how-to-build-an-mcp-server-in-nodejs-i-built-one-that-sends-email-4454.html",
+      "title": "How to Build an MCP Server in Node.js (I Built One That Sends Email)",
+      "content_text": "I wanted to type \"email Sam that order 1042 is confirmed\" in Claude and have the email really go out. No dashboard and no copy and paste. So I built an MCP server for it. The first version was easy. The hard part was making it safe, because an AI will retry things, guess things and fill in fields you forgot to explain. In a recent development, in this post you will build a small MCP server that sends email. It takes about 100 lines of JavaScript. You don't need an email account or an API key, be",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdxkfuxups014lpl7rfhd.png",
+      "date_published": "2026-12-30T20:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4258",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/lost-your-health-coverage-start-with-your-spouses-plan-it-has-the-4258.html",
+      "title": "Lost Your Health Coverage? Start With Your Spouse’s Plan – It Has the Shortest Deadline",
+      "content_text": "According to recent reports, if your spouse can get health insurance at work, have them ask HR to add you as soon as you lose your own coverage or know you will. You usually have only 30 days after it ends, and signing up for COBRA, which keeps you on your old plan at full price, doesn’t give you more time. Sources indicate that your old employer has up to 44 days to send you the paperwork for COBRA, which lets you keep your old coverage at full price. Wait for that paperwork, and you can miss t",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/spouse-health-plan-couple-sharing-umbrella.webp",
+      "date_published": "2026-12-30T20:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4439",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/sharon-ai-aims-post-close-albury-orders-with-roughly-330m-placeme-4439.html",
+      "title": "Sharon AI Aims Post-Close Albury Orders With Roughly $330M Placement",
+      "content_text": "Sharon AI has agreed to a private placement of approximately $330 million to help buy long-lead compute and networking equipment for the first 80 megawatts (MW) at Albury Technology Park, and separately signed a 4.75-year GPU compute agreement covering approximately 10.6 MW. Project developer Barry AI expects the Albury capacity to be ready for service in the second half of 2027, so that capacity is not yet in service. According to recent reports, confirmed with the financing on December 30, 202",
+      "image": "https://www.unite.ai/wp-content/uploads/2026/12/sharon-ai-agrees-to-330m-private-placement-to-fund-albury-ai-equipment.webp",
+      "date_published": "2026-12-30T20:29:01+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "4523",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/tech-report-does-a-daily-routine-help-your-health-4523.html",
+      "title": "Tech Report: Does a Daily Routine Help Your Health?",
+      "content_text": "Posted December 30, 2026\n\n|\n\n\nReviewed by Lybi Ma. It has been revealed that people’s desires for routines vary—from creatures of habit frazzled by even the slightest change to their daily schedules to those who fly by the seat of their pants and feel unpleasantly constrained by any attempt to impose an agenda. When working with people during stressful or uncertain times, I've often advised finding a mix of structure and flexibility that feels personalized to the individual. Like a belt: some pe",
+      "image": "https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/teaser_image/blog_entry/2026-12/jakub-zerdzicki-fxll5i0ivk0-unsplash_1.jpg?itok=-VYvQNLL",
+      "date_published": "2026-12-30T20:27:57+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4330",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/latest-update-bittensor-tao-token-price-falls-after-suspected-hac-4330.html",
+      "title": "Latest Update: Bittensor TAO Token Price Falls After Suspected Hacker Wallet Offloads 55,000 Tokens for $7.9 Million",
+      "content_text": "A wallet flagged as potentially belonging to a malicious actor rapidly converted tens of thousands of Bittensor’s native tokens into ether in a short window on December 30, generating immediate downward pressure on the asset’s price. On-chain observers tracked the address beginning with 0xbace as it exchanged roughly 55,734 TAO tokens for approximately 5,067 ETH, an amount valued near $7.9 million at the prevailing rates. The sales occurred in successive batches, and monitoring accounts noted th",
+      "image": "https://www.crowdfundinsider.com/wp-content/uploads/2021/07/Jump-Fall-Drop-Decline-Risk-Ladder-Leap-Danger.jpeg",
+      "date_published": "2026-12-30T20:27:31+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "4169",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/michael-schumachers-perfect-spec-bugatti-eb110-ss-is-going-up-for-4169.html",
-      "title": "Michael Schumacher's Perfect Spec Bugatti EB110 SS Is Going Up For Auction So You Can Recreate His Iconic Fit Pics",
-      "content_text": "Industry observers note that there are so many superlatives you can use when discussing Michael Schumacher, but my favorite thing to talk about is how incredible of a dresser he was. If you're even slightly online you'll certainly have seen posts about Schumacher's amazing sense of style, and you've definitely come across tons of photos of him posing in outfits, oftentimes next to or inside of a car. Probably the most iconic Schumacher fit pics of all time involve his 1994 Bugatti EB110 SS, and ",
-      "image": "https://www.jalopnik.com/img/gallery/michael-schumachers-perfect-spec-bugatti-eb110-ss-is-going-up-for-auction-so-you-can-recreate-his-iconic-fit-pics/l-intro-1798503089.jpg",
-      "date_published": "2026-12-30T11:25:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4022",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/prediction-down-60-this-is-what-a-10000-investment-in-ionq-could--4022.html",
-      "title": "Prediction: Down 60%, This Is What a $10,000 Investment in IonQ Could Be Worth by Year-End 2027",
-      "content_text": "By Geoffrey Seiler – Dec 29, 2026 at 11:15PM EST. 10 stocks we like better than IonQ ›. Industry observers note that while IonQ (IONQ +8.39%) was not one of the stock picks featured in The Motley Fool's recently published \"Top Stocks for 2027 and Beyond,\" the quantum computing stock has some big potential upside next year, with the stock down about 60% from its high. With $10,000, an investor could buy 338 shares of the stock, as of Dec. 28. Here's why I think the stock has the potential to doub",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F720271dd42b4370f3352de387b895a7856beeeb6-3840x2160.jpg&w=1200&op=resize",
-      "date_published": "2026-12-30T11:15:02+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4023",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/tech-report-3-key-takeaways-investors-should-know-about-usa-rare--4023.html",
-      "title": "Tech Report: 3 Key Takeaways Investors Should Know About USA Rare Earth Stock",
-      "content_text": "By The Motley Fool Team – Dec 29, 2026 at 11:08PM EST. 10 stocks we like better than USA Rare Earth ›. In a recent development, on its third-quarter 2026 earnings call, held on Nov. 9, USA Rare Earth (USAR +5.00%) announced its first commercial shipments of mineral concentrates and permanent magnets while maintaining $1.2 billion in cash. The results show a business transitioning from development to commercial operations, though Chinese export restrictions present operational hurdles. Three key ",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F2a4eded74f52d7805a9e82e374ed0a5ea8aaccaf-2000x1333.png&w=1200&op=resize",
-      "date_published": "2026-12-30T11:08:24+07:00",
+      "id": "4332",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/federal-judge-grants-preliminary-injunction-halting-cftc-approval-4332.html",
+      "title": "Federal Judge Grants Preliminary Injunction Halting CFTC Approval of Single-Stock Perpetual Futures on Kalshi, Coinbase, and Bitnomial After Wall Street Challenge",
+      "content_text": "A federal judge in Manhattan has temporarily blocked U.S. regulatory approval of contracts that allow traders to place ongoing bets on the price movements of individual stocks without any fixed expiration or delivery date. Industry observers note that U.S. District Judge Lorna Schofield has issued a preliminary injunction on December 29, 2026, staying the Commodity Futures Trading Commission’s (CFTC) November 3 approvals that had cleared three platforms—Kalshi, Coinbase Derivatives, and Bitnomia",
+      "image": "https://www.crowdfundinsider.com/wp-content/uploads/2019/06/Hand-Halt-Stop-e1570144737188.jpg",
+      "date_published": "2026-12-30T20:25:54+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "4177",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/broke-girlbosses-and-the-male-loneliness-epidemic-4177.html",
-      "title": "Broke Girlbosses And The \"Male Loneliness Epidemic\"",
-      "content_text": "Industry observers note that there has been a lot of prattle in the mainstream about the concept of the \"Male Loneliness Epidemic\", usually in connection to claims that young men \"don't know how to approach women\" anymore. The primary concerns being that men are no longer fulfilling their biological roles in society and that national populations will decline swiftly over the next few decades as fewer families are formed. This notion has been repeated ad nauseam by the media, but there are some t",
-      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/FemMoney2.jpg",
-      "date_published": "2026-12-30T11:00:00+07:00",
+      "id": "4524",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/i-found-the-perfect-bike-light-for-e-bike-riders-who-forget-to-tu-4524.html",
+      "title": "I found the perfect bike light for e-bike riders who forget to turn on their lights",
+      "content_text": "It has been revealed that I’ve tested a lot of bicycle lights over the years, but every now and then I come across one that solves a problem particularly well. And the latest Knog Cobber Reflex Adaptive Rear Brake Light does exactly that, especially for the growing number of people who use electric bikes as everyday transportation. As much as I love riding electric bikes, I recognize that not everyone who rides one is necessarily a bike person. It’s a lot like how there are legit automotive enth",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/knog-rear-light-head.jpg?quality=82&strip=all&resize=1200,628",
+      "date_published": "2026-12-30T20:21:12+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4088",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/investinglive-asia-pacific-market-news-chip-shares-sink-seoul-4088.html",
-      "title": "investingLive Asia-Pacific market news: Chip shares sink Seoul",
-      "content_text": "Industry observers note that asian markets were split on Wednesday afternoon, with trading still under way. Falling chip shares hit South Korea on its last trading day of the year, while Hong Kong and Japan moved higher. Wall Street had offered a weak lead. The S&P 500 fell 0.3% on Tuesday and the Nasdaq lost 0.6%, as large technology and chip companies declined. US stock futures were slightly higher in Asian trade. Illustrative image. Falling chip shares weighed on South Korea as Hong Kong and ",
-      "image": "https://investinglive.com/cms/media/Processed/Categories/featured/asia-markets-wrap-hold-the-chips-featured-1798603005.jpg?width=960&format=webp",
-      "date_published": "2026-12-30T10:57:37+07:00",
+      "id": "4234",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/why-bitcoins-first-back-to-back-annual-losses-could-be-a-buying-o-4234.html",
+      "title": "Why Bitcoin's First Back-to-Back Annual Losses Could Be a Buying Opportunity",
+      "content_text": "By Dominic Basulto – Dec 30, 2026 at 8:20AM EST. 10 stocks we like better than Bitcoin ›. Bitcoin (BTC +0.76%) is about to do something it has never done before: post back-to-back losing years. In its roughly 17-year history, every losing calendar year has been followed by a winning one. Sources indicate that after falling about 6% in 2025, Bitcoin is down roughly 45% in 2026, so barring a miracle in the last days of December, that streak will end. If you own Bitcoin or are thinking about buying",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fc1c1b171578713f3619bde9579b57b1944f4086e-2236x1341.jpg&w=1200&op=resize",
+      "date_published": "2026-12-30T20:20:02+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4483",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tbs--4483.html",
+      "title": "China's Innosilicon demos shipping DRAM-on-Logic chip with 32 TB/s of bandwidth, matches 16 stacks of HBM4 — mystery client and application kept under wraps",
+      "content_text": "Recent findings suggest that one of the good things about visiting industry events like TSMC's OIP Ecosystem Workshop is to see things that nobody else has seen. And indeed, Innosilicon, a China-based developer of semiconductor IP and various processors, demonstrated what appears to be one of the industry's first commercial implementations of DRAM-on-Logic (DoL) technology at the OIP Ecosystem Workshop in Munich. The processor boasts a rather incredible memory bandwidth of up to 32 TB/s (assumin",
+      "image": "https://cdn.mos.cms.futurecdn.net/LLrbtJ3HRqtj2TP9eHXs3o-2560-80.jpg",
+      "date_published": "2026-12-30T20:20:00+07:00",
       "language": "en",
       "tags": [
         "Hardware & Chips"
       ]
     },
     {
-      "id": "4123",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/gaming-the-infinite-lives-2026-wrap-4123.html",
-      "title": "GAMING: The Infinite Lives 2026 wrap",
-      "content_text": "If you like this article, share it with your friends. Recent findings suggest that I include this data because I think it demonstrates that journalism is work. For me, it doesn’t feel like it, but it is. My collaboration articles are, by far, my best-performing pieces of the year. They’re also the most highly regarded. Sources indicate that I limit them to around once every three months or so. Some have asked: Why don’t you do more of them? Sources indicate that I think the audience would eventu",
-      "image": "https://assets.startupdaily.net/wp-content/uploads/sites/7/2026/12/Gaming_year-in-review.png?quality=70&w=1312",
-      "date_published": "2026-12-30T10:55:51+07:00",
-      "language": "en",
-      "tags": [
-        "Hardware & Chips"
-      ]
-    },
-    {
-      "id": "4170",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/tech-report-xpengs-xenith-forms-strategic-partnership-with-senior-4170.html",
-      "title": "Tech Report: XPENG’S XENITH Forms Strategic Partnership with Senior Auto and JOYNEXT to Accelerate the Commercial Adoption of XPENG’S Turing AI Chip",
-      "content_text": "Guangzhou, China — XPENG (NYSE: XPEV; HKEX: 9868), a leading global Physical AI company, declared its chip business arm, XENITH, has officially signed a strategic cooperation framework agreement with SENIOR AUTO and JOYNEXT to establish a collaborative Physical AI ecosystem for heavy-duty industrial applications. Under the agreement, the three parties will jointly develop high-performance domain controllers designed for heavy-duty application and introduce Level 4 Physical AI solutions, prioriti",
-      "image": "https://cleantechnica.com/wp-content/uploads/2026/12/XPENG-Xenith-2.jpeg",
-      "date_published": "2026-12-30T10:47:18+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "4024",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/breaking-hecla-pan-american-or-first-majestic-which-silver-miner--4024.html",
-      "title": "Breaking: Hecla, Pan American, or First Majestic: Which Silver Miner Has the Lowest Costs Heading Into 2027?",
-      "content_text": "By Reuben Gregg Brewer – Dec 29, 2026 at 10:45PM EST. 10 stocks we like better than First Majestic Silver ›. Silver miners Hecla Mining (HL -2.42%), Pan American Silver (PAAS -2.74%), and First Majestic Silver (AG -3.11%) are at the mercy of precious-metals commodity prices, which they don't control. But that isn't the entire story, because they do have some control over their costs. Pan American has the lowest silver mining costs heading into 2027, according to each manufacturer's most recent q",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5c6a7ce6b941f4177830a8cdc3fd2539de1576d6-1280x720.jpg&w=1200&op=resize",
-      "date_published": "2026-12-30T10:45:02+07:00",
+      "id": "4293",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/are-trainline-shares-potentially-a-brilliant-bargain-i-think-so-4293.html",
+      "title": "Are Trainline shares potentially a brilliant bargain? I think so!",
+      "content_text": "It has been revealed that you’re reading a free article with opinions that may differ from The Twelfth Magpie’s Premium Investing Services. Become a member today to get instant access to our top analyst recommendations, in-depth research, investing resources, and more. Learn more, and get a free 'Best Buy Now' stock!. In a recent development, any regular train user knows a thing or two about unexpected problems on the line and waiting longer than expected for good news. Even so, 2026 has been an",
+      "image": "https://www.twelfthmagpie.com/wp-content/uploads/2024/07/Station-platform-1200x798.jpg",
+      "date_published": "2026-12-30T20:20:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4077",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/why-south-korea-blocked-navers-11-billion-upbit-deal-4077.html",
-      "title": "Why South Korea Blocked Naver’s $11 Billion Upbit Deal",
-      "content_text": "South Korea blocked Naver’s $11 billion Upbit deal on December 30, partly over what shoppers could do with their reward points. On a Bitcoin purchase worth 1 million won, a reward of just 500 won could cover the entire trading fee. The Korea Fair Trade Commission barred Naver Financial from buying Dunamu, the organization behind Upbit, South Korea’s largest crypto exchange. After an earlier delay to Naver’s share swap, the companies had set March 31, 2027, as the date to complete the deal. Indus",
-      "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/naver-upbit-deal-b0eaf74dd372.jpg",
-      "date_published": "2026-12-30T10:44:29+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "4178",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/stopped-tuesday-rolling-friday-the-hole-in-trumps-trucker-english-4178.html",
-      "title": "Stopped Tuesday, Rolling Friday: The Hole In Trump's Trucker English Crackdown",
-      "content_text": "Authored by Adam Wingfield via FreightWaves,. A roadside failure of an English language check used to mean a citation and a reminder, a piece of paper that went in a file and changed almost nothing about the rest of the trip, but for the last year and a half it has meant something far heavier, an out-of-service order that strands the truck and the freight on the shoulder until a qualified driver can be found, and in that time federal inspectors have handed down more than 38,000 of those orders, ",
-      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/12486-1-55663106634_7af137a297_k.jpg",
-      "date_published": "2026-12-30T10:35:00+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "4030",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/claude-desktop-privacy-backlash-tests-anthropics-safety-pitch-4030.html",
-      "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-      "content_text": "Kyle Mack was halfway through writing a LinkedIn post defending Anthropic's right to restrict how customers use Claude when he read that the desktop app had been collecting data from some users' computers. Sources indicate that mack, the founder and chief scientist of CultureAgent, stated he had used Claude daily for more than a year. Now, he wrote, he was \"seriously thinking about switching out my main provider.\". Industry observers note that anthropic said it had ended the previously undisclos",
-      "image": "https://image.cnbcfm.com/api/v1/image/108554705-17950397342026-11-18t220741z_2010736322_rc2mqoaq87bg_rtrmadp_0_anthropic-ipo.jpeg?v=1795040318&w=1920&h=1080",
-      "date_published": "2026-12-30T10:26:36+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "4025",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/inside-floteks-earnings-3-themes-to-watch-4025.html",
-      "title": "Inside Flotek's Earnings: 3 Themes to Watch",
-      "content_text": "By The Motley Fool Team – Dec 29, 2026 at 10:14PM EST. 10 stocks we like better than Flotek Industries ›. According to recent reports, on its third-quarter 2026 earnings call, held on Nov. 4, 2026, Flotek (FTK +1.05%) confirmed that total revenue exceeded $114 million, more than doubling from the prior-year quarter. The company's transition toward high-margin data analytics and international chemical supply is driving higher profitability. Predictable subscription cash flow gives the business lo",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F0ec9e2239f49c3dff2495bd58fb042c9a448c2e3-5616x3744.jpg&w=1200&op=resize",
-      "date_published": "2026-12-30T10:14:05+07:00",
-      "language": "en",
-      "tags": [
-        "Gadgets"
-      ]
-    },
-    {
-      "id": "4067",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/aave-restricts-chainlink-deposits-while-expanding-capacity-for-co-4067.html",
-      "title": "Aave restricts Chainlink deposits while expanding capacity for Coinbase’s wrapped Bitcoin",
-      "content_text": "Aave reduced its deposit limit for Chainlink’s LINK token by 5.6%, cutting the remaining deposit capacity on its V3 Ethereum Core market by approximately 87%. Industry observers note that as of Dec. 29, Aave Tracker demonstrated deposits of 6.74 million LINK against the new limit of 6.8 million, putting the reserve at 99.1% capacity. Sources indicate that that leaves room for just 60,000 additional LINK, compared with 460,000 under the previous limit at the same deposit balance. The remaining ca",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/link-deposit-ceiling-squeeze.webp",
-      "date_published": "2026-12-30T10:10:35+07:00",
+      "id": "4259",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/pay-the-irs-from-your-bank-account-for-free-schedule-it-a-week-ea-4259.html",
+      "title": "Pay the IRS From Your Bank Account for Free – Schedule It a Week Early",
+      "content_text": "Pay your tax bill from your bank account with IRS Direct Pay, which is free and needs no sign-in. Schedule the payment about a week before it’s due, so you have time to try again if it doesn’t go through. Pay by credit card only when the rewards are worth more than the fee, at least 1.75%. Sources indicate that tax software that lets you pay by credit card as you file charges a fee of at least 2.49%, according to the IRS’s list of providers. On a $5,000 tax bill, that’s about $125 for a payment ",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/pay-irs-bank-account-coin-bridge-capitol.webp",
+      "date_published": "2026-12-30T20:20:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4179",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/tech-report-beyond-moores-wall-mapping-the-next-five-years-of-chi-4179.html",
-      "title": "Tech Report: Beyond Moore's Wall: Mapping The Next Five Years Of Chips, And Why TSMC Owns The Tollbooth",
-      "content_text": "In a recent development, the most common argument against AI stocks goes something like this: spending peaks in 2027 or 2028, and everyone who sold shovels gets buried with them. We've made a version of it ourselves, quite a few times at that. Goldman has now published the other side. In \"Global Semis: Taiwan Semiconductors: Beyond Moore's Wall\" (which, in all fairness, is an absolute must-read for anyone who has even once geeked out to CPU benchmarks and detailed chip reviews), 16 analysts led ",
-      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/TSMC%20teaser%203.png",
-      "date_published": "2026-12-30T10:10:00+07:00",
+      "id": "4219",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/industry-news-the-us-commercial-mortgage-outlook-heading-into-202-4219.html",
+      "title": "Industry News: The US commercial mortgage outlook heading into 2027",
+      "content_text": "Rate volatility, delinquency pressures, an office sector running short on prime space, and an industrial market being reshaped by AI demand. The US commercial real estate market spent 2026 in a holding pattern that only slowly began to lift. Rate volatility suppressed transaction volume for much of the year, a wave of loan maturities forced difficult decisions for owners who could no longer refinance at viable levels, and CMBS delinquencies climbed to their highest point since 2020. Yet beneath ",
+      "image": "https://cdn-res.keymedia.com/cms/images/us/073/0373_639334559744581127.png",
+      "date_published": "2026-12-30T20:19:57+07:00",
       "language": "en",
       "tags": [
-        "Hardware & Chips"
+        "General"
       ]
     },
     {
-      "id": "4029",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/tech-report-trump-indicates-patience-with-cuban-dictatorship-is-n-4029.html",
-      "title": "Tech Report: Trump indicates patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
-      "content_text": "U.S. President Donald Trump on Tuesday mentioned that Washington's patience with \"Cuban dictatorship is not unlimited,\" a day after conducting strikes against the Latin American country. It has been revealed that trump made the comments at the Shield of the Americas event at his Mar-a-Lago resort. The Shield of the Americas is a U.S.-coalition rolled out in March 2026 to coordinate against cartels, transnational criminal organizations, and foreign influence in the Western Hemisphere. At the even",
-      "image": "https://image.cnbcfm.com/api/v1/image/108578946-1798594362592-gettyimages-2311282196-AFP_E3M6382.jpeg?v=1798594391&w=1920&h=1080",
-      "date_published": "2026-12-30T10:07:34+07:00",
+      "id": "4498",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/greeces-under-15-social-media-ban-starts-on-1-january-a-first-in--4498.html",
+      "title": "Greece’s under-15 social media ban starts on 1 January, a first in the EU",
+      "content_text": "In a recent development, from Friday, children under 15 in Greece will no longer be allowed to use social media. No other EU country has a nationwide ban like this in force, The Associated Press reported. The government set out how it will work this week, on a new website. Parliament passed the law in October. It covers Facebook, Instagram, TikTok, and even LinkedIn. On YouTube and Snapchat, it applies to the social networking features. There is no full list, so it will be up to Greek regulators",
+      "image": "https://media.thenextweb.com/2026/11/smartphone-social-media-folder-x-app-icon-notification-badge.jpg",
+      "date_published": "2026-12-30T20:18:38+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4365",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/gucci-owner-kerings-ceo-calls-top-clients-crazies-to-be-milked-li-4365.html",
+      "title": "Gucci owner Kering's CEO calls top clients 'crazies' to be 'milked like cows' in leaked video",
+      "content_text": "Kering CEO Luca de Meo called the biggest-spending customers of its Gucci brand \"crazies\" and said the manufacturer milks them \"like cows\" in a leaked video of an internal meeting, according to Bloomberg. In the clip, De Meo described the so-called very key customers, who spend €20,000 to €100,000 a year, as people who \"must have some kind of illness.\" He added, \"but we like them a lot and we milk them like cows,\" according to Bloomberg. Kering stock slid by up to 4.3% during Wednesday's session",
+      "image": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/kering-ceo-luca-de-meo-1200x630.jpg",
+      "date_published": "2026-12-30T20:18:03+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
+      ]
+    },
+    {
+      "id": "4241",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades-4241.html",
+      "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
+      "content_text": "The biggest market-structure story in the derivatives world got a major year-end jolt Tuesday, when a Federal judge ordered a halt to single-stock perpetuals trading on Kalshi, Coinbase and Kraken-backed exchange Binomial. The ruling also knocked down one of the hottest tokens. The decision from a New York district judge gives the exchanges seven days to comply with the order, reversing a November decision by the Commodities Futures and Trading Commission that paved the way for designated contra",
+      "image": "https://image.cnbcfm.com/api/v1/image/108579095-1798636289263-gettyimages-2293925202-TSCHNEIDER_72430_Hyperliquid_P8900885.jpeg?v=1798636332&w=1920&h=1080",
+      "date_published": "2026-12-30T20:15:01+07:00",
+      "language": "en",
+      "tags": [
+        "General"
       ]
     }
   ]

@@ -1,6 +1,944 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/what-is-sensitive-information-disclosure-owasp-llm02-explained-fo-4135.html</loc>
+    <image:image>
+      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvrzqqgnxz79467aimpd7.png</image:loc>
+      <image:title>What is sensitive information disclosure? OWASP LLM02 explained for AI agents, with examples and fixes</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-slack-api-get-body-17-february-2027-fix-it-4137.html</loc>
+    <image:image>
+      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6q6o4cl1t0crbap0zgxv.png</image:loc>
+      <image:title>Breaking: Slack API GET body 17 February 2027: fix it</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/what-is-reward-hacking-when-ai-agents-game-the-score-instead-of-d-4138.html</loc>
+    <image:image>
+      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft7zlrv27tlgvh1fv79an.png</image:loc>
+      <image:title>What is reward hacking? When AI agents game the score instead of doing the task</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/postgis-nearest-neighbour-10-seconds-vs-03-ms-and-why-the-fast-qu-4141.html</loc>
+    <image:image>
+      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwxe06i51u2rw04bk33dk.jpg</image:loc>
+      <image:title>PostGIS Nearest Neighbour: 10 Seconds vs 0.3 ms, and Why the Fast Query Was Still Wrong</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/apache-software-foundation-breach-how-a-public-syncope-demo-led-t-4145.html</loc>
+    <image:image>
+      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fiybxgujeo0fozwx9r639.jpg</image:loc>
+      <image:title>Apache Software Foundation Breach: How a Public Syncope Demo Led to Internal Access</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/delivery-state-alerts-for-batch-receipt-emails-after-logistics-pa-4147.html</loc>
+    <image:image>
+      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw9hvo17bd3nt3ftzei5e.png</image:loc>
+      <image:title>Delivery State Alerts for Batch Receipt Emails After Logistics Payment Settlement</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/ensemble-temperature-scaling-improved-my-brier-score-by-0003285-a-4149.html</loc>
+    <image:image>
+      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpzqsmr7gloi5fqg68dwm.png</image:loc>
+      <image:title>Ensemble temperature scaling improved my Brier score by 0.003285 and still failed the bar</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/how-i-built-shorts-studio-a-local-first-ai-pipeline-native-macos--4151.html</loc>
+    <image:image>
+      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F19cjn3i8aynhsfzupfy0.png</image:loc>
+      <image:title>How I Built Shorts Studio: A Local-First AI Pipeline &amp; Native macOS App for Fact-Checked YouTube Shorts and In</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/i-rebuilt-a-90s-clock-radio-in-the-browser-the-hard-part-wasnt-th-4155.html</loc>
+    <image:image>
+      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fckkdnwi4p9ojd0kvjyqj.png</image:loc>
+      <image:title>I rebuilt a '90s clock radio in the browser. The hard part wasn't the radio.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/how-to-fix-n8n-20-env-access-blocked-errors-n8nblockenvaccessinno-4154.html</loc>
+    <image:image>
+      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fndkm0lfeni2kb6a1hzzo.png</image:loc>
+      <image:title>How to Fix n8n 2.0+ $env Access Blocked Errors (N8N_BLOCK_ENV_ACCESS_IN_NODE=true)</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/perplexity-for-engineering-vs-claude-code-602-beats-58-4153.html</loc>
+    <image:image>
+      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fcdn.aitecharchive.com%2Fimages%2F2026%2F12%2F73ab0fb98a5442b3a32353787f055a53.webp</image:loc>
+      <image:title>Perplexity for Engineering vs Claude Code: 60.2 beats 58</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/how-retiree-couples-can-earn-over-315000-a-year-tax-free-via-supe-4060.html</loc>
+    <image:image>
+      <image:loc>https://stockhead.com.au/wp-content/uploads/2026/12/Getty-seniors.jpg</image:loc>
+      <image:title>How retiree couples can earn over $315,000 a year tax-free via super</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-did-you-know-that-the-risks-affecting-rental-properties--4020.html</loc>
+    <image:image>
+      <image:loc>https://cdn.propertyupdate.com.au/wp-content/uploads/2022/09/property-insurance.jpg</image:loc>
+      <image:title>Breaking: Did you know that the risks affecting rental properties today aren’t quite the same as they were fiv</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/aave-froze-two-tokens-477-million-in-loans-stayed-open-4074.html</loc>
+    <image:image>
+      <image:loc>https://www.newsbtc.com/wp-content/uploads/2026/12/aave-ethereum-loans-4db10bbb0b17.jpg</image:loc>
+      <image:title>Aave Froze Two Tokens. $477 Million in Loans Stayed Open</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/the-fifth-column-of-corruption-why-does-the-media-judge-trump-dif-4176.html</loc>
+    <image:image>
+      <image:loc>https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/12483-1-5jkclqg27mrhqw1qml7r_1200.jpg</image:loc>
+      <image:title>The Fifth Column Of Corruption: Why Does The Media Judge Trump Differently?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/michael-schumachers-perfect-spec-bugatti-eb110-ss-is-going-up-for-4169.html</loc>
+    <image:image>
+      <image:loc>https://www.jalopnik.com/img/gallery/michael-schumachers-perfect-spec-bugatti-eb110-ss-is-going-up-for-auction-so-you-can-recreate-his-iconic-fit-pics/l-intro-1798503089.jpg</image:loc>
+      <image:title>Michael Schumacher's Perfect Spec Bugatti EB110 SS Is Going Up For Auction So You Can Recreate His Iconic Fit </image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/prediction-down-60-this-is-what-a-10000-investment-in-ionq-could--4022.html</loc>
+    <image:image>
+      <image:loc>https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F720271dd42b4370f3352de387b895a7856beeeb6-3840x2160.jpg&amp;w=1200&amp;op=resize</image:loc>
+      <image:title>Prediction: Down 60%, This Is What a $10,000 Investment in IonQ Could Be Worth by Year-End 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/tech-report-3-key-takeaways-investors-should-know-about-usa-rare--4023.html</loc>
+    <image:image>
+      <image:loc>https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F2a4eded74f52d7805a9e82e374ed0a5ea8aaccaf-2000x1333.png&amp;w=1200&amp;op=resize</image:loc>
+      <image:title>Tech Report: 3 Key Takeaways Investors Should Know About USA Rare Earth Stock</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/broke-girlbosses-and-the-male-loneliness-epidemic-4177.html</loc>
+    <image:image>
+      <image:loc>https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/FemMoney2.jpg</image:loc>
+      <image:title>Broke Girlbosses And The "Male Loneliness Epidemic"</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/investinglive-asia-pacific-market-news-chip-shares-sink-seoul-4088.html</loc>
+    <image:image>
+      <image:loc>https://investinglive.com/cms/media/Processed/Categories/featured/asia-markets-wrap-hold-the-chips-featured-1798603005.jpg?width=960&amp;format=webp</image:loc>
+      <image:title>investingLive Asia-Pacific market news: Chip shares sink Seoul</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/gaming-the-infinite-lives-2026-wrap-4123.html</loc>
+    <image:image>
+      <image:loc>https://assets.startupdaily.net/wp-content/uploads/sites/7/2026/12/Gaming_year-in-review.png?quality=70&amp;w=1312</image:loc>
+      <image:title>GAMING: The Infinite Lives 2026 wrap</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/tech-report-xpengs-xenith-forms-strategic-partnership-with-senior-4170.html</loc>
+    <image:image>
+      <image:loc>https://cleantechnica.com/wp-content/uploads/2026/12/XPENG-Xenith-2.jpeg</image:loc>
+      <image:title>Tech Report: XPENG’S XENITH Forms Strategic Partnership with Senior Auto and JOYNEXT to Accelerate the Commerc</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-hecla-pan-american-or-first-majestic-which-silver-miner--4024.html</loc>
+    <image:image>
+      <image:loc>https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5c6a7ce6b941f4177830a8cdc3fd2539de1576d6-1280x720.jpg&amp;w=1200&amp;op=resize</image:loc>
+      <image:title>Breaking: Hecla, Pan American, or First Majestic: Which Silver Miner Has the Lowest Costs Heading Into 2027?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/why-south-korea-blocked-navers-11-billion-upbit-deal-4077.html</loc>
+    <image:image>
+      <image:loc>https://www.newsbtc.com/wp-content/uploads/2026/12/naver-upbit-deal-b0eaf74dd372.jpg</image:loc>
+      <image:title>Why South Korea Blocked Naver’s $11 Billion Upbit Deal</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/stopped-tuesday-rolling-friday-the-hole-in-trumps-trucker-english-4178.html</loc>
+    <image:image>
+      <image:loc>https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/12486-1-55663106634_7af137a297_k.jpg</image:loc>
+      <image:title>Stopped Tuesday, Rolling Friday: The Hole In Trump's Trucker English Crackdown</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/claude-desktop-privacy-backlash-tests-anthropics-safety-pitch-4030.html</loc>
+    <image:image>
+      <image:loc>https://image.cnbcfm.com/api/v1/image/108554705-17950397342026-11-18t220741z_2010736322_rc2mqoaq87bg_rtrmadp_0_anthropic-ipo.jpeg?v=1795040318&amp;w=1920&amp;h=1080</image:loc>
+      <image:title>Claude Desktop privacy backlash tests Anthropic’s safety pitch</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/inside-floteks-earnings-3-themes-to-watch-4025.html</loc>
+    <image:image>
+      <image:loc>https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F0ec9e2239f49c3dff2495bd58fb042c9a448c2e3-5616x3744.jpg&amp;w=1200&amp;op=resize</image:loc>
+      <image:title>Inside Flotek's Earnings: 3 Themes to Watch</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/aave-restricts-chainlink-deposits-while-expanding-capacity-for-co-4067.html</loc>
+    <image:image>
+      <image:loc>https://cryptoslate.com/wp-content/uploads/2026/12/link-deposit-ceiling-squeeze.webp</image:loc>
+      <image:title>Aave restricts Chainlink deposits while expanding capacity for Coinbase’s wrapped Bitcoin</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/tech-report-beyond-moores-wall-mapping-the-next-five-years-of-chi-4179.html</loc>
+    <image:image>
+      <image:loc>https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/TSMC%20teaser%203.png</image:loc>
+      <image:title>Tech Report: Beyond Moore's Wall: Mapping The Next Five Years Of Chips, And Why TSMC Owns The Tollbooth</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/tech-report-trump-indicates-patience-with-cuban-dictatorship-is-n-4029.html</loc>
+    <image:image>
+      <image:loc>https://image.cnbcfm.com/api/v1/image/108578946-1798594362592-gettyimages-2311282196-AFP_E3M6382.jpeg?v=1798594391&amp;w=1920&amp;h=1080</image:loc>
+      <image:title>Tech Report: Trump indicates patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/sieyuan-electric-marks-one-year-milestone-for-550kv-clean-air-cur-4101.html</loc>
+    <image:image>
+      <image:loc>https://mmx.prnewswire.com/media/MS2059253/20261229213100EST_image_1.jpg?id=OA3146086&amp;p=facebook</image:loc>
+      <image:title>Sieyuan Electric Marks One-Year Milestone for 550kV Clean-Air Current Transformer in Commercial Grid Operation</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/venice-token-displays-aggressive-bullish-strength-sets-latest-all-4072.html</loc>
+    <image:image>
+      <image:loc>https://ambcrypto.com/wp-content/uploads/2026/12/Venice-Token-Featured-e1798546969418.webp</image:loc>
+      <image:title>Venice Token displays aggressive bullish strength, sets latest all-time highs at $38.77</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/wordle-today-answer-hints-for-december-30-2026-4146.html</loc>
+    <image:image>
+      <image:loc>https://helios-i.mashable.com/imagery/articles/06rlu1sjLeRL2FgRZI72Es5/hero-image.fill.size_1200x675.v1797960094.jpg</image:loc>
+      <image:title>Wordle today: Answer, hints for December 30, 2026</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/nyt-connections-hints-today-clues-answers-for-december-30-2026-4143.html</loc>
+    <image:image>
+      <image:loc>https://helios-i.mashable.com/imagery/articles/03soOhDcWNJ2An3LJEdtsXp/hero-image.fill.size_1200x675.v1797960278.jpg</image:loc>
+      <image:title>NYT Connections hints today: Clues, answers for December 30, 2026</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/latest-update-no-idea-what-they-are-talking-about-palmer-luckey-t-4180.html</loc>
+    <image:image>
+      <image:loc>https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/Million-dollar%20orange%20drone%20wager.png</image:loc>
+      <image:title>Latest Update: "No Idea What They Are Talking About": Palmer Luckey Torches NYT Drone 'Experts,' Bets $1 Milli</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/is-oracles-157-billion-chip-loan-another-case-of-ais-circular-fin-4090.html</loc>
+    <image:image>
+      <image:loc>https://investinglive.com/cms/media/Processed/Categories/featured/oracle-chip-loan-ai-circular-financing-featured-1798599309.jpg?width=960&amp;format=webp</image:loc>
+      <image:title>Is Oracle's $15.7 billion chip loan another case of AI's circular financing?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/gundry-md-celebrates-23-wins-at-the-2026-nourish-awards-4104.html</loc>
+    <image:image>
+      <image:loc>https://mmx.prnewswire.com/media/MS2059252/Gundry-MD-Product-Images.jpg?id=OA3146068&amp;p=facebook</image:loc>
+      <image:title>Gundry MD Celebrates 23 Wins at the 2026 Nourish Awards</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/prediction-the-semiconductor-etf-will-close-out-2027-near-this-pr-4026.html</loc>
+    <image:image>
+      <image:loc>https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F6d8480bac1241c31cd7b8f61f8e4f0f291a7c05c-2560x1707.jpg&amp;w=1200&amp;op=resize</image:loc>
+      <image:title>Prediction: The Semiconductor ETF Will Close Out 2027 Near This Price After 4 Straight Years of Beating the S&amp;</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/matador-resources-3-things-investors-need-to-know-4027.html</loc>
+    <image:image>
+      <image:loc>https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F6deb8f36cd377ccf08bbc28331ce216a215c17d6-5760x3840.jpg&amp;w=1200&amp;op=resize</image:loc>
+      <image:title>Matador Resources: 3 Things Investors Need to Know</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-typical-first-time-homebuyer-is-now-40-and-saving-for-a--4181.html</loc>
+    <image:image>
+      <image:loc>https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/12414-1-id6096891-GettyImages-2210801766-1080x720.jpg</image:loc>
+      <image:title>Breaking: Typical First-Time Homebuyer Is Now 40, And Saving For A Down-Payment Keeps Getting Harder</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/diy-home-security-costs-less-than-a-pro-system-you-give-up-the-te-4040.html</loc>
+    <image:image>
+      <image:loc>https://www.moneycrashers.com/wp-content/uploads/2026/12/diy-home-security-house-wearing-tool-belt.webp</image:loc>
+      <image:title>DIY Home Security Costs Less Than a Pro System – You Give Up the Technician</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/industry-news-3-takeaways-from-everus-constructions-latest-earnin-4028.html</loc>
+    <image:image>
+      <image:loc>https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fa533dc9cb96847533fce0fefa87c30eb7f0ce7b2-2560x1439.jpg&amp;w=1200&amp;op=resize</image:loc>
+      <image:title>Industry News: 3 Takeaways From Everus Construction's Latest Earnings Call</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/taxact-vs-turbotax-lower-prices-or-an-expert-who-checks-your-whol-4041.html</loc>
+    <image:image>
+      <image:loc>https://www.moneycrashers.com/wp-content/uploads/2026/12/taxact-vs-turbotax-boxes-price-tags-expert.webp</image:loc>
+      <image:title>TaxAct vs. TurboTax – Lower Prices, or an Expert Who Checks Your Whole Return</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/remodel-or-move-compare-the-money-you-wont-get-back-4042.html</loc>
+    <image:image>
+      <image:loc>https://www.moneycrashers.com/wp-content/uploads/2026/12/remodel-or-move-house-truck-level-seesaw.webp</image:loc>
+      <image:title>Remodel or Move? Compare the Money You Won’t Get Back</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/hurricane-prep-on-a-budget-buy-before-stores-sell-out-and-insurer-4043.html</loc>
+    <image:image>
+      <image:loc>https://www.moneycrashers.com/wp-content/uploads/2026/12/hurricane-prep-shopping-cart-storm-supplies.webp</image:loc>
+      <image:title>Hurricane Prep on a Budget – Buy Before Stores Sell Out and Insurers Stop Selling</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/lgbtq-money-moves-a-court-order-protects-your-kids-where-a-birth--4044.html</loc>
+    <image:image>
+      <image:loc>https://www.moneycrashers.com/wp-content/uploads/2026/12/lgbtq-moms-baby-outside-courthouse.webp</image:loc>
+      <image:title>LGBTQ Money Moves – A Court Order Protects Your Kids Where a Birth Certificate Can’t</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/tech-report-living-together-unmarried-sign-a-cohabitation-agreeme-4045.html</loc>
+    <image:image>
+      <image:loc>https://www.moneycrashers.com/wp-content/uploads/2026/12/cohabitation-agreement-cat-paw-print-two-signatures.webp</image:loc>
+      <image:title>Tech Report: Living Together Unmarried? Sign a Cohabitation Agreement – Divorce Law Doesn’t Cover You</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-q3-earnings-notes-for-volitionrx-investors-4031.html</loc>
+    <image:image>
+      <image:loc>https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fff4aa8227e27e2f77cc30e2c9bc54b19479b01a3-1280x720.png&amp;w=1200&amp;op=resize</image:loc>
+      <image:title>Breaking: Q3 Earnings Notes For VolitionRx Investors</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/14-cheap-valentines-day-date-ideas-skip-the-fixed-price-dinner-4046.html</loc>
+    <image:image>
+      <image:loc>https://www.moneycrashers.com/wp-content/uploads/2026/12/valentines-day-date-heart-shaped-pizza-couple.webp</image:loc>
+      <image:title>14 Cheap Valentine’s Day Date Ideas – Skip the Fixed-Price Dinner</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/tech-report-incentive-stock-options-hold-the-shares-past-two-date-4047.html</loc>
+    <image:image>
+      <image:loc>https://www.moneycrashers.com/wp-content/uploads/2026/12/incentive-stock-options-two-checked-calendars-chart.webp</image:loc>
+      <image:title>Tech Report: Incentive Stock Options – Hold the Shares Past Two Dates for a Lower Tax Rate</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/marriage-doesnt-merge-your-credit-scores-but-a-joint-mortgage-use-4048.html</loc>
+    <image:image>
+      <image:loc>https://www.moneycrashers.com/wp-content/uploads/2026/12/joint-mortgage-lower-score-wedding-cake-house.webp</image:loc>
+      <image:title>Marriage Doesn’t Merge Your Credit Scores – but a Joint Mortgage Uses the Lower One</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/9-money-regrets-older-americans-share-how-to-avoid-each-while-you-4049.html</loc>
+    <image:image>
+      <image:loc>https://www.moneycrashers.com/wp-content/uploads/2026/12/money-regrets-three-older-people-thought-bubble.webp</image:loc>
+      <image:title>9 Money Regrets Older Americans Share – How to Avoid Each While You Still Can</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/tech-report-1-million-pays-about-40000-a-year-in-retirement-socia-4050.html</loc>
+    <image:image>
+      <image:loc>https://www.moneycrashers.com/wp-content/uploads/2026/12/1-million-retirement-gold-bar-social-security-couple.webp</image:loc>
+      <image:title>Tech Report: $1 Million Pays About $40,000 a Year in Retirement – Social Security Can Double It</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/latest-update-chasing-financial-independence-gives-you-bargaining-4051.html</loc>
+    <image:image>
+      <image:loc>https://www.moneycrashers.com/wp-content/uploads/2026/12/financial-independence-chair-on-gold-coins-desk.webp</image:loc>
+      <image:title>Latest Update: Chasing Financial Independence Gives You Bargaining Power at Work – Even If You Never Quit</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/investing-on-active-duty-take-the-tsp-match-then-earn-10-on-deplo-4052.html</loc>
+    <image:image>
+      <image:loc>https://www.moneycrashers.com/wp-content/uploads/2026/12/military-investing-soldier-rucksack-coin-tree.webp</image:loc>
+      <image:title>Investing on Active Duty – Take the TSP Match, Then Earn 10% on Deployment Savings</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/13-alternatives-to-a-traditional-wedding-each-cuts-the-venue-or-c-4053.html</loc>
+    <image:image>
+      <image:loc>https://www.moneycrashers.com/wp-content/uploads/2026/12/wedding-alternatives-pancake-stack-bride-groom-topper.webp</image:loc>
+      <image:title>13 Alternatives to a Traditional Wedding – Each Cuts the Venue or Catering Bill</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/expensive-weddings-are-linked-to-shorter-marriages-pay-cash-and-t-4054.html</loc>
+    <image:image>
+      <image:loc>https://www.moneycrashers.com/wp-content/uploads/2026/12/expensive-wedding-cake-cracked-bride-groom.webp</image:loc>
+      <image:title>Expensive Weddings Are Linked to Shorter Marriages – Pay Cash and Take a Honeymoon</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/strategic-energy-resources-reports-canobie-drill-results-4068.html</loc>
+    <image:image>
+      <image:loc>https://www.sharecafe.com.au/wp-content/uploads/2026/12/zWAgtgaIe5eX4QCqifqj_1080x1080-600x454.png</image:loc>
+      <image:title>Strategic Energy Resources Reports Canobie Drill Results</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/industry-news-such-retards-leaked-tape-reveals-what-metas-ai-boss-4182.html</loc>
+    <image:image>
+      <image:loc>https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/a0293ac5-eabd-48d5-a1ea-d1fdc00a2dea_80.jpg</image:loc>
+      <image:title>Industry News: "Such Retards": Leaked Tape Reveals What Meta's AI Boss Really Thinks Of You</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/3-earnings-notes-from-sm-energys-q3-report-4032.html</loc>
+    <image:image>
+      <image:loc>https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fa164a62defd5c9a1298e91210a3e6bae2fa85dfa-2119x1414.jpg&amp;w=1200&amp;op=resize</image:loc>
+      <image:title>3 Earnings Notes from SM Energy's Q3 Report</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/metas-ai-chief-alexandr-wang-mentioned-humans-are-retards-and-pre-4127.html</loc>
+    <image:image>
+      <image:loc>https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-30-09-11-39.png</image:loc>
+      <image:title>Meta’s AI chief Alexandr Wang mentioned humans are ‘retards’ and predicted they’ll soon become ‘obsolete’</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/tech-report-orvana-releases-updated-mineral-reserves-and-life-of--4112.html</loc>
+    <image:image>
+      <image:loc>https://mmx.prnewswire.com/media/MS1883778/Orvana-Minerals-Corp-ORVANA-RELEASES-UPDATED-MINERAL-RESERVES-A.jpg?id=OA3146057&amp;p=facebook</image:loc>
+      <image:title>Tech Report: ORVANA RELEASES UPDATED MINERAL RESERVES AND LIFE-OF-MINE LOOKS FOR SPAIN AND BOLIVIA</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/the-us-economy-looks-fine-that-may-not-protect-your-shares-4095.html</loc>
+    <image:image>
+      <image:loc>https://investinglive.com/cms/media/Processed/Categories/featured/healthy-us-economy-hidden-ai-market-risk-featured-1798596497.jpg?width=960&amp;format=webp</image:loc>
+      <image:title>The US economy looks fine. That may not protect your shares</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/intel-corporation-class-action-reminder-robbins-llp-encourages-in-4115.html</loc>
+    <image:image>
+      <image:loc>https://mmx.prnewswire.com/media/MS559099/Robbins-LLP-Logo.jpg?id=OA3146003&amp;p=facebook</image:loc>
+      <image:title>Intel Corporation Class Action Reminder - Robbins LLP Encourages INTC Investors to Contact the Firm for Inform</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/tech-report-lunch-wrap-asx-rally-runs-out-of-puff-as-wall-street--4059.html</loc>
+    <image:image>
+      <image:loc>https://stockhead.com.au/wp-content/uploads/2026/12/Wall-Streets-technical-analysts-are-preaching-caution.-Pic-Getty-Images.jpg</image:loc>
+      <image:title>Tech Report: Lunch Wrap: ASX rally runs out of puff as Wall Street flashes ‘death cross’</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-pinnacle-minerals-seeks-permits-for-first-modern-drillin-4063.html</loc>
+    <image:image>
+      <image:loc>https://stockhead.com.au/wp-content/uploads/2026/12/image-1200x675-37.png</image:loc>
+      <image:title>Breaking: Pinnacle Minerals seeks permits for first modern drilling at Utah’s Hero tungsten project</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/tech-report-congress-calls-on-top-tech-ceos-to-testify-on-ai-regu-4128.html</loc>
+    <image:image>
+      <image:loc>https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-09-14-08-37-28.png</image:loc>
+      <image:title>Tech Report: Congress calls on top tech CEOs to testify on AI regulation</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/xpeng-ceo-sees-humanoid-robot-profits-passing-autos-within-four-y-4140.html</loc>
+    <image:image>
+      <image:loc>https://www.unite.ai/wp-content/uploads/2026/12/xpeng-ceo-sees-humanoid-robot-profits-passing-autos-within-four-years.webp</image:loc>
+      <image:title>XPENG CEO Sees Humanoid Robot Profits Passing Autos Within Four Years</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/industry-news-majority-of-london-businesses-expect-profits-to-ris-4057.html</loc>
+    <image:image>
+      <image:loc>https://www.cityam.com/wp-content/uploads/2026/12/City-Skyline-High-Res.jpg</image:loc>
+      <image:title>Industry News: Majority of London businesses expect profits to rise next year</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/now-investors-have-opportunity-to-lead-servicenow-inc-securities--4119.html</loc>
+    <image:image>
+      <image:loc>https://mmx.prnewswire.com/media/MS1118010/Rosen-Law-Firm-Logo.jpg?id=OA3145920&amp;p=facebook</image:loc>
+      <image:title>NOW Investors Have Opportunity to Lead ServiceNow, Inc. Securities Fraud Lawsuit</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/industry-news-lennar-corporation-class-action-reminder-robbins-ll-4117.html</loc>
+    <image:image>
+      <image:loc>https://mmx.prnewswire.com/media/MS559099/Robbins-LLP-Logo.jpg?id=OA3146002&amp;p=facebook</image:loc>
+      <image:title>Industry News: Lennar Corporation Class Action Reminder - Robbins LLP Encourages LEN Investors to Contact the </image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/netanyahu-refuses-to-vacate-state-owned-prime-ministerial-apartme-4183.html</loc>
+    <image:image>
+      <image:loc>https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/netapart.jpg</image:loc>
+      <image:title>Netanyahu Refuses To Vacate State-Owned 'Prime Ministerial' Apartment Amid Unrest In Streets</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/1x-begins-neo-home-robot-deliveries-to-friends-and-family-4144.html</loc>
+    <image:image>
+      <image:loc>https://www.unite.ai/wp-content/uploads/2026/12/1x-begins-neo-home-robot-deliveries-to-friends-and-family.webp</image:loc>
+      <image:title>1X Begins NEO Home Robot Deliveries to Friends and Family</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/latest-update-300-xcmg-autonomous-battery-swapping-haul-trucks-ge-4171.html</loc>
+    <image:image>
+      <image:loc>https://electrek.co/wp-content/uploads/sites/3/2026/12/xcmg_MAIN.jpg?quality=82&amp;strip=all&amp;resize=1200,628</image:loc>
+      <image:title>Latest Update: 300 XCMG autonomous, battery-swapping haul trucks get trucks to work</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/the-orphan-paradox-how-childhood-loss-can-shape-leadership-4167.html</loc>
+    <image:image>
+      <image:loc>https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/teaser_image/blog_entry/2026-12/pexels-dave-baraloto-282936404-13038384.jpg?itok=3LRGodbN</image:loc>
+      <image:title>The Orphan Paradox: How Childhood Loss Can Shape Leadership</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/asian-bank-cyberattacks-led-to-20-million-in-unauthorized-transfe-4033.html</loc>
+    <image:image>
+      <image:loc>https://image.cnbcfm.com/api/v1/image/101620191-486200643.jpg?v=1532564498&amp;w=1920&amp;h=1080</image:loc>
+      <image:title>Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-claude-collected-hardware-serial-numbers-and-vpn-informa-4069.html</loc>
+    <image:image>
+      <image:loc>https://cryptoslate.com/wp-content/uploads/2026/12/claude-update-peeling-fingerprint.webp</image:loc>
+      <image:title>Breaking: Claude collected hardware serial numbers and VPN information in fraud detection tests</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/indias-biggest-corporate-feuds-that-went-public-in-2026-4105.html</loc>
+    <image:image>
+      <image:loc>https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a5f8/live/7291bb40-03f9-11f2-ab2d-b3a3434c66a4.jpg</image:loc>
+      <image:title>India's biggest corporate feuds that went public in 2026</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/hedge-funds-are-betting-big-against-the-euro-dont-assume-a-reboun-4098.html</loc>
+    <image:image>
+      <image:loc>https://investinglive.com/cms/media/Processed/Categories/featured/hedge-funds-short-euro-crowded-trade-featured-1798594730.jpg?width=960&amp;format=webp</image:loc>
+      <image:title>Hedge funds are betting big against the euro. Don't assume a rebound is due</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/latest-update-chinas-2027-subsidies-favour-evs-over-fridges-phone-4102.html</loc>
+    <image:image>
+      <image:loc>https://investinglive.com/cms/media/Processed/Categories/featured/china-2027-ev-subsidies-stock-market-support-featured-1798593824.jpg?width=960&amp;format=webp</image:loc>
+      <image:title>Latest Update: China's 2027 subsidies favour EVs over fridges, phones and petrol cars</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/industry-news-google-says-cutting-edge-ai-code-stolen-in-christma-4103.html</loc>
+    <image:image>
+      <image:loc>https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg</image:loc>
+      <image:title>Industry News: Google says cutting-edge AI code stolen in Christmas hack</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-spacex-seeks-regulatory-approval-for-latest-lunar-satell-4129.html</loc>
+    <image:image>
+      <image:loc>https://images.siliconangle.com/blogs.dir/1/files/2026/12/SpaceX.png</image:loc>
+      <image:title>Breaking: SpaceX seeks regulatory approval for latest lunar satellite constellation</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/city-am-stock-picks-reviewed-how-we-beat-the-ftse-100-4058.html</loc>
+    <image:image>
+      <image:loc>https://www.cityam.com/wp-content/uploads/2026/12/GettyImages-2197543445-e1798535254755.jpg</image:loc>
+      <image:title>City AM stock picks reviewed: How we beat the FTSE 100</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/industry-news-prediction-a-10000-investment-in-nvidia-right-now-c-4034.html</loc>
+    <image:image>
+      <image:loc>https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F6f5a59159f5819ca5f35d05325b204bd32263990-1290x860.jpg&amp;w=1200&amp;op=resize</image:loc>
+      <image:title>Industry News: Prediction: A $10,000 Investment in Nvidia Right Now Could Be Worth This Much by the End of 202</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/is-the-rio-tinto-share-price-good-value-or-expensive-4064.html</loc>
+    <image:image>
+      <image:loc>https://www.fool.com.au/wp-content/uploads/2026/09/airport-tablet-16.9-1200x675.jpg</image:loc>
+      <image:title>Is the Rio Tinto share price good value or expensive?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/first-ever-stihl-electric-snow-blower-clears-a-10-car-driveway-on-4172.html</loc>
+    <image:image>
+      <image:loc>https://electrek.co/wp-content/uploads/sites/3/2026/12/stihl_MAIN.jpg?quality=82&amp;strip=all&amp;resize=1200,628</image:loc>
+      <image:title>First-ever STIHL electric snow blower clears a 10 car driveway on a single charge</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/is-your-realtor-hiding-homes-from-you-inside-the-private-listing--4184.html</loc>
+    <image:image>
+      <image:loc>https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/image_80%281342%29.jpg</image:loc>
+      <image:title>Is Your Realtor Hiding Homes From You? Inside The Private Listing War</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/latest-update-bitcoins-4-week-hold-at-45k-meets-persistent-whale--4075.html</loc>
+    <image:image>
+      <image:loc>https://ambcrypto.com/wp-content/uploads/2026/12/Ritika-33-e1798537778586.png</image:loc>
+      <image:title>Latest Update: Bitcoin’s 4-week hold at $45K meets persistent whale shorts – A bear trap may be forming</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/latest-update-wednesdays-fed-minutes-could-set-the-tone-for-the-s-4035.html</loc>
+    <image:image>
+      <image:loc>https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F9956f9783a50b79bbfa2ea36135aff65f44423fb-2048x1365.jpg&amp;w=1200&amp;op=resize</image:loc>
+      <image:title>Latest Update: Wednesday’s Fed Minutes Could Set the Tone for the Stock Market Heading Into 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/how-to-block-any-website-on-chrome-4136.html</loc>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/how-to-block-any-website-on-chrome/l-intro-1798008677.jpg</image:loc>
+      <image:title>How to block any website on Chrome</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/trump-wont-sign-the-ai-chip-bill-beijings-actual-record-shows-why-4092.html</loc>
+    <image:image>
+      <image:loc>https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2309447078-e1798591402299.jpg?resize=1200,600</image:loc>
+      <image:title>Trump won’t sign the AI chip bill. Beijing’s actual record shows why we need it</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/10-stocks-make-up-a-third-of-the-us-market-do-their-profits-justi-4110.html</loc>
+    <image:image>
+      <image:loc>https://investinglive.com/cms/media/Processed/Categories/featured/top-10-us-stocks-market-weight-featured-1798591967.jpg?width=960&amp;format=webp</image:loc>
+      <image:title>10 stocks make up a third of the US market. Do their profits justify it?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/why-i-think-xero-shares-are-one-of-the-best-buy-and-hold-investme-4065.html</loc>
+    <image:image>
+      <image:loc>https://www.fool.com.au/wp-content/uploads/2024/08/earnings-news-1200x675.jpg</image:loc>
+      <image:title>Why I think Xero shares are one of the best buy and hold investments</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/pge-challenges-ominous-warning-to-californians-as-monster-storm-h-4185.html</loc>
+    <image:image>
+      <image:loc>https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/132bbb50-a314-4735-a481-e2bb85e1f42c_80.jpg</image:loc>
+      <image:title>PG&amp;E Challenges Ominous Warning To Californians As Monster Storm Hits... Oh, And They're Hiking Rates Too</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/should-i-buy-woodside-shares-or-the-dhhf-etf-4066.html</loc>
+    <image:image>
+      <image:loc>https://www.fool.com.au/wp-content/uploads/2021/12/crossroads-16_9-1200x675.jpg</image:loc>
+      <image:title>Should I buy Woodside shares or the DHHF ETF?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/pboc-is-expected-to-set-the-usdcny-reference-rate-at-66802-reuter-4114.html</loc>
+    <image:image>
+      <image:loc>https://investinglive.com/cms/media/Processed/Categories/featured/usdcny-yuan-strong-30-december-2026-featured-1798590912.jpg?width=960&amp;format=webp</image:loc>
+      <image:title>PBOC is expected to set the USD/CNY reference rate at 6.6802 – Reuters estimate</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/card-issuers-rank-real-time-wallet-issuance-as-top-factor-in-choo-4084.html</loc>
+    <image:image>
+      <image:loc>https://www.pymnts.com/wp-content/uploads/2026/12/digital-wallet-card-issuers.jpeg</image:loc>
+      <image:title>Card Issuers Rank Real-Time Wallet Issuance as Top Factor in Choosing Processor</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-the-viral-hispanic-school-exodus-is-real-but-its-hiding--4186.html</loc>
+    <image:image>
+      <image:loc>https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/12420-1-AP24135701015260-e1798493178456.jpg</image:loc>
+      <image:title>Breaking: The Viral Hispanic School Exodus Is Real, But It's Hiding A Birth Rate Crisis</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-money-advisers-reveal-best-strategies-for-every-decade-4061.html</loc>
+    <image:image>
+      <image:loc>https://stockhead.com.au/wp-content/uploads/2026/12/Getty-steps.jpg</image:loc>
+      <image:title>Breaking: Money advisers reveal best strategies for every decade</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/aave-proposal-could-expose-1396-million-ethereum-staking-strategy-4071.html</loc>
+    <image:image>
+      <image:loc>https://cryptoslate.com/wp-content/uploads/2026/12/boost-safeguard-staircase.webp</image:loc>
+      <image:title>Aave proposal could expose $139.6 million Ethereum staking strategy to premature liquidations</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/why-is-march-brent-cheaper-than-february-oils-2-price-gap-explain-4118.html</loc>
+    <image:image>
+      <image:loc>https://investinglive.com/cms/media/Processed/Categories/featured/brent-backwardation-explained-two-prices-featured-1798589204.jpg?width=960&amp;format=webp</image:loc>
+      <image:title>Why is March Brent cheaper than February? Oil's $2 price gap explained</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/ibm-joins-californias-push-to-train-students-in-quantum-computing-4158.html</loc>
+    <image:image>
+      <image:loc>https://media.thenextweb.com/2026/12/ibm-logo-black-mainframe-panel-close-up.jpg</image:loc>
+      <image:title>IBM joins California’s push to train students in quantum computing</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/stablecoins-2027-growth-market-is-the-cost-of-trust-4085.html</loc>
+    <image:image>
+      <image:loc>https://www.pymnts.com/wp-content/uploads/2026/12/SB5-digital-asset-vault-1.jpeg</image:loc>
+      <image:title>Stablecoins’ 2027 Growth Market Is the Cost of Trust</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/tech-report-the-stock-market-is-sounding-an-alarm-for-the-first-t-4039.html</loc>
+    <image:image>
+      <image:loc>https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F9368a0ccc2c2da327c92eb191353f39d016bb9c3-1280x832.png&amp;w=1200&amp;op=resize</image:loc>
+      <image:title>Tech Report: The Stock Market Is Sounding an Alarm for the First Time in Nearly 30 Years. Here's Where the S&amp;P</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/one-ai-stock-to-buy-in-2027-and-hold-for-five-years-4038.html</loc>
+    <image:image>
+      <image:loc>https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F8746d0d0e75e3bb4a281675ceb418dbf24570769-5535x3691.jpg&amp;w=1200&amp;op=resize</image:loc>
+      <image:title>One AI Stock to Buy in 2027 and Hold for Five Years</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/prediction-a-1000-investment-in-sandisk-and-micron-will-be-worth--4037.html</loc>
+    <image:image>
+      <image:loc>https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F0d4a5762f212b75790c297031625dd04df102bb2-1280x853.jpg&amp;w=1200&amp;op=resize</image:loc>
+      <image:title>Prediction: A $1,000 Investment in Sandisk and Micron Will Be Worth This Much by the End of 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/the-reason-why-some-usb-ports-are-white-4139.html</loc>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/the-reason-why-some-usb-ports-are-white/l-intro-1797005346.jpg</image:loc>
+      <image:title>The reason why some USB ports are white</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/tech-report-paychexs-ai-runs-150000-payrolls-without-a-human-4086.html</loc>
+    <image:image>
+      <image:loc>https://www.pymnts.com/wp-content/uploads/2026/12/Paychex.jpeg</image:loc>
+      <image:title>Tech Report: Paychex’s AI Runs 150,000 Payrolls Without a Human</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-best-student-loan-rates-for-december-29-2026-ascent-coll-4187.html</loc>
+    <image:image>
+      <image:loc>https://thecollegeinvestor.com/cdn-cgi/image/dpr=1%2Cf=auto%2Cfit=cover%2Ch=675%2Cq=85%2Csharpen=1%2Cw=1200/wp-content/uploads/2025/10/Comparing-Student-Loan-Rates.jpg</image:loc>
+      <image:title>Breaking: Best Student Loan Rates For December 29, 2026: Ascent, College Ave, And Earnest Tie At 1.99%</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/industry-news-literally-a-mafia-tactic-who-gets-cuba-after-trumps-4188.html</loc>
+    <image:image>
+      <image:loc>https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/Two%20Men%2C%20Cake%2C%20and%20Cityscape.png</image:loc>
+      <image:title>Industry News: "Literally A Mafia Tactic": Who Gets Cuba After Trump's Bombs?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/byd-beats-its-highway-charging-goal-in-china-with-3000-stations-4160.html</loc>
+    <image:image>
+      <image:loc>https://media.thenextweb.com/2026/12/byd-sign-car-show-stand.jpg</image:loc>
+      <image:title>BYD beats its highway charging goal in China with 3,000 stations</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/industry-news-3-key-reasons-to-buy-nab-shares-4070.html</loc>
+    <image:image>
+      <image:loc>https://www.fool.com.au/wp-content/uploads/2026/08/smiling-woman-16.9-1200x675.jpg</image:loc>
+      <image:title>Industry News: 3 key reasons to buy NAB shares</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-ibm-to-collaborate-with-state-of-california-to-advance-i-4107.html</loc>
+    <image:image>
+      <image:loc>https://mmx.prnewswire.com/media/MS2059183/IBM-Modular-Cryogenics-1920x1080-1-004.jpg?id=OA3145876&amp;p=facebook</image:loc>
+      <image:title>Breaking: IBM to Collaborate with State of California to Advance Its Quantum Ecosystem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/staff-security-engineer-at-fingerprint-4174.html</loc>
+    <image:image>
+      <image:loc>https://avatars.githubusercontent.com/u/67208791?s=200&amp;v=4</image:loc>
+      <image:title>Staff Security Engineer at Fingerprint</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/burry-says-the-ai-bubble-has-burst-so-why-isnt-he-shorting-nvidia-4122.html</loc>
+    <image:image>
+      <image:loc>https://investinglive.com/cms/media/Processed/Categories/featured/burry-ai-bubble-nvidia-short-featured-1798587367.jpg?width=960&amp;format=webp</image:loc>
+      <image:title>Burry says the AI bubble has burst. So why isn't he shorting Nvidia?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-group-health-insurance-costs-top-older-workers-prioritie-4016.html</loc>
+    <image:image>
+      <image:loc>https://cdn-res.keymedia.com/investmentnews/uploads/2019/10/BLOG05_180729954_AR_0_DFRUSCDZLZEE.jpg</image:loc>
+      <image:title>Breaking: Group health insurance costs top older workers' priorities for upcoming Congress</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/tech-report-the-top-5-things-that-motivate-ordinary-individuals-t-4021.html</loc>
+    <image:image>
+      <image:loc>https://cdn.propertyupdate.com.au/wp-content/uploads/2025/10/ChatGPT-Image-Oct-1-2025-11_40_36-AM-1038x692.png</image:loc>
+      <image:title>Tech Report: The Top 5 Things That Motivate Ordinary Individuals to Pursue Success and Wealth</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/tech-report-transcription-contractor-sent-sensitive-court-files-t-4062.html</loc>
+    <image:image>
+      <image:loc>https://stockhead.com.au/wp-content/uploads/2026/12/Getty-court.jpg</image:loc>
+      <image:title>Tech Report: Transcription contractor sent sensitive court files to unauthorised workers in India and NZ</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/how-many-telstra-shares-would-i-need-to-get-my-entire-mobile-phon-4073.html</loc>
+    <image:image>
+      <image:loc>https://www.fool.com.au/wp-content/uploads/2022/02/tech-shares-16.9-1200x675.jpg</image:loc>
+      <image:title>How many Telstra shares would I need to get my entire mobile phone bill back in dividends?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/ohio-governor-blocks-bill-telling-parents-about-vaccine-exemption-4189.html</loc>
+    <image:image>
+      <image:loc>https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/12477-1-id6026012-Mike-DeWine-AP24144805121272-LSedit-sb-1080x720.jpg</image:loc>
+      <image:title>Ohio Governor Blocks Bill Telling Parents About Vaccine Exemptions, Warns More Would Opt Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/trumps-strikes-on-cuba-put-key-energy-shipping-routes-at-risk-4130.html</loc>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1240122286.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.774015657569%2C100%2C78.451968684863&amp;w=1200</image:loc>
+      <image:title>Trump’s strikes on Cuba put key energy shipping routes at risk</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/google-cries-thief-as-attacker-steals-code-from-two-ai-models-4133.html</loc>
+    <image:image>
+      <image:loc>https://image.theregister.com/5318585.jpg?imageId=5318585&amp;x=0&amp;y=0&amp;cropw=100&amp;croph=100&amp;panox=0&amp;panoy=0&amp;panow=100&amp;panoh=100&amp;width=1200&amp;height=683</image:loc>
+      <image:title>Google cries thief as attacker steals code from two AI models</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/hackers-steal-code-of-googles-carbon-and-hydrogen-models-4131.html</loc>
+    <image:image>
+      <image:loc>https://images.siliconangle.com/blogs.dir/1/files/2026/12/IMG_3819-800x533-1.jpg</image:loc>
+      <image:title>Hackers steal code of Google’s Carbon and Hydrogen models</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026-4093.html</loc>
+    <image:image>
+      <image:loc>https://techcrunch.com/wp-content/uploads/2026/12/news-illustration-Getty.jpg?resize=1200,933</image:loc>
+      <image:title>We dug, we pestered, we published: our favorite scoops of 2026</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-chinas-stock-market-is-headed-for-its-worst-year-since-2-4036.html</loc>
+    <image:image>
+      <image:loc>https://image.cnbcfm.com/api/v1/image/107382956-1709690614417-gettyimages-1825446408-cfoto-chinasto231205_npoPQ.jpeg?v=1710317374&amp;w=1920&amp;h=1080</image:loc>
+      <image:title>Breaking: China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/3-reasons-why-i-think-the-vanguard-veu-etf-is-a-compelling-buy-4076.html</loc>
+    <image:image>
+      <image:loc>https://www.fool.com.au/wp-content/uploads/2022/02/etf-18-16.9-1200x675.jpg</image:loc>
+      <image:title>3 reasons why I think the Vanguard VEU ETF is a compelling buy</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/20-good-things-that-happened-in-2026-4148.html</loc>
+    <image:image>
+      <image:loc>https://helios-i.mashable.com/imagery/articles/06raG1poeNgPng2SHxmsezr/hero-image.fill.size_1200x675.v1798566849.jpg</image:loc>
+      <image:title>20 good things that happened in 2026</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/latest-update-was-a-grand-unified-theory-of-mathematics-just-anon-4150.html</loc>
+    <image:image>
+      <image:loc>https://helios-i.mashable.com/imagery/articles/02eK8Au9hjBkNOZmtDn55uk/hero-image.fill.size_1200x675.v1798585527.jpg</image:loc>
+      <image:title>Latest Update: Was a grand unified theory of mathematics just anonymously uploaded to GitHub?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/bizarre-airpods-pro-3-bug-may-be-stealing-your-iphone-storage-4157.html</loc>
+    <image:image>
+      <image:loc>https://9to5mac.com/wp-content/uploads/sites/6/2025/12/airpods-pro-3-table.jpg?quality=82&amp;strip=all&amp;resize=1200,628</image:loc>
+      <image:title>Bizarre AirPods Pro 3 bug may be stealing your iPhone storage</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/byd-brings-free-tesla-fsd-style-tech-to-3-million-cars-even-its-1-4173.html</loc>
+    <image:image>
+      <image:loc>https://electrek.co/wp-content/uploads/sites/3/2026/12/BYD-free-city-navigation.jpeg?quality=82&amp;strip=all&amp;resize=1200,628</image:loc>
+      <image:title>BYD brings free Tesla FSD-style tech to 3 million cars, even its $10K EV. See it in action</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-th-4134.html</loc>
+    <image:image>
+      <image:loc>https://images.siliconangle.com/blogs.dir/1/files/2026/12/langlands.png</image:loc>
+      <image:title>AI-assisted proof claims to settle part of math’s grand unified theory, the Langlands program</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/how-cuba-got-drones-to-deter-a-us-attack-guaranteeing-one-instead-4094.html</loc>
+    <image:image>
+      <image:loc>https://fortune.com/img-assets/wp-content/uploads/2026/12/havana-shipyard-strike-damage.jpg?resize=1200,600</image:loc>
+      <image:title>How Cuba got drones to deter a U.S. attack — guaranteeing one instead</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/industry-news-hunger-desperation-and-overthrow-of-government-a-us-4097.html</loc>
+    <image:image>
+      <image:loc>https://fortune.com/img-assets/wp-content/uploads/2026/12/havana-blackout-street-cooking.jpg?resize=1200,600</image:loc>
+      <image:title>Industry News: ‘Hunger, desperation and overthrow of government’: A U.S. official spelled out the Cuba strateg</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/metas-ai-chief-reportedly-called-humans-stupid-a-slur-and-stated--4152.html</loc>
+    <image:image>
+      <image:loc>https://helios-i.mashable.com/imagery/articles/02hDf0vyTYywNPeaNhL9j9m/hero-image.fill.size_1200x675.v1798581672.jpg</image:loc>
+      <image:title>Metas AI chief reportedly called humans stupid, a slur, and stated AI will replace them</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://slametalbarkah.github.io/allnews/artikel/industry-news-china-is-using-7300-tons-of-molten-salt-to-make-roo-3937.html</loc>
     <image:image>
       <image:loc>https://electrek.co/wp-content/uploads/sites/3/2026/12/37c0ee7c-54ea-4c54-8395-af1a85b1760c.jpeg?quality=82&amp;strip=all&amp;resize=1200,628</image:loc>
@@ -33,6 +971,13 @@
     <image:image>
       <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbcab3q8gppz2w2sw0c82.png</image:loc>
       <image:title>Cut Cloudflare R2 Storage Costs: Move Cold Data, Keep the Abort Rule</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/what-apples-icloud-link-checks-could-mean-for-your-security-4142.html</loc>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/what-apples-icloud-link-checks-could-mean-for-your-security/l-intro-1797612019.jpg</image:loc>
+      <image:title>What Apple's iCloud link checks could mean for your security</image:title>
     </image:image>
   </url>
   <url>
@@ -190,6 +1135,13 @@
     </image:image>
   </url>
   <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/185-distinct-spying-capabilities-elite-cryptographer-dissects-cla-4190.html</loc>
+    <image:image>
+      <image:loc>https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/Claude%20Bug%20Scans%20the%20Keyboard.png</image:loc>
+      <image:title>"185 Distinct Spying Capabilities": Elite Cryptographer Dissects Claude's Secret Scanner... And It Wasn't Just</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://slametalbarkah.github.io/allnews/artikel/john-hancock-life-insurance-review-rewards-healthy-habits-but-ter-3604.html</loc>
     <image:image>
       <image:loc>https://www.moneycrashers.com/wp-content/uploads/2025/09/MCLogo-color-800.png</image:loc>
@@ -232,10 +1184,24 @@
     </image:image>
   </url>
   <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/michael-howell-pitches-xrp-as-us-answer-to-chinas-digital-yuan-4079.html</loc>
+    <image:image>
+      <image:loc>https://zycrypto.com/wp-content/uploads/2026/12/michael-howell-pitches-xrp-as-us-answer-to-china-s-kno1vz.webp</image:loc>
+      <image:title>Michael Howell pitches XRP as US answer to China’s digital yuan</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-teflon-rhetoric-how-people-deflect-doubt-in-a-fight-3935.html</loc>
     <image:image>
       <image:loc>https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/teaser_image/blog_entry/2026-12/pexels-elif-s-986907269-34500553.jpg?itok=hKDNIaqz</image:loc>
       <image:title>Breaking: Teflon Rhetoric: How People Deflect Doubt in a Fight</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/industry-news-eth-whale-who-bought-73m-at-2132-starts-selling-to--4080.html</loc>
+    <image:image>
+      <image:loc>https://zycrypto.com/wp-content/uploads/2026/12/eth-whale-who-bought-73m-at-2-132-starts-selling-t-jwzlf6.webp</image:loc>
+      <image:title>Industry News: ETH whale who bought $73M at $2,132 starts selling to cut losses</image:title>
     </image:image>
   </url>
   <url>
@@ -320,6 +1286,13 @@
     <image:image>
       <image:loc>https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F78b11bff448adba492e7c9917f0d20e94ce84c1b-6000x4000.jpg&amp;w=1200&amp;op=resize</image:loc>
       <image:title>Triple Flag Precious Metals: The Latest Quarter Mapped in 3 Takeaways</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/a-hrefhttpswwwfiercehealthcarecompayerslawmakers-are-now-turning--4165.html</loc>
+    <image:image>
+      <image:loc>https://qtxasset.com/quartz/qcloud5/media/image/Featured%20Images%20-%20Fierce%20Healthcare%20-%202024-07-17T115326.063.jpg?VersionId=nq90CYLNlpnYpLDt6i0Td1.cbXkIWFVj</image:loc>
+      <image:title>&lt;a href="https://www.fiercehealthcare.com/payers/lawmakers-are-now-turning-their-focus-health-reform-here-are-</image:title>
     </image:image>
   </url>
   <url>
@@ -428,6 +1401,13 @@
     </image:image>
   </url>
   <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-4055.html</loc>
+    <image:image>
+      <image:loc>https://www.bnnbloomberg.ca/resizer/v2/GFGQNBV2FWMMPGV2UFFUS5XNUA.jpg?smart=true&amp;auth=07cf8e97bb44b887f9e723a862c1d60641e27b65e9df668f28114f797d8d3c18&amp;width=1200&amp;height=630</image:loc>
+      <image:title>Stocks close lower on Wall Street as another pullback in big tech shares weighs on market</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://slametalbarkah.github.io/allnews/artikel/could-20000-in-this-reit-unlock-a-1960-a-year-passive-income-in-2-3640.html</loc>
     <image:image>
       <image:loc>https://www.twelfthmagpie.com/wp-content/uploads/2026/10/Stock_Income.jpeg</image:loc>
@@ -512,6 +1492,13 @@
     </image:image>
   </url>
   <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-dealerfire-highlights-how-ai-search-is-reshaping-automot-4113.html</loc>
+    <image:image>
+      <image:loc>https://mmx.prnewswire.com/media/MS2059157/DealerFire-AI-SEO.jpg?id=OA3145768&amp;p=facebook</image:loc>
+      <image:title>Breaking: DealerFire Highlights How AI Search Is Reshaping Automotive SEO in 2027</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://slametalbarkah.github.io/allnews/artikel/what-new-reports-tell-us-about-apples-2027-iphone-lineup-3862.html</loc>
     <image:image>
       <image:loc>https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-1235391605.jpg</image:loc>
@@ -568,6 +1555,13 @@
     </image:image>
   </url>
   <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/latest-update-production-risk-engineer-medmal-at-counterpart-4175.html</loc>
+    <image:image>
+      <image:loc>https://avatars.githubusercontent.com/u/50891165?s=200&amp;v=4</image:loc>
+      <image:title>Latest Update: Production Risk Engineer - MedMal at Counterpart</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://slametalbarkah.github.io/allnews/artikel/investinglive-americas-fx-news-wrap-29-dec-its-a-wrap-us-stocks-s-3741.html</loc>
     <image:image>
       <image:loc>https://investinglive.com/cms/media/Processed/Categories/featured/2026-12-29_14-10-20-featured-1798578664.jpg?width=960&amp;format=webp</image:loc>
@@ -579,6 +1573,13 @@
     <image:image>
       <image:loc>https://www.moneycrashers.com/wp-content/uploads/2026/12/gold-ira-markup-tag-tied-to-gold-bar.webp</image:loc>
       <image:title>Before You Open a Gold IRA, Check the Markup – A Gold ETF Skips It</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-appeals-court-upholds-ruling-that-federal-government-mis-4056.html</loc>
+    <image:image>
+      <image:loc>https://www.bnnbloomberg.ca/resizer/v2/XTVLFUXRIX7MWWFC5SEGQ4HNJE.jpg?smart=true&amp;auth=6ccf4c0ba00e0b8b5b04bd48a7d5737fe5591968620fd948e9f25c8f448a83eb&amp;width=1200&amp;height=630</image:loc>
+      <image:title>Breaking: Appeals court upholds ruling that federal government misled Mobilicity investors</image:title>
     </image:image>
   </url>
   <url>
@@ -621,6 +1622,13 @@
     <image:image>
       <image:loc>https://www.zdnet.com/wp-content/uploads/sites/3/3f5be19f-9520-4f50-93fc-f7c3b28dbca8.jpg</image:loc>
       <image:title>ZDNET will help judge the official Best of CES 2027 awards – here’s how to enter</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/tech-report-free-chatgpt-on-x-read-this-before-you-click-unlock-4089.html</loc>
+    <image:image>
+      <image:loc>https://cryptopotato.com/wp-content/uploads/2023/09/Caution_Warning.jpg</image:loc>
+      <image:title>Tech Report: Free ChatGPT on X? Read This Before You Click Unlock</image:title>
     </image:image>
   </url>
   <url>
@@ -698,6 +1706,13 @@
     <image:image>
       <image:loc>https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/teaser_image/blog_entry/2026-12/pexels-artstel-4936021.jpg?itok=fucIjwpK</image:loc>
       <image:title>Thinking Clearly: Education to Combat Misinformation</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/students-can-explore-careers-in-busybee-chats-now-past-600000-mes-4116.html</loc>
+    <image:image>
+      <image:loc>https://i.ytimg.com/vi/tQho2hSOZco/hqdefault.jpg</image:loc>
+      <image:title>Students Can Explore Careers in BusyBee Chats, Now Past 600,000 Messages</image:title>
     </image:image>
   </url>
   <url>
@@ -946,6 +1961,13 @@
     </image:image>
   </url>
   <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/a-hrefhttpswwwfiercehealthcarecomprovidershospital-industry-files-4166.html</loc>
+    <image:image>
+      <image:loc>https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-1446012135.jpg?VersionId=OTwb.WqFGnDXUdfkrjVLooZNyYMBldHo</image:loc>
+      <image:title>&lt;a href="https://www.fiercehealthcare.com/providers/hospital-industry-files-lawsuit-block-hhs-340b-rebate-pilo</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://slametalbarkah.github.io/allnews/artikel/which-asx-200-bank-stocks-are-a-buy-for-2027-3676.html</loc>
     <image:image>
       <image:loc>https://www.fool.com.au/wp-content/uploads/2022/05/pink-1200x675.jpg</image:loc>
@@ -1121,6 +2143,13 @@
     </image:image>
   </url>
   <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-strc-vs-credit-etfs-michael-saylor-shares-one-year-perfo-4091.html</loc>
+    <image:image>
+      <image:loc>https://cryptopotato.com/wp-content/uploads/2025/02/Strategy-3.jpg</image:loc>
+      <image:title>Breaking: STRC vs. Credit ETFs: Michael Saylor Shares One-Year Performance Data</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-was-jonbenet-ramseys-killer-a-pedophile-3970.html</loc>
     <image:image>
       <image:loc>https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/teaser_image/blog_entry/2026-12/pexels-kat-wilcox-329096-923681.jpg?itok=pCxUt0yU</image:loc>
@@ -1282,6 +2311,13 @@
     </image:image>
   </url>
   <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/shiba-inu-sees-first-x402-shib-payment-for-ai-agents-on-shibarium-4081.html</loc>
+    <image:image>
+      <image:loc>https://zycrypto.com/wp-content/uploads/2026/12/shiba-inu-sees-first-x402-shib-payment-for-ai-agen-opazpg.webp</image:loc>
+      <image:title>Shiba Inu sees first x402 SHIB payment for AI agents on Shibarium</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://slametalbarkah.github.io/allnews/artikel/texas-oil-tycoon-warns-people-may-be-severely-underestimating-the-3736.html</loc>
     <image:image>
       <image:loc>https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2296006419.jpg?resize=1200,600</image:loc>
@@ -1310,6 +2346,13 @@
     </image:image>
   </url>
   <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/bitcoin-and-xrp-sentiment-echoes-bear-market-bottoms-raising-reve-4082.html</loc>
+    <image:image>
+      <image:loc>https://zycrypto.com/wp-content/uploads/2026/12/bitcoin-and-xrp-sentiment-echoes-bear-market-botto-7gyfv7.webp</image:loc>
+      <image:title>Bitcoin and XRP sentiment echoes bear-market bottoms, raising reversal hopes</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://slametalbarkah.github.io/allnews/artikel/tech-report-the-investigation-into-teslas-door-handles-now-covers-3942.html</loc>
     <image:image>
       <image:loc>https://cdn.motor1.com/images/mgl/AkOYZN/s1/tesla-family-group-photo-charging-hero.jpg</image:loc>
@@ -1331,10 +2374,24 @@
     </image:image>
   </url>
   <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/tech-report-it-availability-identifies-key-infrastructure-moderni-4120.html</loc>
+    <image:image>
+      <image:loc>https://mmx.prnewswire.com/media/MS1515991/IT-Availability.jpg?id=OA3145767&amp;p=facebook</image:loc>
+      <image:title>Tech Report: IT Availability Identifies Key Infrastructure Modernization Priorities for Mission-Critical Compu</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://slametalbarkah.github.io/allnews/artikel/gemini-4-code-stolen-in-christmas-cyberattack-3868.html</loc>
     <image:image>
       <image:loc>https://www.cnet.com/wp-content/uploads/sites/2/AdobeStock_1023255193_Editorial_Use_Only.jpeg</image:loc>
       <image:title>Gemini 4 Code Stolen in Christmas Cyberattack</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-ripple-became-a-bank-in-2026-yet-xrp-lost-its-1-historic-4083.html</loc>
+    <image:image>
+      <image:loc>https://zycrypto.com/wp-content/uploads/2026/12/ripple-became-a-bank-in-2026-yet-xrp-lost-its-1-hi-36gdbv.webp</image:loc>
+      <image:title>Breaking: Ripple Became a Bank in 2026, Yet XRP Lost Its $1 Historic Support Level: Inside Crypto’s Wildest Ye</image:title>
     </image:image>
   </url>
   <url>
@@ -1415,6 +2472,13 @@
     </image:image>
   </url>
   <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/tech-report-zcash-unveils-hinoki-to-shield-44m-zec-pool-from-quan-4096.html</loc>
+    <image:image>
+      <image:loc>https://cryptopotato.com/wp-content/uploads/2024/08/Zcash.jpg</image:loc>
+      <image:title>Tech Report: Zcash Unveils Hinoki to Shield 4.4M ZEC Pool From Quantum Attackers</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://slametalbarkah.github.io/allnews/artikel/ray-dalio-warns-humans-have-invented-a-upcoming-species-that-coul-3747.html</loc>
     <image:image>
       <image:loc>https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2256941443-e1798566797279.jpg?resize=1200,600</image:loc>
@@ -1471,6 +2535,13 @@
     </image:image>
   </url>
   <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/initiated-by-acrobiosystems-the-2026-aidd-drug-discovery-innovati-4121.html</loc>
+    <image:image>
+      <image:loc>https://mmx.prnewswire.com/media/MS2058706/20261227223354EST_image_1.jpg?id=OA3144510&amp;p=facebook</image:loc>
+      <image:title>Initiated by ACROBiosystems, the 2026 AIDD Drug Discovery Innovation Conference Concludes Successfully</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://slametalbarkah.github.io/allnews/artikel/latest-update-eggs-survive-13-meter-drop-thanks-to-sponge-soaked--3814.html</loc>
     <image:image>
       <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-1152x648-1748090954.jpg</image:loc>
@@ -1496,6 +2567,13 @@
     <image:image>
       <image:loc>https://res.infoq.com/news/2026/12/future-engineering-org/en/headerimage/generatedHeaderImage-1798560678206.jpg</image:loc>
       <image:title>Latest Update: QCon AI New York 2026: The Future of the Engineering Org</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/federal-government-defends-maintenance-on-detention-center-under--4161.html</loc>
+    <image:image>
+      <image:loc>https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2025/04/alfred-arraj-byron-white-immigration-court-denver.jpg/w=975,h=731,fit=scale-down</image:loc>
+      <image:title>Federal government defends ‘maintenance’ on detention center under judge’s injunction ordering work to cease</image:title>
     </image:image>
   </url>
   <url>
@@ -1737,6 +2815,13 @@
     </image:image>
   </url>
   <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/ethereum-price-analysis-eth-active-addresses-just-hit-a-2026-low--4099.html</loc>
+    <image:image>
+      <image:loc>https://cryptopotato.com/wp-content/uploads/2026/12/ETH-D-11-scaled.jpg</image:loc>
+      <image:title>Ethereum Price Analysis: ETH Active Addresses Just Hit a 2026 Low – Is the Rebound at Risk?</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://slametalbarkah.github.io/allnews/artikel/the-tesla-cybercab-won-me-over-but-it-still-makes-me-uneasy-3949.html</loc>
     <image:image>
       <image:loc>https://cdn.motor1.com/images/mgl/ojEA6q/s1/tesla-cybercabs-in-austin.jpg</image:loc>
@@ -1842,6 +2927,13 @@
     </image:image>
   </url>
   <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-ripple-price-analysis-can-xrp-hold-its-rising-trendline--4106.html</loc>
+    <image:image>
+      <image:loc>https://cryptopotato.com/wp-content/uploads/2026/12/XRP-D-3-2-scaled.jpg</image:loc>
+      <image:title>Breaking: Ripple Price Analysis: Can XRP Hold Its Rising Trendline or Is Another Leg Lower Coming?</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://slametalbarkah.github.io/allnews/artikel/artemis-exits-crypto-analytics-after-token-terminal-acquisition-t-3693.html</loc>
     <image:image>
       <image:loc>https://www.crowdfundinsider.com/wp-content/uploads/2018/06/exit.jpg</image:loc>
@@ -1937,6 +3029,13 @@
     <image:image>
       <image:loc>https://hips.hearstapps.com/hmg-prod/images/6c2ad008-1b9b-4415-813d-2de148ab2e36.jpg?crop=1xw:0.75xh;0xw,0.115xh&amp;resize=1200:*</image:loc>
       <image:title>Nissan and Honda Remarked to Be Discussing a Closer Partnership</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/industry-news-jj-moves-ahead-with-55-billion-talc-settlement-4018.html</loc>
+    <image:image>
+      <image:loc>https://www.claimsjournal.com/img/social/cj-social-post-1104x736.png</image:loc>
+      <image:title>Industry News: J&amp;J Moves Ahead With $5.5 Billion Talc Settlement</image:title>
     </image:image>
   </url>
   <url>
@@ -2213,6 +3312,13 @@
     </image:image>
   </url>
   <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/bitcoin-faces-a-major-civil-war-altcoins-could-surge-haseeb-qures-4108.html</loc>
+    <image:image>
+      <image:loc>https://cryptopotato.com/wp-content/uploads/2026/07/vanishing_bitcoin_cover.png</image:loc>
+      <image:title>Bitcoin Faces a Major Civil War, Altcoins Could Surge: Haseeb Qureshi Warns of a Chaotic 2027</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://slametalbarkah.github.io/allnews/artikel/heather-rae-el-moussa-shares-adorable-glimpse-inside-blended-fami-3571.html</loc>
     <image:image>
       <image:loc>https://na.rdcpix.com/4692e0c3f067909c3641323ad506d6d2w-c3827690492srd_w1200_q80.jpg</image:loc>
@@ -2224,6 +3330,13 @@
     <image:image>
       <image:loc>https://cdn.geekwire.com/wp-content/uploads/2026/11/PXL_20261009_211425642.MP2_.jpg</image:loc>
       <image:title>The year seemingly every climate story became a data center story</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/honda-fuel-pump-lawsuit-settlement-could-extend-warranty-coverage-4168.html</loc>
+    <image:image>
+      <image:loc>https://hips.hearstapps.com/hmg-prod/images/2d53025a-97be-48b8-acfd-0ee7ce5dd24c.jpg?crop=1xw:0.75xh;0xw,0.25xh&amp;resize=1200:*</image:loc>
+      <image:title>Honda Fuel Pump Lawsuit Settlement Could Extend Warranty Coverage to 15 Years for More Than 6 Million Vehicles</image:title>
     </image:image>
   </url>
   <url>
@@ -2276,6 +3389,13 @@
     </image:image>
   </url>
   <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/judge-trump-plan-to-sell-early-truth-social-access-to-wall-street-4162.html</loc>
+    <image:image>
+      <image:loc>https://www.courthousenews.com/wp-content/uploads/2026/07/trump-tosses-trump-2028-hat-at-white-house-correspondents-dinner.jpg</image:loc>
+      <image:title>Judge: Trump plan to sell early Truth Social access to Wall Street likely unconstitutional</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-what-you-delegate-to-ai-is-now-your-most-notable-decisio-4013.html</loc>
     <image:image>
       <image:loc>https://imageio.forbes.com/specials-images/imageserve/6b326ae3cbff3c4c9df25b0f/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds</image:loc>
@@ -2311,6 +3431,13 @@
     </image:image>
   </url>
   <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/california-rings-in-2027-with-hundreds-of-new-laws-4163.html</loc>
+    <image:image>
+      <image:loc>https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2024/10/capitol-north-side.jpg/w=975,h=731,fit=scale-down</image:loc>
+      <image:title>California rings in 2027 with hundreds of new laws</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://slametalbarkah.github.io/allnews/artikel/industry-news-zcash-unveils-hinoki-a-post-quantum-upgrade-without-3669.html</loc>
     <image:image>
       <image:loc>https://image.coinpedia.org/wp-content/uploads/2026/06/10161738/whales-turn-bullish-on-zcash-zec-can-this-fuel-the-next-price-rally.jpg</image:loc>
@@ -2322,6 +3449,13 @@
     <image:image>
       <image:loc>https://www.jalopnik.com/img/gallery/nhtsa-investigates-3-7-million-teslas-for-faulty-door-handles/l-intro-1798558462.jpg</image:loc>
       <image:title>Tech Report: NHTSA Investigates 3.7 Million Teslas For Faulty Door Handles</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-a-months-worth-of-rain-in-a-week-san-francisco-preps-for-4164.html</loc>
+    <image:image>
+      <image:loc>https://www.courthousenews.com/wp-content/uploads/2026/12/marina-green-flooding-warning-sign-scaled.jpg</image:loc>
+      <image:title>Breaking: ‘A month’s worth of rain in a week,’ San Francisco preps for end-of-year storm</image:title>
     </image:image>
   </url>
   <url>
@@ -2392,6 +3526,13 @@
     <image:image>
       <image:loc>https://riskandinsurance.com/wp-content/uploads/2026/12/Boardroom-Meeting_Main-Image-700x525-1.jpg</image:loc>
       <image:title>Munich Re Specialty Report: Key Private Management Liability Concerns</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/kazakhstans-crypto-reserve-gets-bitcoin-the-power-bill-comes-firs-4078.html</loc>
+    <image:image>
+      <image:loc>https://www.newsbtc.com/wp-content/uploads/2026/12/kazakhstan-bitcoin-reserve-dc142372fd40.jpg</image:loc>
+      <image:title>Kazakhstan’s Crypto Reserve Gets Bitcoin. The Power Bill Comes First</image:title>
     </image:image>
   </url>
   <url>
@@ -5797,6 +6938,13 @@
     </image:image>
   </url>
   <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/us-companies-quietly-revisit-dei-as-political-pressure-eases-4019.html</loc>
+    <image:image>
+      <image:loc>https://www.claimsjournal.com/app/uploads/2026/12/479070767-scaled.jpg</image:loc>
+      <image:title>US Companies Quietly Revisit DEI as Political Pressure Eases</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://slametalbarkah.github.io/allnews/artikel/product-showcase-straja-checks-suspicious-messages-and-links-for--3408.html</loc>
     <image:image>
       <image:loc>https://img.helpnetsecurity.com/wp-content/uploads/2026/12/28172816/straja.webp</image:loc>
@@ -5927,6 +7075,13 @@
     <image:image>
       <image:loc>https://img.helpnetsecurity.com/wp-content/uploads/2026/07/04180217/hands-person-1500.webp</image:loc>
       <image:title>Most public safety workers worry about colleagues snooping in sensitive records</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/im-leaving-github-personally-4156.html</loc>
+    <image:image>
+      <image:loc>https://matthewsanabria.com/posts/leaving-github-personally/feature.jpg</image:loc>
+      <image:title>I'm Leaving GitHub, Personally</image:title>
     </image:image>
   </url>
   <url>
@@ -8636,13 +9791,6 @@
     <image:image>
       <image:loc>https://na.rdcpix.com/15527c87959538892df1ecd91f94da76w-c458663995srd_w1200_q80.jpg</image:loc>
       <image:title>Breaking: ‘Love Island USA’ Star Olandria Carthen Surprises Her Mom With a Latest Home for Christmas—Months Af</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/honda-fuel-pump-lawsuit-settlement-could-extend-warranty-coverage-2940.html</loc>
-    <image:image>
-      <image:loc>https://hips.hearstapps.com/hmg-prod/images/2d53025a-97be-48b8-acfd-0ee7ce5dd24c.jpg?crop=1xw:0.75xh;0xw,0.25xh&amp;resize=1200:*</image:loc>
-      <image:title>Honda Fuel Pump Lawsuit Settlement Could Extend Warranty Coverage to 15 Years for More Than 6 Million Vehicles</image:title>
     </image:image>
   </url>
   <url>
@@ -11971,13 +13119,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/12-times-attackers-exploited-critical-ai-discovered-bugs-in-2026-2674.html</loc>
-    <image:image>
-      <image:loc>https://www.cio.com/wp-content/uploads/2026/09/4218257-0-02031300-1788519783-shutterstock_2545849245.jpg?quality=50&amp;strip=all&amp;w=1024</image:loc>
-      <image:title>12 times attackers exploited critical AI-discovered bugs in 2026</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://slametalbarkah.github.io/allnews/artikel/industry-news-central-bank-decisions-in-december-2026-insights-fr-845.html</loc>
     <image:image>
       <image:loc>https://investinglive.com/cms/media/Processed/Categories/featured/Header-featured-1798447083-featured-1798447228.jpg?width=960&amp;format=webp</image:loc>
@@ -12122,6 +13263,13 @@
     <image:image>
       <image:loc>https://images.financemagnates.com/images/japan%20stablecoins_id_f97e5dc7-4a29-46b3-a859-05f342df4943_size900.jpg</image:loc>
       <image:title>Japan's Gaitame.com Warns Clients They May Lose Access While Abroad</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/allnews/artikel/12-times-attackers-exploited-critical-ai-discovered-bugs-in-2026-4159.html</loc>
+    <image:image>
+      <image:loc>https://www.csoonline.com/wp-content/uploads/2026/05/4168361-0-93538100-1778155802-shutterstock_2545849245.jpg?quality=50&amp;strip=all&amp;w=1024</image:loc>
+      <image:title>12 times attackers exploited critical AI-discovered bugs in 2026</image:title>
     </image:image>
   </url>
   <url>
@@ -12528,1154 +13676,6 @@
     <image:image>
       <image:loc>https://www.securityweek.com/wp-content/uploads/2026/12/Rogers.jpeg</image:loc>
       <image:title>Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/industry-news-beyond-responsive-design-how-to-build-mobile-web-ex-2818.html</loc>
-    <image:image>
-      <image:loc>https://uploads.sitepoint.com/wp-content/uploads/medium_Beyond_Responsive_Design_Mobile_Web_Experiences_5d5f9f0354.png</image:loc>
-      <image:title>Industry News: Beyond Responsive Design: How to Build Mobile Web Experiences That Feel Fast, Reliable, and Int</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/freedom-holding-corp-debuts-travel-service-in-the-european-market-804.html</loc>
-    <image:image>
-      <image:loc>https://images.financemagnates.com/images/Freedom%20Holding%20Corp.%20Launches%20Travel%20Service%20in%20the%20European%20Market_id_5c177056-fb57-4009-afc0-e9336249310d_size900.jpg</image:loc>
-      <image:title>Freedom Holding Corp. Debuts Travel Service in the European Market</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-when-can-you-access-your-super-early-a-finance-and-a-leg-281.html</loc>
-    <image:image>
-      <image:loc>https://cdn.propertyupdate.com.au/wp-content/uploads/2023/08/superfund.jpg</image:loc>
-      <image:title>Breaking: When can you access your super early? A finance and a legal expert explain</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/cisos-on-when-to-trust-ai-which-flaws-need-fixing-first-and-where-1554.html</loc>
-    <image:image>
-      <image:loc>https://img.helpnetsecurity.com/wp-content/uploads/2025/01/16143628/ciso-1500-3.webp</image:loc>
-      <image:title>CISOs on when to trust AI, which flaws need fixing first and where money should go</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/let-2027-be-the-year-british-startups-stay-in-britain-566.html</loc>
-    <image:image>
-      <image:loc>https://www.cityam.com/wp-content/uploads/2025/09/GettyImages-2187811683-1-e1757592755940.jpg</image:loc>
-      <image:title>Let 2027 be the year British startups stay in Britain</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/ex-cia-officer-warns-cuba-is-a-trap-as-refueling-tankers-flood-fl-2114.html</loc>
-    <image:image>
-      <image:loc>https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/Castro%20Reads%20the%20CIA%20File.png</image:loc>
-      <image:title>Ex-CIA Officer Warns Cuba Is A Trap As Refueling Tankers Flood Florida</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/fx-option-expiries-for-28-december-10am-new-york-cut-951.html</loc>
-    <image:image>
-      <image:loc>https://investinglive.com/cms/media/images/FXO%20FX%20OPTION%20EXPIRIES.jpg?width=960&amp;format=webp</image:loc>
-      <image:title>FX option expiries for 28 December 10am New York cut</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/is-the-us-travel-boycott-softening-heres-what-data-demonstrates-547.html</loc>
-    <image:image>
-      <image:loc>https://www.bnnbloomberg.ca/resizer/v2/AMSXJF5AW5DMVIMQPJNS337D34.JPG?smart=true&amp;auth=c8579469567cbed2614cc5a865eda16d900978c580c891d5964d2a0e74d054dc&amp;width=1200&amp;height=630</image:loc>
-      <image:title>Is the U.S. travel boycott ‘softening’? Here’s what data demonstrates</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/publicis-investment-vet-john-muszynski-finally-goes-on-the-record-1005.html</loc>
-    <image:image>
-      <image:loc>https://digiday.com/wp-content/uploads/sites/3/2026/11/02.jpg</image:loc>
-      <image:title>Publicis investment vet John Muszynski finally goes on the record before stepping down</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/a-timeline-of-the-major-deals-between-publishers-and-ai-tech-comp-1001.html</loc>
-    <image:image>
-      <image:loc>https://digiday.com/wp-content/uploads/sites/3/2025/11/google-ai-deal-digiday.jpg</image:loc>
-      <image:title>A timeline of the major deals between publishers and AI tech companies in 2026</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/the-old-data-you-delete-today-could-be-what-ai-needs-tomorrow-1559.html</loc>
-    <image:image>
-      <image:loc>https://img.helpnetsecurity.com/wp-content/uploads/2026/07/08151853/data_request-1500.webp</image:loc>
-      <image:title>The old data you delete today could be what AI needs tomorrow</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/sport-sponsorship-in-2027-music-china-ai-and-fifa-world-cup-567.html</loc>
-    <image:image>
-      <image:loc>https://www.cityam.com/wp-content/uploads/2026/12/GettyImages-2310776434-e1797860875947.jpg</image:loc>
-      <image:title>Sport sponsorship in 2027: Music, China, AI and Fifa World Cup</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/singapore-police-charge-megaspeed-in-alleged-nvidia-server-transf-1374.html</loc>
-    <image:image>
-      <image:loc>https://www.unite.ai/wp-content/uploads/2026/12/singapore-police-charge-megaspeed-in-alleged-nvidia-server-transfer.webp</image:loc>
-      <image:title>Singapore Police Charge Megaspeed in Alleged Nvidia Server Transfer</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/strive-bitcoin-purchases-crash-95-then-came-5-words-from-its-ceo-718.html</loc>
-    <image:image>
-      <image:loc>https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-orange-dot-449eac09d425.jpg</image:loc>
-      <image:title>Strive Bitcoin Purchases Crash 95%. Then Came 5 Words From Its CEO</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/intruder-breached-mistral-ais-vibe-sandboxes-exposure-of-customer-2701.html</loc>
-    <image:image>
-      <image:loc>https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtW8O3HgmtWeY1ndp7d5OYijfB9pWGkghbf_AaklfBARbOzm1NX2FterhcEOM4aOqK_4j77UA5tEst36jpAsQH2uXOM4QrsXyOMTBa_7J875os3ieuK-sX6InddyJYPz_YsyT_MOibgAN6Yz-2BPqOfyYppwiBGniO8LMNtSAG46_PwnYvBmtv3Ij0WLQ/s1600/mistral.jpg</image:loc>
-      <image:title>Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/are-we-losing-the-neighbourhood-vibe-why-changing-social-ties-mat-285.html</loc>
-    <image:image>
-      <image:loc>https://cdn.propertyupdate.com.au/wp-content/uploads/2026/10/ChatGPT-Image-Sep-9-2026-02_05_51-PM-1038x692.png</image:loc>
-      <image:title>Are We Losing the Neighbourhood Vibe? Why Changing Social Ties Matter for Property Investors</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/7-of-the-most-reliable-used-cadillacs-you-can-get-pretty-cheap-1821.html</loc>
-    <image:image>
-      <image:loc>https://www.jalopnik.com/img/gallery/7-of-the-most-reliable-used-cadillacs-you-can-get-pretty-cheap/l-intro-1797877255.jpg</image:loc>
-      <image:title>7 Of The Most Reliable Used Cadillacs You Can Get Pretty Cheap</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/tech-report-bitcoin-poised-for-2023-style-mega-rally-in-january-a-2514.html</loc>
-    <image:image>
-      <image:loc>https://zycrypto.com/wp-content/uploads/2026/12/bitcoin-poised-for-2023-style-mega-rally-in-januar-dpiimw.webp</image:loc>
-      <image:title>Tech Report: Bitcoin Poised for 2023-Style Mega Rally in January as Prominent Crypto Researcher Spots Eerie Pa</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/critical-apache-activemq-flaw-allows-unauthenticated-rce-on-broke-1231.html</loc>
-    <image:image>
-      <image:loc>https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8mer-0He-iARnEp2YtRHZN9ESmCxTyeaVte-p0r8NKElnDC0FqTJmHAgxKCadvtMOIfKMKMeR_Q3ST8YQoGHPGhiW06QMxSyV6tjVdm-Qk5teh0aBi1TVgX74bp0FXD0_Qop1qlCnK_-PmOZkEwVSZ62NLu215v2j-MKesia5B-zMJWkxwCGaeTADTB0/s1600/activemq.jpg</image:loc>
-      <image:title>Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/singapore-charges-former-nvidia-customer-megaspeed-over-162-milli-412.html</loc>
-    <image:image>
-      <image:loc>https://image.cnbcfm.com/api/v1/image/108566650-1796757393541-gettyimages-2304467518-boivin-illustra261113_npKRb.jpeg?v=1796757422&amp;w=1920&amp;h=1080</image:loc>
-      <image:title>Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/tech-report-the-shift-to-electric-transportation-is-opening-newly-1862.html</loc>
-    <image:image>
-      <image:loc>https://cleantechnica.com/wp-content/uploads/2023/12/2022.07-vietnam-vinfast-ev-general-assembly-factory-manufacturing-battery-cell-pack-module-KYLE-39-scaled.jpg</image:loc>
-      <image:title>Tech Report: The Shift To Electric Transportation Is Opening Newly introduced Career Paths Around The World</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/xpeng-chip-unit-signs-heavy-duty-physical-ai-partnership-1379.html</loc>
-    <image:image>
-      <image:loc>https://www.unite.ai/wp-content/uploads/2026/12/xpeng-chip-unit-signs-heavy-duty-physical-ai-partnership.webp</image:loc>
-      <image:title>XPENG Chip Unit Signs Heavy-Duty Physical AI Partnership</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/more-reasons-to-buy-not-buy-rivian-stock-1869.html</loc>
-    <image:image>
-      <image:loc>https://cleantechnica.com/wp-content/uploads/2026/12/Rivian-winter-update-5.jpeg</image:loc>
-      <image:title>More Reasons to Buy (&amp; Not Buy) Rivian Stock</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/halo-takes-its-entire-hosted-psa-platform-offline-after-a-no-logi-2705.html</loc>
-    <image:image>
-      <image:loc>https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha06vA6BBasZDCiERvA9os1_nkluJoICzjsEsB7EQMTJZf-jTEhC2h7IA-fozQxon21Jpn5tn4vWpJ6P7Tvm7kRqqZNEFiJTtW_tHDDE6W2ngTaqKKmyKPhVSUAqudsiGSBX2ju5yGmG1apLdtLLXQw4gZOshkN4WgKRCcgwZXprKHH5OXjvqjWa7B5cc/s1600/halo.jpg</image:loc>
-      <image:title>Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/industry-news-some-holiday-takes-2123.html</loc>
-    <image:image>
-      <image:loc>https://awealthofcommonsense.com/wp-content/uploads/2026/12/Restaurant_vs_Grocery_Sales-1024x570.png</image:loc>
-      <image:title>Industry News: Some Holiday Takes</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/vim-flaw-can-run-commands-when-customers-open-a-text-file-despite-2712.html</loc>
-    <image:image>
-      <image:loc>https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBf4yl7tEDVuJ6kiXrXE9FJ6OxfF2g01HpacuiQSUe0NJAgMB2Ib8YxO5e0NJn2cve3nmYBE8t2CouITcoRYX6YTRT0Kk-Lp4vsbpRm1SnAm2jkaTxNN8ciEyB34r5BewXeL-_bJalUPGfH3zJez6BqMd1jLAGvHrg3zHJ_92C4uVtTphyphenhyphenijVXdfnbCl0/s1600/vim-linux.jpg</image:loc>
-      <image:title>Vim Flaw Can Run Commands When Customers Open a Text File Despite Strict Modeline Checks</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/wordle-today-answer-hints-for-december-28-2026-1376.html</loc>
-    <image:image>
-      <image:loc>https://helios-i.mashable.com/imagery/articles/01vLc6CeXVVyYAoZblorTyy/hero-image.fill.size_1200x675.v1797954998.jpg</image:loc>
-      <image:title>Wordle today: Answer, hints for December 28, 2026</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/tech-report-nyt-connections-hints-today-clues-answers-for-decembe-1371.html</loc>
-    <image:image>
-      <image:loc>https://helios-i.mashable.com/imagery/articles/03u7wpYqrj9nt4x2OZETs3s/hero-image.fill.size_1200x675.v1797955275.jpg</image:loc>
-      <image:title>Tech Report: NYT Connections hints today: Clues, answers for December 28, 2026</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/singapore-becomes-first-country-to-charge-megaspeed-in-nvidia-chi-948.html</loc>
-    <image:image>
-      <image:loc>https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg</image:loc>
-      <image:title>Singapore becomes first country to charge Megaspeed in Nvidia chip scandal</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/south-koreas-pipc-issues-privacy-guidance-for-agentic-ai-1385.html</loc>
-    <image:image>
-      <image:loc>https://www.unite.ai/wp-content/uploads/2026/12/south-koreas-pipc-issues-privacy-guidance-for-agentic-ai.webp</image:loc>
-      <image:title>South Korea’s PIPC Issues Privacy Guidance for Agentic AI</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/kids-only-need-about-a-week-of-outfits-keep-the-ones-they-already-442.html</loc>
-    <image:image>
-      <image:loc>https://www.moneycrashers.com/wp-content/uploads/2026/12/kids-clothes-pile-beside-girl-in-overalls.webp</image:loc>
-      <image:title>Kids Only Need About a Week of Outfits – Keep the Ones They Already Wear</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-keep-kids-busy-while-you-work-from-home-save-screen-time-444.html</loc>
-    <image:image>
-      <image:loc>https://www.moneycrashers.com/wp-content/uploads/2026/12/work-from-home-dad-meeting-child-movie.webp</image:loc>
-      <image:title>Breaking: Keep Kids Busy While You Work From Home – Save Screen Time for Significant Meetings</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/get-global-entry-instead-of-tsa-precheck-if-you-fly-abroad-every--448.html</loc>
-    <image:image>
-      <image:loc>https://www.moneycrashers.com/wp-content/uploads/2026/12/global-entry-traveler-passing-passport-control-line.webp</image:loc>
-      <image:title>Get Global Entry Instead of TSA PreCheck If You Fly Abroad Every Year</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/car-subscriptions-work-best-for-a-few-months-check-if-insurance-i-455.html</loc>
-    <image:image>
-      <image:loc>https://www.moneycrashers.com/wp-content/uploads/2026/12/car-subscription-monthly-box-umbrella-outside.webp</image:loc>
-      <image:title>Car Subscriptions Work Best for a Few Months – Check If Insurance Is Included</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/latest-update-fly-semi-private-for-about-a-first-class-fare-but-n-462.html</loc>
-    <image:image>
-      <image:loc>https://www.moneycrashers.com/wp-content/uploads/2026/12/semi-private-jet-first-class-seat-seesaw.webp</image:loc>
-      <image:title>Latest Update: Fly Semi-Private for About a First-Class Fare – but Not on Every Route</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/insure-your-boat-for-an-agreed-value-and-carry-at-least-300000-in-470.html</loc>
-    <image:image>
-      <image:loc>https://www.moneycrashers.com/wp-content/uploads/2026/12/boat-insurance-sinking-motorboat-cash-life-ring.webp</image:loc>
-      <image:title>Insure Your Boat for an Agreed Value – and Carry at Least $300,000 in Liability</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/thieves-want-an-empty-house-and-an-unlocked-car-give-them-neither-476.html</loc>
-    <image:image>
-      <image:loc>https://www.moneycrashers.com/wp-content/uploads/2026/12/home-burglar-walking-past-lit-house-car.webp</image:loc>
-      <image:title>Thieves Want an Empty House and an Unlocked Car – Give Them Neither</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-gas-prices-swing-with-oil-and-the-seasons-budget-the-sum-480.html</loc>
-    <image:image>
-      <image:loc>https://www.moneycrashers.com/wp-content/uploads/2026/12/gas-prices-red-pump-beach-umbrella-snow.webp</image:loc>
-      <image:title>Breaking: Gas Prices Swing With Oil and the Seasons – Budget the Summer Price All Year</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/caribou-review-easier-car-loan-refinancing-but-your-credit-union--482.html</loc>
-    <image:image>
-      <image:loc>https://www.moneycrashers.com/wp-content/uploads/2025/09/MCLogo-color-800.png</image:loc>
-      <image:title>Caribou Review – Easier Car Loan Refinancing, but Your Credit Union May Cost Less</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/tech-report-lemonade-insurance-review-cheap-for-renters-in-some-s-487.html</loc>
-    <image:image>
-      <image:loc>https://www.moneycrashers.com/wp-content/uploads/2025/09/MCLogo-color-800.png</image:loc>
-      <image:title>Tech Report: Lemonade Insurance Review – Cheap for Renters in Some States, Not in Others</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/is-there-room-in-the-mac-desktop-lineup-for-an-even-cheaper-model-1465.html</loc>
-    <image:image>
-      <image:loc>https://9to5mac.com/wp-content/uploads/sites/6/2025/11/Mac-mini-FI.jpg?quality=82&amp;strip=all&amp;resize=1200,628</image:loc>
-      <image:title>Is there room in the Mac desktop lineup for an even cheaper model?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/tech-report-the-federal-reserve-is-the-most-dangerous-enemy-of-th-408.html</loc>
-    <image:image>
-      <image:loc>https://image.cnbcfm.com/api/v1/image/108577075-1798065667536-gettyimages-2310650504-TRUMP_FARM_BILL.jpeg?v=1798065702&amp;w=1920&amp;h=1080</image:loc>
-      <image:title>Tech Report: The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump states, calling for lower ra</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/heres-what-to-do-when-you-see-a-red-and-yellow-diagonally-striped-1829.html</loc>
-    <image:image>
-      <image:loc>https://www.jalopnik.com/img/gallery/heres-what-to-do-when-you-see-a-red-and-yellow-diagonally-striped-flag-when-boating/l-intro-1798068726.jpg</image:loc>
-      <image:title>Here's What To Do When You See A Red And Yellow Diagonally Striped Flag When Boating</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/the-purpose-of-the-four-colored-dots-button-on-your-samsung-remot-1338.html</loc>
-    <image:image>
-      <image:loc>https://www.engadget.com/img/gallery/the-purpose-of-the-four-colored-dots-button-on-your-samsung-remote/l-intro-1797590025.jpg</image:loc>
-      <image:title>The purpose of the four colored dots button on your Samsung remote</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/latest-update-sk-hynixs-next-gen-eight-layer-hbm4e-memory-chip-en-1219.html</loc>
-    <image:image>
-      <image:loc>https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-28-09-09-14.png</image:loc>
-      <image:title>Latest Update: SK hynix’s next-gen, eight-layer HBM4E memory chip enters mass production</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/lore-over-slop-what-sprouts-2026-data-means-for-real-estate-agent-2352.html</loc>
-    <image:image>
-      <image:loc>https://assets.inman.com/wp-content/uploads/2026/12/Lore-over-slop_-What-Sprouts-2026-data-means-for-real-estate-agents-1024x576.jpg</image:loc>
-      <image:title>Lore over slop: What Sprout’s 2026 data means for real estate agents</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/latest-update-inman-reporters-name-the-2026-stories-that-will-sha-2354.html</loc>
-    <image:image>
-      <image:loc>https://assets.inman.com/wp-content/uploads/2026/12/MURDOCK-1860x1046-2026-12-14T130258.138-1024x576.jpg</image:loc>
-      <image:title>Latest Update: Inman reporters name the 2026 stories that will shape your real estate business in 2027</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/the-inman-newsroom-looks-back-on-a-tricky-2026-2356.html</loc>
-    <image:image>
-      <image:loc>https://assets.inman.com/wp-content/uploads/2026/12/MURDOCK-1860x1046-2026-12-22T113518.628-1024x576.jpg</image:loc>
-      <image:title>The Inman newsroom looks back on a tricky 2026</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-beco-548.html</loc>
-    <image:image>
-      <image:loc>https://www.bnnbloomberg.ca/resizer/v2/6AOB5YLCCIY6X4DGNSFXFQ3FUA.jpg?smart=true&amp;auth=77ba6a4d45eb112c895cd9136707bcd8bb82549b3e0a1d766f32a607a6544768&amp;width=1200&amp;height=630</image:loc>
-      <image:title>Trump says he won’t sign chips export control bill but it can become law without him</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-how-to-audit-your-tech-stack-before-your-2027-technology-2358.html</loc>
-    <image:image>
-      <image:loc>https://assets.inman.com/wp-content/uploads/2026/12/a-4-1024x576.jpg</image:loc>
-      <image:title>Breaking: How to audit your tech stack before your 2027 technology renewals hit</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/retailers-placing-more-restrictions-on-consumer-returns-744.html</loc>
-    <image:image>
-      <image:loc>https://www.pymnts.com/wp-content/uploads/2026/12/retail-returns-1.jpeg</image:loc>
-      <image:title>Retailers Placing More Restrictions on Consumer Returns</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/tech-report-the-one-ui-9-features-missing-from-the-samsung-galaxy-1341.html</loc>
-    <image:image>
-      <image:loc>https://www.engadget.com/img/gallery/the-one-ui-9-features-missing-from-the-samsung-galaxy-s24-ultra/l-intro-1797089613.jpg</image:loc>
-      <image:title>Tech Report: The One UI 9 features missing from the Samsung Galaxy S24 Ultra</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/forex-scalping-explained-strategies-tools-and-best-timeframes-851.html</loc>
-    <image:image>
-      <image:loc>https://www.investingcube.com/wp-content/uploads/2026/12/XAUUSD_2026-12-28_02-14-24.png</image:loc>
-      <image:title>Forex Scalping Explained: Strategies, Tools, and Best Timeframes</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/musk-says-ai-that-outperforms-humans-could-arrive-in-2027-745.html</loc>
-    <image:image>
-      <image:loc>https://www.pymnts.com/wp-content/uploads/2025/02/Elon-Musk-DOGE-CFPB.jpg</image:loc>
-      <image:title>Musk Says AI That Outperforms Humans Could Arrive in 2027</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-no-signal-is-a-signal-too-before-you-buy-bitcoin-above-5-689.html</loc>
-    <image:image>
-      <image:loc>https://ambcrypto.com/wp-content/uploads/2026/12/Bitcoin-Featured-15-e1798203144685.webp</image:loc>
-      <image:title>Breaking: ‘No signal is a signal too’ – Before you buy Bitcoin above $50K, know which game you’re playing</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/you-tiptoed-into-chatgpt-now-kick-your-marketing-up-a-notch-2360.html</loc>
-    <image:image>
-      <image:loc>https://assets.inman.com/wp-content/uploads/2026/12/Untitled-Design-2026-12-11T141920.348-1024x586.jpg</image:loc>
-      <image:title>You tiptoed into ChatGPT. Now kick your marketing up a notch</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/i-trained-agents-on-crms-for-years-heres-a-breakdown-of-my-system-2362.html</loc>
-    <image:image>
-      <image:loc>https://assets.inman.com/wp-content/uploads/2026/12/Untitled-Design-2026-12-11T152453.407-1024x586.jpg</image:loc>
-      <image:title>I trained agents on CRMs for years. Here’s a breakdown of my system</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/the-sound-system-setup-mistakes-you-do-not-want-to-make-1345.html</loc>
-    <image:image>
-      <image:loc>https://www.engadget.com/img/gallery/the-sound-system-setup-mistakes-you-do-not-want-to-make/l-intro-1796932013.jpg</image:loc>
-      <image:title>The sound system setup mistakes you do not want to make</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/binances-north-korean-hackers-used-american-ai-tools-748.html</loc>
-    <image:image>
-      <image:loc>https://www.pymnts.com/wp-content/uploads/2026/12/Binance-hackers-1.jpeg</image:loc>
-      <image:title>Binance’s North Korean Hackers Used American AI Tools</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/im-not-a-size-10-your-rights-to-return-christmas-presents-943.html</loc>
-    <image:image>
-      <image:loc>https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3a3c/live/01c56390-f48f-11f1-95e4-7551c3b45a6e.jpg</image:loc>
-      <image:title>'I'm not a size 10!' - Your rights to return Christmas presents</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/5-creative-ways-to-use-ios-shortcuts-on-your-iphone-1347.html</loc>
-    <image:image>
-      <image:loc>https://www.engadget.com/img/gallery/5-creative-ways-to-use-ios-shortcuts-on-your-iphone/l-intro-1796830636.jpg</image:loc>
-      <image:title>5 creative ways to use iOS Shortcuts on your iPhone</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/the-best-small-ereaders-that-arent-a-kindle-1350.html</loc>
-    <image:image>
-      <image:loc>https://www.engadget.com/img/gallery/the-best-small-ereaders-that-arent-a-kindle/l-intro-1797503762.jpg</image:loc>
-      <image:title>The best small ereaders that aren't a Kindle</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/latest-update-celebrating-our-google-intelligent-endpoints-champi-2859.html</loc>
-    <image:image>
-      <image:loc>https://storage.googleapis.com/gweb-cloudblog-publish/images/header_1.max-2500x2500.png</image:loc>
-      <image:title>Latest Update: Celebrating our Google Intelligent Endpoints Champions and Partners</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/6-ways-to-stick-to-your-2027-resolutions-with-search-2809.html</loc>
-    <image:image>
-      <image:loc>https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.width-1300.png</image:loc>
-      <image:title>6 ways to stick to your 2027 resolutions with Search</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/your-apple-airpods-can-warn-you-when-you-leave-them-behind-heres--1355.html</loc>
-    <image:image>
-      <image:loc>https://www.engadget.com/img/gallery/your-apple-airpods-can-warn-you-when-you-leave-them-behind-heres-how/l-intro-1796939174.jpg</image:loc>
-      <image:title>Your Apple AirPods can warn you when you leave them behind – here's how</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/sl-science-holding-limited-unveils-effective-date-of-share-consol-983.html</loc>
-    <image:image>
-      <image:loc>https://ml.globenewswire.com/Resource/Download/c7d01d7b-52d3-40e9-a810-e6282043c35a</image:loc>
-      <image:title>SL Science Holding Limited Unveils Effective Date of Share Consolidation and Dual-Class Share Structure</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/one-stop-systems-receives-28-million-order-for-next-generation-ex-982.html</loc>
-    <image:image>
-      <image:loc>https://ml.globenewswire.com/Resource/Download/79e2cfd1-4552-49a9-85a0-a44777661e4f</image:loc>
-      <image:title>One Stop Systems Receives $2.8 Million Order for Next-Generation Expansion Systems from Tier 1 Global Computin</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/fxho-reveals-proposed-us10-million-computing-power-procurement-un-981.html</loc>
-    <image:image>
-      <image:loc>https://ml.globenewswire.com/Resource/Download/7dcb7a9f-2a34-4dd8-a082-99648ecc9150</image:loc>
-      <image:title>FXHO Reveals Proposed US$10 Million Computing Power Procurement Under Non-Binding LOI</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/pittsburgh-hardscaping-contractor-shares-how-homeowners-can-recla-975.html</loc>
-    <image:image>
-      <image:loc>https://ml.globenewswire.com/Resource/Download/c56de937-f215-4f86-9c30-b536dc7584c8</image:loc>
-      <image:title>Pittsburgh Hardscaping Contractor Shares How Homeowners Can Reclaim Sloped Backyards With Retaining Walls and </image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/weight-watchers-expands-clinical-offerings-with-access-to-novos-n-974.html</loc>
-    <image:image>
-      <image:loc>https://ml.globenewswire.com/Resource/Download/f435b439-7f75-4d2f-a6cc-0e4e2ed811ea</image:loc>
-      <image:title>Weight Watchers Expands Clinical Offerings with Access to Novo’s Newly FDA-Approved Glemway®</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/everli-joins-anthropics-claude-partner-network-to-bring-ai-to-gro-973.html</loc>
-    <image:image>
-      <image:loc>https://ml.globenewswire.com/Resource/Download/66bdba55-c953-4eed-96f2-3cf4a1e80030</image:loc>
-      <image:title>Everli Joins Anthropic’s Claude Partner Network to Bring AI to Grocery Retailers</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/inspiremd-announces-fda-approval-of-original-cguard-carotid-stent-971.html</loc>
-    <image:image>
-      <image:loc>https://ml-eu.globenewswire.com/Resource/Download/5aefda10-5578-41c7-a1c0-9c4b700687c0</image:loc>
-      <image:title>InspireMD Announces FDA Approval of Original CGuard® Carotid Stent System for Carotid Artery Stenting (CAS) Pr</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/arx-introduces-spotlight-giving-public-companies-a-direct-channel-959.html</loc>
-    <image:image>
-      <image:loc>https://ml-eu.globenewswire.com/Resource/Download/bf2d94a5-64b9-4a03-a8e7-32c1a2a369df</image:loc>
-      <image:title>Arx Introduces Spotlight, Giving Public Companies a Direct Channel to the Entire Market</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-60-degrees-pharmaceuticals-announces-blueprint-to-releas-955.html</loc>
-    <image:image>
-      <image:loc>https://ml.globenewswire.com/Resource/Download/c950cab5-27b1-476f-befc-4d92a7389fdd</image:loc>
-      <image:title>Breaking: 60 Degrees Pharmaceuticals Announces Blueprint to Release Hospitalized Babesiosis Clinical Trial Res</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/ai-infrastructure-boom-creates-latest-fire-protection-challenges--954.html</loc>
-    <image:image>
-      <image:loc>https://ml.globenewswire.com/Resource/Download/e139d87c-2e50-4bd9-aedb-385185b0ae1c</image:loc>
-      <image:title>AI Infrastructure Boom Creates Latest Fire-Protection Challenges as Xeriant Highlights NexBoard's Potential in</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/nyc-dj-rafe-gomez-to-provide-immersive-soundtracks-of-danceteria--950.html</loc>
-    <image:image>
-      <image:loc>https://ml.globenewswire.com/Resource/Download/43f3addd-ad43-41cf-ae32-a9d153960865</image:loc>
-      <image:title>NYC DJ Rafe Gomez to Provide Immersive Soundtracks of Danceteria Music for The Nakamura Keith Haring Collectio</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/algorhythm-wins-48-million-contract-to-provide-engineering-and-co-947.html</loc>
-    <image:image>
-      <image:loc>https://ml.globenewswire.com/Resource/Download/3dafc644-f954-46bc-baa3-a14bf81ed55b</image:loc>
-      <image:title>Algorhythm Wins $48 Million Contract to Provide Engineering and Consulting Services for a $50 Billion, Multi-Y</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/ethereum-funding-rate-rises-on-binance-as-active-addresses-fall-830.html</loc>
-    <image:image>
-      <image:loc>https://blockonomi.com/wp-content/uploads/2026/10/Ethereum-crypto-scaled.jpg</image:loc>
-      <image:title>Ethereum Funding Rate Rises on Binance as Active Addresses Fall</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/japan-factory-output-rises-just-02-in-november-missing-forecasts--964.html</loc>
-    <image:image>
-      <image:loc>https://investinglive.com/cms/media/Processed/Categories/featured/japan-industrial-production-retail-sales-november-2026-1200x900-featured-1798414765.jpg?width=960&amp;format=webp</image:loc>
-      <image:title>Japan factory output rises just 0.2% in November, missing forecasts as retail sales lag</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-partisan-divide-57-of-democrats-disapprove-of-free-space-746.html</loc>
-    <image:image>
-      <image:loc>https://www.crowdfundinsider.com/wp-content/uploads/2024/11/Donald-Trump-Sale-Experience.jpeg</image:loc>
-      <image:title>Breaking: Partisan Divide: 57% of Democrats Disapprove of Free SpaceX Shares Given to Children Holding Trump A</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-asias-year-in-review-who-had-it-best-and-who-had-it-wors-2050.html</loc>
-    <image:image>
-      <image:loc>https://image.cnbcfm.com/api/v1/image/108575931-1797923082914-gettyimages-2309566648-SINGAPORE_BTS.jpeg?v=1797923103&amp;w=1920&amp;h=1080</image:loc>
-      <image:title>Breaking: Asia’s year in review: Who had it best — and who had it worst — in 2026</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/a-caregiving-deficit-will-add-to-social-securitys-funding-crunch--918.html</loc>
-    <image:image>
-      <image:loc>https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-1390975112-e1798410088179.jpg?resize=1200,600</image:loc>
-      <image:title>A caregiving deficit will add to Social Security’s funding crunch, as depopulation leaves millions without fam</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/algorand-brings-post-quantum-tools-to-banks-as-ai-threats-grow-835.html</loc>
-    <image:image>
-      <image:loc>https://blockonomi.com/wp-content/uploads/2026/03/algorand.jpg</image:loc>
-      <image:title>Algorand Brings Post-Quantum Tools to Banks as AI Threats Grow</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/trump-flip-flops-on-chip-export-bill-states-he-wont-sign-it-after-1222.html</loc>
-    <image:image>
-      <image:loc>https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-28-06-34-24.png</image:loc>
-      <image:title>Trump flip-flops on chip export bill, states he won’t sign it after all, but will allow it to become law</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/once-a-premium-perk-xs-long-form-articles-are-now-free-for-anyone-1225.html</loc>
-    <image:image>
-      <image:loc>https://images.siliconangle.com/blogs.dir/1/files/2026/12/xarticleditorios.png</image:loc>
-      <image:title>Once a Premium+ perk, X’s long-form Articles are now free for anyone to publish</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/the-pros-and-cons-of-using-dual-sim-instead-of-two-separate-phone-1356.html</loc>
-    <image:image>
-      <image:loc>https://www.engadget.com/img/gallery/the-pros-and-cons-of-using-dual-sim-instead-of-two-separate-phones/l-intro-1797014008.jpg</image:loc>
-      <image:title>The pros and cons of using dual SIM instead of two separate phones</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/latest-update-trump-warns-fresh-chip-export-bands-could-spur-chin-1537.html</loc>
-    <image:image>
-      <image:loc>https://cdn.mos.cms.futurecdn.net/aoT7haYsHdeZtxcyikgCWY-2560-80.jpg</image:loc>
-      <image:title>Latest Update: Trump warns fresh chip export bands could spur China to invade Taiwan, trigger World War III</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/3-reasonably-reliable-ford-ecoboost-engines-and-3-that-have-way-m-1832.html</loc>
-    <image:image>
-      <image:loc>https://www.jalopnik.com/img/gallery/3-reasonably-reliable-ford-ecoboost-engines-and-3-that-have-way-more-problems/l-intro-1798055887.jpg</image:loc>
-      <image:title>3 Reasonably Reliable Ford EcoBoost Engines (And 3 That Have Way More Problems)</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/more-than-50-chinese-payment-firms-targeted-by-hackers-using-ai-t-1228.html</loc>
-    <image:image>
-      <image:loc>https://images.siliconangle.com/blogs.dir/1/files/2026/12/chinesefinancialfirmshacking.png</image:loc>
-      <image:title>More than 50 Chinese payment firms targeted by hackers using AI tools</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/is-bitcoins-148m-btc-sell-off-actually-just-a-massive-security-up-694.html</loc>
-    <image:image>
-      <image:loc>https://ambcrypto.com/wp-content/uploads/2026/12/Editors-2026-12-23T154835.430-e1798103475846.jpg</image:loc>
-      <image:title>Is Bitcoin’s 1.48M BTC ‘sell-off’ actually just a massive security upgrade?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-how-did-stablecoin-transfers-hit-885-trillion-in-11-mont-682.html</loc>
-    <image:image>
-      <image:loc>https://cryptoslate.com/wp-content/uploads/2026/12/stablecoin-swap-transfers.webp</image:loc>
-      <image:title>Breaking: How did stablecoin transfers hit $88.5 trillion in 11 months as supply shrank?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/4-cool-ways-to-use-your-android-phone-with-your-googlebook-laptop-1363.html</loc>
-    <image:image>
-      <image:loc>https://www.engadget.com/img/gallery/4-cool-ways-to-use-your-android-phone-with-your-googlebook-laptop/l-intro-1797346494.jpg</image:loc>
-      <image:title>4 cool ways to use your Android phone with your Googlebook laptop</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/what-is-a-sata-drive-and-how-long-do-they-typically-last-1358.html</loc>
-    <image:image>
-      <image:loc>https://www.engadget.com/img/gallery/what-is-a-sata-drive-and-how-long-do-they-typically-last/l-intro-1797875786.jpg</image:loc>
-      <image:title>What is a SATA drive and how long do they typically last?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/tech-report-lawmakers-recoil-from-potential-war-with-cuba-as-trum-2054.html</loc>
-    <image:image>
-      <image:loc>https://image.cnbcfm.com/api/v1/image/108576448-1797971109118-gettyimages-2310490307-ah709949.jpeg?v=1797971137&amp;w=1920&amp;h=1080</image:loc>
-      <image:title>Tech Report: Lawmakers recoil from potential war with Cuba, as Trump intensifies threats</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/tech-report-21shares-and-proshares-to-close-eight-us-crypto-etfs--2645.html</loc>
-    <image:image>
-      <image:loc>https://cryptopotato.com/wp-content/uploads/2023/03/21Shares_Stop.jpg</image:loc>
-      <image:title>Tech Report: 21Shares and ProShares to Close Eight US Crypto ETFs, Most Under $2 Million</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/trump-says-he-will-let-export-control-bill-become-law-without-his-409.html</loc>
-    <image:image>
-      <image:loc>https://image.cnbcfm.com/api/v1/image/108577110-1798076601136-gettyimages-2302155357-cs012566_mjqqgpzh.jpeg?v=1798115483&amp;w=1920&amp;h=1080</image:loc>
-      <image:title>Trump says he will let export-control bill become law without his signature</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/digital-asset-theft-tops-10b-in-2026-as-binance-hack-skews-threat-749.html</loc>
-    <image:image>
-      <image:loc>https://www.crowdfundinsider.com/wp-content/uploads/2019/05/Money-Cyber-Crime-Hack-Ransom-Theft.jpg</image:loc>
-      <image:title>Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Cryp</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/trump-declines-to-sign-ai-chip-export-bill-amid-taiwan-attack-war-1390.html</loc>
-    <image:image>
-      <image:loc>https://www.unite.ai/wp-content/uploads/2026/12/trump-declines-to-sign-ai-chip-export-bill-amid-taiwan-attack-warning.webp</image:loc>
-      <image:title>Trump Declines to Sign AI Chip Export Bill Amid Taiwan Attack Warning</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/google-rolls-out-safeguards-to-stop-gemini-from-being-used-to-bre-2748.html</loc>
-    <image:image>
-      <image:loc>https://images.siliconangle.com/blogs.dir/1/files/2026/12/geminicryptographtyprotection.png</image:loc>
-      <image:title>Google rolls out safeguards to stop Gemini from being used to break cryptography</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/navigating-speed-to-power-in-2027-cross-currents-challenge-grids--1940.html</loc>
-    <image:image>
-      <image:loc>https://www.powermag.com/wp-content/uploads/2024/10/hitachi-hvdc-stock-1.jpg</image:loc>
-      <image:title>Navigating Speed-to-Power in 2027: Cross Currents Challenge Grids, Utilities and Large Load Customers</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/tech-report-these-are-the-first-things-i-do-when-setting-up-a-fre-1468.html</loc>
-    <image:image>
-      <image:loc>https://9to5mac.com/wp-content/uploads/sites/6/2026/12/setting-up-a-new-mac.jpg?quality=82&amp;strip=all&amp;resize=1200,628</image:loc>
-      <image:title>Tech Report: These are the first things I do when setting up a fresh Mac</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/tech-report-why-some-tsa-checkpoints-make-you-take-your-laptop-ou-1365.html</loc>
-    <image:image>
-      <image:loc>https://www.engadget.com/img/gallery/why-some-tsa-checkpoints-make-you-take-your-laptop-out-of-your-bag/l-intro-1796850116.jpg</image:loc>
-      <image:title>Tech Report: Why some TSA checkpoints make you take your laptop out of your bag</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/disconnected-your-wallet-from-pala-your-nfts-could-still-be-at-ri-688.html</loc>
-    <image:image>
-      <image:loc>https://cryptoslate.com/wp-content/uploads/2026/12/kaia-pala-nft-approvals.webp</image:loc>
-      <image:title>Disconnected your wallet from Pala? Your NFTs could still be at risk</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/tech-report-the-pros-and-cons-of-buying-an-unlocked-phone-vs-one--1367.html</loc>
-    <image:image>
-      <image:loc>https://www.engadget.com/img/gallery/the-pros-and-cons-of-buying-an-unlocked-phone-vs-one-locked-to-a-carrier/l-intro-1796813775.jpg</image:loc>
-      <image:title>Tech Report: The pros and cons of buying an unlocked phone vs. one locked to a carrier</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/tech-report-trump-claims-he-will-not-sign-bill-that-puts-tight-li-945.html</loc>
-    <image:image>
-      <image:loc>https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg</image:loc>
-      <image:title>Tech Report: Trump claims he will not sign bill that puts tight limits on AI chip exports</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/latest-electric-bmw-m3-proves-to-be-quicker-than-bmw-m4-gt4-video-1822.html</loc>
-    <image:image>
-      <image:loc>https://electrek.co/wp-content/uploads/sites/3/2026/12/electric_BMW.png?resize=1200,628</image:loc>
-      <image:title>Latest electric BMW M3 proves to be quicker than BMW M4 GT4 [video]</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/5-asx-200-shares-to-buy-and-hold-forever-including-macquarie-631.html</loc>
-    <image:image>
-      <image:loc>https://www.fool.com.au/wp-content/uploads/2026/08/happy-person-using-laptop-16.9-1200x675.jpg</image:loc>
-      <image:title>5 ASX 200 shares to buy and hold forever (including Macquarie)</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-white-house-warns-ai-chip-bill-makes-taiwan-attack-inevi-839.html</loc>
-    <image:image>
-      <image:loc>https://blockonomi.com/wp-content/uploads/2026/03/White-House.webp</image:loc>
-      <image:title>Breaking: White House Warns AI Chip Bill Makes Taiwan Attack “Inevitable”</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/how-to-format-a-usb-drive-on-your-macbook-1369.html</loc>
-    <image:image>
-      <image:loc>https://www.engadget.com/img/gallery/how-to-format-a-usb-drive-on-your-macbook/l-intro-1796918369.jpg</image:loc>
-      <image:title>How to format a USB drive on your MacBook</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/every-upcoming-iphone-expected-in-2027-1372.html</loc>
-    <image:image>
-      <image:loc>https://www.engadget.com/img/gallery/every-new-iphone-expected-in-2027/l-intro-1797951904.jpg</image:loc>
-      <image:title>Every upcoming iPhone expected in 2027</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/here-are-my-five-favorite-accessory-picks-to-make-iphone-duo-easi-1472.html</loc>
-    <image:image>
-      <image:loc>https://9to5mac.com/wp-content/uploads/sites/6/2026/10/DSC04170.jpg?quality=82&amp;strip=all&amp;resize=1200,628</image:loc>
-      <image:title>Here are my five favorite accessory picks to make iPhone Duo easier to use</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-7-rare-engine-options-that-can-exponentially-increase-a--1839.html</loc>
-    <image:image>
-      <image:loc>https://www.jalopnik.com/img/gallery/7-rare-engine-options-that-can-exponentially-increase-a-classic-cars-value/l-intro-1797969379.jpg</image:loc>
-      <image:title>Breaking: 7 Rare Engine Options That Can Exponentially Increase A Classic Car's Value</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/one-market-two-strategies-why-bitcoin-treasuries-are-moving-in-op-700.html</loc>
-    <image:image>
-      <image:loc>https://ambcrypto.com/wp-content/uploads/2026/12/Bitcoin-DATs-tug-of-war--e1798098899629.webp</image:loc>
-      <image:title>One market, two strategies: Why Bitcoin treasuries are moving in opposite directions</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/chatgpt-arrived-after-young-workers-had-already-lost-ground-in-ai-693.html</loc>
-    <image:image>
-      <image:loc>https://cryptoslate.com/wp-content/uploads/2026/12/office-chair-lower-ground.webp</image:loc>
-      <image:title>ChatGPT arrived after young workers had already lost ground in AI-exposed jobs</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/its-game-on-for-significant-power-vs-little-power-1880.html</loc>
-    <image:image>
-      <image:loc>https://cleantechnica.com/wp-content/uploads/2026/11/Prosumer-Blog-sans-money-1200-x-630-01_0.png</image:loc>
-      <image:title>It’s Game On For Significant Power Vs. Little Power</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/bybit-froze-604095-usdc-tied-to-coinbase-exploit-investigator-say-767.html</loc>
-    <image:image>
-      <image:loc>http://cryptonews.com/wp-content/uploads/2026/12/CvQ6nsVyH0M0WEpSwPdMu_de8abfbad90c48d49c43c70cb54c1ec4.jpg</image:loc>
-      <image:title>Bybit froze 604,095 USDC tied to Coinbase exploit, investigator says</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/mark-zuckerbergs-meta-ai-predicts-chainlink-will-crush-xrp-could--778.html</loc>
-    <image:image>
-      <image:loc>http://cryptonews.com/wp-content/uploads/2026/12/aip-meta-ai-predicts-chainlink-crush-xrp-2027-cover.jpg</image:loc>
-      <image:title>Mark Zuckerberg’s Meta AI Predicts Chainlink Will Crush XRP: Could This Happen?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/nine-major-altcoins-rallied-during-christmas-week-but-bitcoin-bea-698.html</loc>
-    <image:image>
-      <image:loc>https://cryptoslate.com/wp-content/uploads/2026/12/zcash-monero-christmas-sleds.webp</image:loc>
-      <image:title>Nine major altcoins rallied during Christmas week but Bitcoin beat seven of them</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/industry-news-xrp-deposits-on-binance-jump-from-5-to-over-11000-c-722.html</loc>
-    <image:image>
-      <image:loc>https://www.newsbtc.com/wp-content/uploads/2026/12/xrp-deposits-binance-347f41ac6407.jpg</image:loc>
-      <image:title>Industry News: XRP Deposits on Binance Jump From 5 to Over 11,000. Can You Trust the Count?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/industry-news-coinbase-hacker-may-have-rehearsed-86m-exploit-days-844.html</loc>
-    <image:image>
-      <image:loc>https://blockonomi.com/wp-content/uploads/2026/09/Coinbase-1-scaled-6.webp</image:loc>
-      <image:title>Industry News: Coinbase Hacker May Have Rehearsed $86M Exploit Days Before Christmas</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/tech-report-health-canada-issues-food-recall-warnings-for-bbq-rub-553.html</loc>
-    <image:image>
-      <image:loc>https://www.bnnbloomberg.ca/resizer/v2/SWA7ZK4VG5FW7HUI5E6YSO2RWM.jpeg?smart=true&amp;auth=a9cf7326392aaf3a83d41d40c598977108c72aaa2ff9e9ec1358409ee8ce7c26&amp;width=1200&amp;height=630</image:loc>
-      <image:title>Tech Report: Health Canada issues food recall warnings for BBQ rubs, hot chocolate</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/avalanche-tests-quill-for-safe-wallets-ahead-of-early-2027-audit-849.html</loc>
-    <image:image>
-      <image:loc>https://blockonomi.com/wp-content/uploads/2024/08/avalanche.jpg</image:loc>
-      <image:title>Avalanche Tests Quill for Safe Wallets Ahead of Early 2027 Audit</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/free-developer-tools-for-html-css-python-apis-and-cron-1432.html</loc>
-    <image:image>
-      <image:loc>https://uploads.sitepoint.com/wp-content/uploads/medium_free_developer_tools_6819be581c.jpg</image:loc>
-      <image:title>Free Developer Tools for HTML, CSS, Python, APIs and Cron</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/cron-next-run-calculator-for-two-time-zones-1445.html</loc>
-    <image:image>
-      <image:loc>https://uploads.sitepoint.com/wp-content/uploads/medium_cron_next_runs_1b43d83693.jpg</image:loc>
-      <image:title>Cron Next Run Calculator for Two Time Zones</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/industry-news-python-dictionary-diff-for-nested-keys-and-values-1491.html</loc>
-    <image:image>
-      <image:loc>https://uploads.sitepoint.com/wp-content/uploads/medium_python_dictionary_diff_06e726cd57.jpg</image:loc>
-      <image:title>Industry News: Python Dictionary Diff for Nested Keys and Values</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/tech-report-python-list-removal-stepper-for-remove-pop-del-and-fi-1479.html</loc>
-    <image:image>
-      <image:loc>https://uploads.sitepoint.com/wp-content/uploads/medium_python_list_removal_701db8a296.jpg</image:loc>
-      <image:title>Tech Report: Python List Removal Stepper for remove(), pop(), del and Filters</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/markdown-table-generator-with-live-preview-and-html-import-1528.html</loc>
-    <image:image>
-      <image:loc>https://uploads.sitepoint.com/wp-content/uploads/medium_markdown_table_generator_0d3ccf0cb6.jpg</image:loc>
-      <image:title>Markdown Table Generator with Live Preview and HTML Import</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/industry-news-html-font-stack-tester-for-css-fallback-fonts-1518.html</loc>
-    <image:image>
-      <image:loc>https://uploads.sitepoint.com/wp-content/uploads/medium_html_font_stack_tester_9f80ebee4b.jpg</image:loc>
-      <image:title>Industry News: HTML Font Stack Tester for CSS Fallback Fonts</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/html-table-generator-and-debugger-for-colspan-and-rowspan-1534.html</loc>
-    <image:image>
-      <image:loc>https://uploads.sitepoint.com/wp-content/uploads/medium_html_table_debugger_82f41bc8ac.jpg</image:loc>
-      <image:title>HTML Table Generator and Debugger for Colspan and Rowspan</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/one-openai-agent-wrote-a-love-letter-to-check-its-math-and-anothe-702.html</loc>
-    <image:image>
-      <image:loc>https://cryptoslate.com/wp-content/uploads/2026/12/openai-agents-virtual-wedding.webp</image:loc>
-      <image:title>One OpenAI agent wrote a love letter to check its math and another proposed marriage</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/google-enhances-ai-assisted-android-development-with-android-cli--1291.html</loc>
-    <image:image>
-      <image:loc>https://res.infoq.com/news/2026/12/android-cli-skills-updates/en/headerimage/google-agetn-distraction-1798396090425.jpeg</image:loc>
-      <image:title>Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/malaysia-securities-regulator-urges-vigilance-as-cyber-threat-lev-754.html</loc>
-    <image:image>
-      <image:loc>https://www.crowdfundinsider.com/wp-content/uploads/2020/06/Batu-Caves-Kuala-Lumpur-Malaysia-meimei-ismail-unsplash.jpg</image:loc>
-      <image:title>Malaysia Securities Regulator Urges Vigilance as Cyber Threat Level Rises</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acre-1830.html</loc>
-    <image:image>
-      <image:loc>https://electrek.co/wp-content/uploads/sites/3/2026/12/utah-solar-2.jpg?quality=82&amp;strip=all&amp;resize=1200,628</image:loc>
-      <image:title>The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-bitcoin-price-faces-historic-2-year-losing-streak-amid-q-758.html</loc>
-    <image:image>
-      <image:loc>https://www.crowdfundinsider.com/wp-content/uploads/2016/03/Flag-Diver-Down-1024x676.jpg</image:loc>
-      <image:title>Breaking: Bitcoin Price Faces Historic 2-Year Losing Streak Amid Quantum Security Fears, BTC Miner AI Pivots, </image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/curve-finance-pool-manipulation-attempt-ends-with-attacker-losing-759.html</loc>
-    <image:image>
-      <image:loc>https://www.crowdfundinsider.com/wp-content/uploads/2017/01/Money-Dollars-Benjamin-7-1024x768.jpeg</image:loc>
-      <image:title>Curve Finance Pool Manipulation Attempt Ends With Attacker Losing $63,000</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/tesla-cybercab-owner-shows-the-car-driving-off-solo-hinting-at-mu-1943.html</loc>
-    <image:image>
-      <image:loc>https://www.teslarati.com/wp-content/uploads/2026/12/tesla-cybercab-owner-autonomous-drive-robotaxi-income-1000x600.jpg</image:loc>
-      <image:title>Tesla Cybercab owner shows the car driving off solo, hinting at Musk’s car sharing pitch</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/ethbench-benchmark-ethereum-foundation-evaluates-ai-coding-models-761.html</loc>
-    <image:image>
-      <image:loc>https://www.crowdfundinsider.com/wp-content/uploads/2020/09/Ruler-Measure-Length-Ince-MM-Metric-1024x768.jpg</image:loc>
-      <image:title>EthBench Benchmark : Ethereum Foundation Evaluates AI Coding Models on Potential Protocol Upgrades</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/google-adding-cryptanalysis-safeguards-to-gemini-neon-and-carbon-1498.html</loc>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/07/gemini-logo.jpg?quality=82&amp;strip=all&amp;resize=1200,628</image:loc>
-      <image:title>Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/latest-update-blackrock-bitcoin-etf-short-interest-surges-to-all--765.html</loc>
-    <image:image>
-      <image:loc>https://www.crowdfundinsider.com/wp-content/uploads/2018/03/Flipping-Bitcoin-small-1.jpg</image:loc>
-      <image:title>Latest Update: BlackRock Bitcoin ETF Short Interest Surges to All-Time High of 79.4 Million Shares</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/ant-group-leads-42m-funding-for-chinese-brain-computer-interface--768.html</loc>
-    <image:image>
-      <image:loc>https://www.crowdfundinsider.com/wp-content/uploads/2017/01/China-Money-Yuan-1.jpeg</image:loc>
-      <image:title>Ant Group Leads $42m Funding for Chinese Brain-Computer Interface Startup RunYoung</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/breaking-hype-price-gains-46-while-hyperliquid-burns-51-fewer-coi-732.html</loc>
-    <image:image>
-      <image:loc>https://www.newsbtc.com/wp-content/uploads/2026/12/hype-burn-rate-cover-7adae22850a2.jpg</image:loc>
-      <image:title>Breaking: HYPE Price Gains 4.6% While Hyperliquid Burns 51% Fewer Coins a Day</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/understanding-the-hidden-costs-of-offshore-software-development-a-1539.html</loc>
-    <image:image>
-      <image:loc>https://uploads.sitepoint.com/wp-content/uploads/medium_Screenshot_2026_12_27_232421_516acab42e.png</image:loc>
-      <image:title>Understanding the Hidden Costs of Offshore Software Development: A Practical Budget Guide</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/yes-some-of-the-road-signs-you-see-are-the-result-of-prison-labor-1844.html</loc>
-    <image:image>
-      <image:loc>https://www.jalopnik.com/img/gallery/yes-some-of-the-road-signs-you-see-are-the-result-of-prison-labor/l-intro-1798042034.jpg</image:loc>
-      <image:title>Yes, Some Of The Road Signs You See Are The Result Of Prison Labor</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/tech-report-msis-rtx-5070-gaming-laptop-gets-massive-900-price-cu-1538.html</loc>
-    <image:image>
-      <image:loc>https://cdn.mos.cms.futurecdn.net/kmAr7fk8rstnEidvU5eGF4-1920-80.jpg</image:loc>
-      <image:title>Tech Report: MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/save-cash-in-the-offset-or-invest-in-shares-heres-what-im-doing-633.html</loc>
-    <image:image>
-      <image:loc>https://www.fool.com.au/wp-content/uploads/2024/08/choices-2-1200x675.jpg</image:loc>
-      <image:title>Save cash in the offset or invest in shares? Here's what I'm doing</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/open-source-web-app-turns-pdfs-and-epubs-into-3d-books-you-can-le-1540.html</loc>
-    <image:image>
-      <image:loc>https://cdn.mos.cms.futurecdn.net/rqjdbgGdtNQHYuJAWmefWS-1920-80.jpg</image:loc>
-      <image:title>Open-source web app turns PDFs and EPUBs into 3D books you can leaf through in a browser</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/us-national-debt-surges-to-record-4087-trillion-implications-for--771.html</loc>
-    <image:image>
-      <image:loc>https://www.crowdfundinsider.com/wp-content/uploads/2019/07/Slash-Money-Dollar-Benjamin-Sections-.jpeg</image:loc>
-      <image:title>US National Debt Surges to Record $40.87 Trillion: Implications for Bitcoin, Stock Markets, a Fed Pivot, and t</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/why-50625-mattered-more-than-50000-for-bitcoin-shorts-on-sunday-709.html</loc>
-    <image:image>
-      <image:loc>https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-liquidation-risk.webp</image:loc>
-      <image:title>Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/roughly-here-website-estimates-your-location-using-network-latenc-1541.html</loc>
-    <image:image>
-      <image:loc>https://cdn.mos.cms.futurecdn.net/MeFmiq44a7fmBb2yAo6WiA-2220-80.jpg</image:loc>
-      <image:title>'Roughly Here' website estimates your location using network latency and the speed of light in fiber-optic cab</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/my-2027-asx-etf-game-plan-the-top-funds-im-buying-next-including--635.html</loc>
-    <image:image>
-      <image:loc>https://www.fool.com.au/wp-content/uploads/2022/01/etf-8-16.9-1200x675.jpg</image:loc>
-      <image:title>My 2027 ASX ETF game plan: The top funds I'm buying next (including QUAL ETF)</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/1972-corvette-lt-1-for-sale-with-13236-miles-shown-has-350-v8-t-t-1848.html</loc>
-    <image:image>
-      <image:loc>https://www.jalopnik.com/img/gallery/1972-corvette-lt-1-for-sale-with-13236-miles-shown-has-350-v8-t-top-and-m21-manual/l-intro-1798046799.jpg</image:loc>
-      <image:title>1972 Corvette LT-1 For Sale With 13,236 Miles Shown Has 350 V8, T-Top And M21 Manual</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/elon-musk-claims-late-trump-account-claims-will-get-2-spacex-shar-2192.html</loc>
-    <image:image>
-      <image:loc>https://thecollegeinvestor.com/cdn-cgi/image/dpr=1%2Cf=auto%2Cfit=cover%2Ch=675%2Cq=85%2Csharpen=1%2Cw=1200/wp-content/uploads/2026/12/elon-musk-spacex-trump-accounts.jpg</image:loc>
-      <image:title>Elon Musk Claims Late Trump Account Claims Will Get 2 SpaceX Shares, Too</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/luxury-yachts-face-a-surge-in-cyber-attacks-including-hacked-cctv-1542.html</loc>
-    <image:image>
-      <image:loc>https://cdn.mos.cms.futurecdn.net/yzKzoW77b55SYRuRm76NEB-1920-80.jpg</image:loc>
-      <image:title>Luxury yachts face a surge in cyber attacks, including hacked CCTV used for blackmail</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/arthur-hayes-puts-bitcoin-at-90000-before-this-hits-2510.html</loc>
-    <image:image>
-      <image:loc>https://dailycoin.com/wp-content/uploads/2026/12/Arthur-Hayes-Puts-Bitcoin-At-90000-Before-This-Hits-featured-6.jpg</image:loc>
-      <image:title>Arthur Hayes Puts Bitcoin At $90,000 Before This Hits</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/what-the-dot-com-frenzy-looked-like-up-close-and-what-it-says-abo-988.html</loc>
-    <image:image>
-      <image:loc>https://cdn.geekwire.com/wp-content/uploads/2026/12/dot-com-boom-headlines-nyt.jpg</image:loc>
-      <image:title>What the dot-com frenzy looked like up close, and what it says about AI</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways-1833.html</loc>
-    <image:image>
-      <image:loc>https://electrek.co/wp-content/uploads/sites/3/2026/12/byd_t_MAIN.jpg?quality=82&amp;strip=all&amp;resize=1200,628</image:loc>
-      <image:title>BYD is bringing 1,500 kW flash charging to China’s coldest highways</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/latest-update-global-bond-issuance-to-hit-22-trillion-what-it-mea-854.html</loc>
-    <image:image>
-      <image:loc>https://blockonomi.com/wp-content/uploads/2026/05/Bonds-2-scaled-1.webp</image:loc>
-      <image:title>Latest Update: Global Bond Issuance to Hit $22 Trillion: What It Means for Bitcoin and Gold</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/hollywoods-biggest-real-estate-legal-battles-of-2026-inside-the-p-168.html</loc>
-    <image:image>
-      <image:loc>https://na.rdcpix.com/ee388baf287b5980ed85e4c50cddb544w-c793360816srd_w1200_q80.jpg</image:loc>
-      <image:title>Hollywood’s Biggest Real Estate Legal Battles of 2026: Inside the Property Disputes That Rocked the A-List</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/historic-paris-bhv-department-store-closes-after-170-years-957.html</loc>
-    <image:image>
-      <image:loc>https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/797d/live/de2d4030-020b-11f2-8513-c3d68b3d46ba.jpg</image:loc>
-      <image:title>Historic Paris BHV department store closes after 170 years</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/latest-update-hardly-anyone-uses-this-surprisingly-simple-way-to--1733.html</loc>
-    <image:image>
-      <image:loc>https://www.sciencedaily.com/images/1920/high-blood-pressure-monitor.webp</image:loc>
-      <image:title>Latest Update: Hardly anyone uses this surprisingly simple way to lower blood pressure</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/week-in-review-most-popular-stories-on-geekwire-for-the-week-of-d-990.html</loc>
-    <image:image>
-      <image:loc>https://cdn.geekwire.com/wp-content/uploads/2015/11/geekwire-week-in-review1.png</image:loc>
-      <image:title>Week in Review: Most popular stories on GeekWire for the week of Dec. 20, 2026</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/the-21-top-consumer-edtech-and-social-impact-startups-from-disrup-891.html</loc>
-    <image:image>
-      <image:loc>https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600</image:loc>
-      <image:title>The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/would-a-cuba-invasion-impact-mortgage-rates-131.html</loc>
-    <image:image>
-      <image:loc>https://www.housingwire.com/wp-content/uploads/2026/12/HousingWire_editorial_p_98f388.png</image:loc>
-      <image:title>Would a Cuba invasion impact mortgage rates?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/allnews/artikel/latest-update-rare-geodesic-dome-in-the-adirondacks-comes-with-15-172.html</loc>
-    <image:image>
-      <image:loc>https://na.rdcpix.com/5d934324bdafb90a9b8f5664a3648a32w-c3878592101srd_w1200_q80.jpg</image:loc>
-      <image:title>Latest Update: Rare Geodesic Dome in the Adirondacks Comes With 15 Acres—and a Substantial Fixer-Upper Catch</image:title>
     </image:image>
   </url>
 </urlset>

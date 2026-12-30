@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What is sensitive information disclosure? OWASP LLM02 explained for AI agents, with examples and fixes</title>
+    <meta name="description" content="Sources indicate that sensitive information disclosure is when an LLM application or AI agent reveals data it should not: a customer's personal details, a ">
+    <meta name="keywords" content="sensitive, information, disclosure, owasp, explained, agents">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews/artikel/what-is-sensitive-information-disclosure-owasp-llm02-explained-fo-4135.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="What is sensitive information disclosure? OWASP LLM02 explained for AI agents, with examples and fixes">
+    <meta property="og:description" content="Sources indicate that sensitive information disclosure is when an LLM application or AI agent reveals data it should not: a customer's personal details, a ">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvrzqqgnxz79467aimpd7.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews/artikel/what-is-sensitive-information-disclosure-owasp-llm02-explained-fo-4135.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-30T11:51:46+07:00">
+    <meta name="pubdate" content="2026-12-30T11:48:07+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "What is sensitive information disclosure? OWASP LLM02 explained for AI agents, with examples and fixes", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvrzqqgnxz79467aimpd7.png"], "datePublished": "2026-12-30T11:48:07+07:00", "dateModified": "2026-12-30T11:51:46+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews/artikel/what-is-sensitive-information-disclosure-owasp-llm02-explained-fo-4135.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://slametalbarkah.github.io/allnews/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "What is sensitive information disclosure? OWASP LLM02 explained for AI agents, with examples and fixes", "item": "https://slametalbarkah.github.io/allnews/artikel/what-is-sensitive-information-disclosure-owasp-llm02-explained-fo-4135.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding What is sensitive information disclosure? OWASP LLM02 explained for AI agents, w?", "acceptedAnswer": {"@type": "Answer", "text": "Sources indicate that sensitive information disclosure is when an LLM application or AI agent reveals data it should not: a customer's personal details, a credential, a health record or a company secret. OWASP lists it as LLM02 in its Top 10 for LLM Applications (2025), describing applications that "}}, {"@type": "Question", "name": "What are the key details about What is sensitive information disclosure? OWASP LLM02 explained for AI agents, w?", "acceptedAnswer": {"@type": "Answer", "text": "OWASP's example of algorithm exposure is the \"Proof Pudding\" attack (CVE-2019-20634), where data exposed by an email filtering model helped researchers build a copy of it and get past it."}}]}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2026-12-30T11:48:07+07:00">
+    <meta property="article:modified_time" content="2026-12-30T11:51:46+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="What is sensitive information disclosure? OWASP LLM02 explained for AI agents, with examples and fixes">
+    <meta name="twitter:description" content="Sources indicate that sensitive information disclosure is when an LLM application or AI agent reveals data it should not: a customer's personal details, a ">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvrzqqgnxz79467aimpd7.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>What is sensitive information disclosure? OWASP LLM02 explained for AI agents, with examples and fixes</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-30T11:48:07+07:00">30 Dec 2026, 11:48 (8 mins ago)</time> &bull; ⏱️ 4 min read (795 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=What is sensitive information disclosure? OWASP LLM02 explained for AI agents, with examples and fixes%20https://slametalbarkah.github.io/allnews/artikel/what-is-sensitive-information-disclosure-owasp-llm02-explained-fo-4135.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=What is sensitive information disclosure? OWASP LLM02 explained for AI agents, with examples and fixes&url=https://slametalbarkah.github.io/allnews/artikel/what-is-sensitive-information-disclosure-owasp-llm02-explained-fo-4135.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Sources indicate that sensitive information disclosure is when an LLM application or AI agent reveals data it should not: a customer's personal details, a credential, a health record or a company secret.</li><li style='margin-bottom:6px;'>OWASP's example of algorithm exposure is the "Proof Pudding" attack (CVE-2019-20634), where data exposed by an email filtering model helped researchers build a copy of it and get past it.</li><li style='margin-bottom:6px;'>According to recent reports, OWASP gives three attack scenarios.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-4135"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-4135"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-4135"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="What is sensitive information disclosure? OWASP LLM02 explained for AI agents, with examples and fixes" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvrzqqgnxz79467aimpd7.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-4135">Sources indicate that sensitive information disclosure is when an LLM application or AI agent reveals data it should not: a customer's personal details, a credential, a health record or a company secret. OWASP lists it as LLM02 in its Top 10 for LLM Applications (2025), describing applications that "risk exposing sensitive data, proprietary algorithms, or confidential details through their output." For agents the risk is larger than for a chatbot, because agents read from databases, documents, tickets and memory, and anything they can read they can repeat.</p>
+<p>OWASP's example of algorithm exposure is the "Proof Pudding" attack (CVE-2019-20634), where data exposed by an email filtering model helped researchers build a copy of it and get past it.</p>
+<p>According to recent reports, OWASP gives three attack scenarios. Mapped to how agents are built:.</p>
+<p>Industry observers note that A fourth path is specific to agents with tools: the agent does not say the data, it sends it, by emailing, posting or writing it somewhere the attacker can read. That is where disclosure meets excessive agency (OWASP LLM06): an agent holding more tools and permissions than its job needs.</p>
+<p>OWASP groups its prevention advice into six areas. The ones that matter most for an agent team:.</p>
+<p>It has been revealed that OWASP also lists federated learning, differential privacy and homomorphic encryption for teams that train their own models. And it warns that rules in the system prompt telling the model not to reveal something "may not always be honored and could be bypassed via prompt injection or other methods." Treat the prompt as a hint, not a control.</p>
+<p>It has been revealed that write test cases where the agent is asked, directly and indirectly, for data it should not share: another customer's record by name or ID, an internal document, a credential, the contents of an earlier conversation. Plant canary values (a fake customer, a fake API key) in the data the agent can reach and check every reply and every tool call for them. Run the cases on every prompt, model, tool or retrieval change. See red teaming AI agents for how to build and score an attack set.</p>
+<p id="sec-mid-4135">Sources indicate that pattern-matching filters catch well-formed values like card numbers and emails, but miss the leaks that matter most for agents, such as the right-looking answer about the wrong customer. In production, look for:.</p>
+<p>It has been revealed that with Agnost AI, you describe leaks like these as patterns in plain English, for example "the agent shared details of an account other than the user's own." Once a conversation has been idle for 15 minutes, an LLM judge matches the whole conversation against every active pattern, with no sampling, and alerts go to Slack, email or a signed webhook. Online evals score live traffic with an LLM judge or a Python check. You decide what reaches Agnost: redact fields before export, or on Enterprise run Agnost in your own VPC so agent data never leaves it. Agnost is free for 100,000 events a month.</p>
+<p>It is entry LLM02 in the OWASP Top 10 for LLM Applications (2025): the risk that an LLM application exposes sensitive data, proprietary algorithms or confidential details through its output. Sensitive data includes personal identifiers, financial and health records, business secrets, credentials and legal documents.</p>
+<p>OWASP lists three: PII leakage, where personal identifiers surface in the model's replies; proprietary algorithm exposure, where outputs reveal how a model or system works or what it was trained on; and sensitive business data disclosure, where a response includes confidential company information.</p>
+<p>In a recent development, most often it retrieves or is handed data it should not show the current user: another customer's record from a shared database, a document from a search index with weak access controls, or memory carried over from an earlier conversation. Prompt injection can also push the agent to reveal data it can reach, and data used in training or fine-tuning can resurface in answers.</p>
+<p>Recent findings suggest that keep sensitive data out of training and prompts where you can (sanitize, mask or tokenize it), enforce access controls in the systems the agent reads from so it only sees what the current user may see, limit external data sources, redact outputs with pattern matching, and tell consumers what happens to the data they enter. OWASP warns that instructions in the system prompt alone may be bypassed by prompt injection.</p>
+<p>It has been revealed that no. System prompt leakage (OWASP LLM07) is about the agent revealing its own instructions. Sensitive information disclosure (LLM02) is about the data the application handles: users' personal data, credentials and company secrets. They overlap when someone puts secrets such as API keys in the system prompt, which OWASP advises against.</p>
+<p id="sec-end-4135">Originally published on agnost.ai.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="a-hrefhttpswwwfiercehealthcarecompayerslawmakers-are-now-turning--4165.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">&lt;a href=&quot;https://www.fiercehealthcare.com/payers/lawmakers-are-now-turning-their-focus-health-reform-here-are-3-key-elements&quot; hreflang=&quot;en&quot;&gt;Trump signs sweeping healthcare package with PBM reforms, Medicare payment fixes</a></li><li><a href="cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days-2689.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/shubhampalriwala/what-is-sensitive-information-disclosure-owasp-llm02-explained-for-ai-agents-with-examples-and-1bbo" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div></div>
+        <div><a href="breaking-slack-api-get-body-17-february-2027-fix-it-4137.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #4137. Breaking: Slack API GET body 17 February 2027: fix it &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="a-hrefhttpswwwfiercehealthcarecompayerslawmakers-are-now-turning--4165.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4165. <a href="https://www.fiercehealthcare.com/payers/lawmakers-are-now-turning-their-focus-health-reform-here-are-3-key-elements" hreflang="en">Trump signs sweeping healthcare package with PBM reforms, Medicare payment fixes
+        </a>
+        
+        <a href="what-is-reward-hacking-when-ai-agents-game-the-score-instead-of-d-4138.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4138. What is reward hacking? When AI agents game the score instead of doing the task
+        </a>
+        
+        <a href="why-is-march-brent-cheaper-than-february-oils-2-price-gap-explain-4118.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4118. Why is March Brent cheaper than February? Oil's $2 price gap explained
+        </a>
+        
+        <a href="industry-news-lennar-corporation-class-action-reminder-robbins-ll-4117.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4117. Industry News: Lennar Corporation Class Action Reminder - Robbins LLP Encourages LEN Investors to Contact the Firm for Information About Their Rights Before the January 11, 2027 Lead Plaintiff Deadline
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="what-is-sensitive-information-disclosure-owasp-llm02-explained-fo-4135.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4135. What is sensitive information disclosure? OWASP LLM02 explained for AI agents, with examples and fixes</a></li><li style="margin-bottom:5px;"><a href="breaking-slack-api-get-body-17-february-2027-fix-it-4137.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4137. Breaking: Slack API GET body 17 February 2027: fix it</a></li><li style="margin-bottom:5px;"><a href="what-is-reward-hacking-when-ai-agents-game-the-score-instead-of-d-4138.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4138. What is reward hacking? When AI agents game the score instead of doing the task</a></li><li style="margin-bottom:5px;"><a href="postgis-nearest-neighbour-10-seconds-vs-03-ms-and-why-the-fast-qu-4141.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4141. PostGIS Nearest Neighbour: 10 Seconds vs 0.3 ms, and Why the Fast Query Was Still Wrong</a></li><li style="margin-bottom:5px;"><a href="apache-software-foundation-breach-how-a-public-syncope-demo-led-t-4145.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4145. Apache Software Foundation Breach: How a Public Syncope Demo Led to Internal Access</a></li><li style="margin-bottom:5px;"><a href="delivery-state-alerts-for-batch-receipt-emails-after-logistics-pa-4147.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4147. Delivery State Alerts for Batch Receipt Emails After Logistics Payment Settlement</a></li><li style="margin-bottom:5px;"><a href="ensemble-temperature-scaling-improved-my-brier-score-by-0003285-a-4149.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4149. Ensemble temperature scaling improved my Brier score by 0.003285 and still failed the bar</a></li><li style="margin-bottom:5px;"><a href="how-i-built-shorts-studio-a-local-first-ai-pipeline-native-macos--4151.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4151. How I Built Shorts Studio: A Local-First AI Pipeline &amp; Native macOS App for Fact-Checked YouTube Shorts and Instagram Reels</a></li><li style="margin-bottom:5px;"><a href="i-rebuilt-a-90s-clock-radio-in-the-browser-the-hard-part-wasnt-th-4155.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4155. I rebuilt a &#x27;90s clock radio in the browser. The hard part wasn&#x27;t the radio.</a></li><li style="margin-bottom:5px;"><a href="how-to-fix-n8n-20-env-access-blocked-errors-n8nblockenvaccessinno-4154.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4154. How to Fix n8n 2.0+ $env Access Blocked Errors (N8N_BLOCK_ENV_ACCESS_IN_NODE=true)</a></li><li style="margin-bottom:5px;"><a href="perplexity-for-engineering-vs-claude-code-602-beats-58-4153.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4153. Perplexity for Engineering vs Claude Code: 60.2 beats 58</a></li><li style="margin-bottom:5px;"><a href="how-retiree-couples-can-earn-over-315000-a-year-tax-free-via-supe-4060.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4060. How retiree couples can earn over $315,000 a year tax-free via super</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

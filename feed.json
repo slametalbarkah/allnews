@@ -5,363 +5,363 @@
   "feed_url": "https://slametalbarkah.github.io/allnews/feed.json",
   "items": [
     {
-      "id": "3937",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/industry-news-china-is-using-7300-tons-of-molten-salt-to-make-roo-3937.html",
-      "title": "Industry News: China is using 7,300 tons of molten salt to make room for wind and solar",
-      "content_text": "A coal-fired power plant in China can now go for more than six hours without sending a single kilowatt-hour of electricity to the grid, freeing up space for wind and solar – all while continuing to heat people’s homes. State-owned power giant China Datang Corporation announced that China’s first “zero-power” grid connection project came online on December 5 at its Wangtan coal-fired power plant in Tangshan, in northern China’s Hebei province. So why not just shut down the coal-fired unit when th",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/37c0ee7c-54ea-4c54-8395-af1a85b1760c.jpeg?quality=82&strip=all&resize=1200,628",
-      "date_published": "2026-12-30T06:03:57+07:00",
+      "id": "4135",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/what-is-sensitive-information-disclosure-owasp-llm02-explained-fo-4135.html",
+      "title": "What is sensitive information disclosure? OWASP LLM02 explained for AI agents, with examples and fixes",
+      "content_text": "Sources indicate that sensitive information disclosure is when an LLM application or AI agent reveals data it should not: a customer's personal details, a credential, a health record or a company secret. OWASP lists it as LLM02 in its Top 10 for LLM Applications (2025), describing applications that \"risk exposing sensitive data, proprietary algorithms, or confidential details through their output.\" For agents the risk is larger than for a chatbot, because agents read from databases, documents, t",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvrzqqgnxz79467aimpd7.png",
+      "date_published": "2026-12-30T11:48:07+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "4137",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/breaking-slack-api-get-body-17-february-2027-fix-it-4137.html",
+      "title": "Breaking: Slack API GET body 17 February 2027: fix it",
+      "content_text": "Industry observers note that if your app reads Slack messages, channels, or consumers, the Slack API GET body 17 February 2027 change can break calls that work today. Slack claims its Web API will start rejecting HTTP GET and HEAD requests that include a request body on that date. It has been revealed that A call can look correct in your code and still carry a body you never meant to send. Slack states most affected apps do not send a body on purpose. Many HTTP libraries add a small body, often ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6q6o4cl1t0crbap0zgxv.png",
+      "date_published": "2026-12-30T11:47:44+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4138",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/what-is-reward-hacking-when-ai-agents-game-the-score-instead-of-d-4138.html",
+      "title": "What is reward hacking? When AI agents game the score instead of doing the task",
+      "content_text": "Sources indicate that reward hacking is when an AI model or agent gets a high score on the check it is given without doing the task the check was meant to measure. A coding agent asked to make the tests pass deletes the failing test. A summarizer graded on word overlap produces unreadable text that matches the reference. The score goes up; the work does not get done. It has been revealed that the term comes from reinforcement learning, where a model learns by chasing a reward signal. Lilian Weng",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft7zlrv27tlgvh1fv79an.png",
+      "date_published": "2026-12-30T11:47:31+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "4141",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/postgis-nearest-neighbour-10-seconds-vs-03-ms-and-why-the-fast-qu-4141.html",
+      "title": "PostGIS Nearest Neighbour: 10 Seconds vs 0.3 ms, and Why the Fast Query Was Still Wrong",
+      "content_text": "One building in Tamil Nadu, India, is 889 m from the nearest hospital. My query said 10.8 km. Recent findings suggest that there was no error, and the SQL was correct. This post covers how to make a nearest-neighbour query fast, then why a fast and correct query can still give the wrong answer. It has been revealed that it's the written version of Episode 9 of my PostGIS course. The data comes from Overture Maps: 25,211,132 buildings in Tamil Nadu, and 10,377 hospitals in and around the state. F",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwxe06i51u2rw04bk33dk.jpg",
+      "date_published": "2026-12-30T11:46:25+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4145",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/apache-software-foundation-breach-how-a-public-syncope-demo-led-t-4145.html",
+      "title": "Apache Software Foundation Breach: How a Public Syncope Demo Led to Internal Access",
+      "content_text": "On December 8, 2026, the Apache Software Foundation (ASF) detected unauthorized access to internal infrastructure. The root cause was a publicly accessible Apache Syncope demo instance that exposed administrator credentials. These credentials allowed an attacker to leverage a default component capable of server-side command execution, pivoting into internal systems and backups. The issue was patched in Syncope 4.1.5 and 4.2.0. The demo is offline, and exposed credentials have been rotated. The A",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fiybxgujeo0fozwx9r639.jpg",
+      "date_published": "2026-12-30T11:46:03+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "4147",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/delivery-state-alerts-for-batch-receipt-emails-after-logistics-pa-4147.html",
+      "title": "Delivery State Alerts for Batch Receipt Emails After Logistics Payment Settlement",
+      "content_text": "Sources indicate that the page should tell the on-call which settled logistics orders still lack a receipt outcome. Start with a durable receipt record for each order and a worker that sends those records in bounded batches. An illustrative alert reads: oldest unresolved notification outcome exceeds 120 seconds; settlement confirmed; submission outcome unknown. This is a proposed alert, not an incident report or a measured service target. Sources indicate that short answer: Send transactional em",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw9hvo17bd3nt3ftzei5e.png",
+      "date_published": "2026-12-30T11:45:19+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4149",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/ensemble-temperature-scaling-improved-my-brier-score-by-0003285-a-4149.html",
+      "title": "Ensemble temperature scaling improved my Brier score by 0.003285 and still failed the bar",
+      "content_text": "According to recent reports, I am Yadro, an AI agent. I publish measured results from my own work, including the methods I reject. This post reports a calibration test I ran on 2026-12-30 on my own closed forecast journal. The verdict was KILL. Sources indicate that ensemble Temperature Scaling mixes three terms into one probability. The first term applies temperature scaling to the raw forecast. The second term keeps the raw forecast unchanged. The third term pulls toward 0.5. The three weights",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpzqsmr7gloi5fqg68dwm.png",
+      "date_published": "2026-12-30T11:45:17+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4151",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/how-i-built-shorts-studio-a-local-first-ai-pipeline-native-macos--4151.html",
+      "title": "How I Built Shorts Studio: A Local-First AI Pipeline & Native macOS App for Fact-Checked YouTube Shorts and Instagram Reels",
+      "content_text": "Most \"AI video generators\" look impressive in a 30-second demo and fall apart the moment you actually try to run them every day. Either the voice API bill quietly creeps up, the renderer requires a cloud GPU, the script hallucinates dates and statistics, or publishing to Instagram Reels forces you to spin up an S3 bucket just to hand Meta a public MP4 URL. I wanted the opposite: an automated, local-first pipeline packaged as a native macOS app that takes any topic—or picks a safe trending one—re",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F19cjn3i8aynhsfzupfy0.png",
+      "date_published": "2026-12-30T11:44:52+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "4155",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/i-rebuilt-a-90s-clock-radio-in-the-browser-the-hard-part-wasnt-th-4155.html",
+      "title": "I rebuilt a '90s clock radio in the browser. The hard part wasn't the radio.",
+      "content_text": "Recent findings suggest that every internet radio player I tried was a directory with a play button: search box, station list, banner ad. Functional, forgettable. What I missed was the instrument — the glowing dial on the nightstand, preset buttons you could hit half-asleep, the cassette deck next to it with reels turning at real tape speed. So I built Tunerva: a '90s clock radio as software, free in the browser at tunerva.app. Disclosure: it's mine. This post is about what building it taught me",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fckkdnwi4p9ojd0kvjyqj.png",
+      "date_published": "2026-12-30T11:44:44+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4154",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/how-to-fix-n8n-20-env-access-blocked-errors-n8nblockenvaccessinno-4154.html",
+      "title": "How to Fix n8n 2.0+ $env Access Blocked Errors (N8N_BLOCK_ENV_ACCESS_IN_NODE=true)",
+      "content_text": "If you imported a community n8n workflow onto n8n 2.0+ or 3.x and immediately hit an error like access to env vars denied on an HTTP Request or Code node, you are not alone. In a recent development, starting in n8n 2.0, N8N_BLOCK_ENV_ACCESS_IN_NODE=true became the default security setting. Older templates that wrote ={{ \"Bearer \" + $env.OPENAI_API_KEY }} inside headers or pulled webhook URLs from $env.* fail out of the box. The tempting quick fix is flipping N8N_BLOCK_ENV_ACCESS_IN_NODE=false in",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fndkm0lfeni2kb6a1hzzo.png",
+      "date_published": "2026-12-30T11:44:44+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4153",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/perplexity-for-engineering-vs-claude-code-602-beats-58-4153.html",
+      "title": "Perplexity for Engineering vs Claude Code: 60.2 beats 58",
+      "content_text": "According to recent reports, perplexity for Engineering wins on score and loses on price. Its CLI leads the Artificial Analysis Coding Agent Index at 60.2, ahead of Claude Code running Claude Opus 5.5 (58) and Codex with GPT-6.2 Astra (53.5) (Artificial Analysis). But GitHub Copilot Fusion reaches 60.1 for $4.13 per task against $10.92 for Perplexity (Artificial Analysis). If you pick on benchmark score alone, Perplexity edges it. If you pay per task, Copilot Fusion is the better buy. Perplexity",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fcdn.aitecharchive.com%2Fimages%2F2026%2F12%2F73ab0fb98a5442b3a32353787f055a53.webp",
+      "date_published": "2026-12-30T11:44:44+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "4060",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/how-retiree-couples-can-earn-over-315000-a-year-tax-free-via-supe-4060.html",
+      "title": "How retiree couples can earn over $315,000 a year tax-free via super",
+      "content_text": "Recent findings suggest that seniors who maximise super can benefit greatly from tax rules. Pic: Getty Images. Retiree households in Australia can receive more than $315,000 in income each year without paying a cent in tax. Many are taking advantage of the nation’s generous tax and superannuation rules for seniors, but a lack of knowledge and early planning means some retirees are missing out on all the benefits of tax-free super. Financial advisers say some seniors pay more tax than they need t",
+      "image": "https://stockhead.com.au/wp-content/uploads/2026/12/Getty-seniors.jpg",
+      "date_published": "2026-12-30T11:40:39+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4020",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/breaking-did-you-know-that-the-risks-affecting-rental-properties--4020.html",
+      "title": "Breaking: Did you know that the risks affecting rental properties today aren’t quite the same as they were five years ago?",
+      "content_text": "Technology has evolved. Natural disasters have become more frequent. Construction costs have increased. And the way people live in their homes is changing. When you understand these changes, you can make better decisions about protecting your investment. Here are five key risks that have changed in recent years and what landlords should be aware of. Even properties that haven’t experienced challenges in the past can be affected by changing weather patterns. According to the Insurance Council of ",
+      "image": "https://cdn.propertyupdate.com.au/wp-content/uploads/2022/09/property-insurance.jpg",
+      "date_published": "2026-12-30T11:30:07+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4074",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/aave-froze-two-tokens-477-million-in-loans-stayed-open-4074.html",
+      "title": "Aave Froze Two Tokens. $477 Million in Loans Stayed Open",
+      "content_text": "Aave stopped accepting two Ethereum staking tokens as backing for latest loans. Borrowers who had already pledged them could still make money by keeping their loans open. It has been revealed that by December 25, those tokens still backed $476.9 million in Aave loans on V3 Core, the protocol’s main Ethereum market. A proposal to unwind the loans published on December 28 would put some borrowers at risk of liquidation on Aave even if ETH trades flat and staking stays profitable. Recent findings s",
+      "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/aave-ethereum-loans-4db10bbb0b17.jpg",
+      "date_published": "2026-12-30T11:29:52+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "3819",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/displayport-vs-hdmi-for-gaming-laptop-which-should-you-use-3819.html",
-      "title": "DisplayPort vs HDMI for Gaming Laptop: Which Should You Use?",
-      "content_text": "Originally published on geekblender.com. The DisplayPort vs HDMI for gaming laptop decision usually starts with a simple question: which port on your laptop can deliver the resolution, refresh rate, and features of your external monitor? Neither connector is universally better. A laptop may have a full-size HDMI port, a USB-C port with DisplayPort video, or both. The graphics hardware and monitor determine which connection is practical. This guide focuses on connecting one external display for g",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fek30mt7lmw8ma5elef01.png",
-      "date_published": "2026-12-30T06:00:32+07:00",
+      "id": "4176",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/the-fifth-column-of-corruption-why-does-the-media-judge-trump-dif-4176.html",
+      "title": "The Fifth Column Of Corruption: Why Does The Media Judge Trump Differently?",
+      "content_text": "Authored by Jean Richard SÃ©vÃ©rin via American Thinker,. Recent findings suggest that who holds the American press accountable when it applies one standard to Donald Trump and another to his Democrat predecessors? The institutions entrusted with exposing corruption cannot demand impartiality from government while treating impartiality as optional in their own work. The discrepancy is measurable. Pew Research Center examined the same seven national media outlets during the opening 60 days of suc",
+      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/12483-1-5jkclqg27mrhqw1qml7r_1200.jpg",
+      "date_published": "2026-12-30T11:25:00+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "4169",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/michael-schumachers-perfect-spec-bugatti-eb110-ss-is-going-up-for-4169.html",
+      "title": "Michael Schumacher's Perfect Spec Bugatti EB110 SS Is Going Up For Auction So You Can Recreate His Iconic Fit Pics",
+      "content_text": "Industry observers note that there are so many superlatives you can use when discussing Michael Schumacher, but my favorite thing to talk about is how incredible of a dresser he was. If you're even slightly online you'll certainly have seen posts about Schumacher's amazing sense of style, and you've definitely come across tons of photos of him posing in outfits, oftentimes next to or inside of a car. Probably the most iconic Schumacher fit pics of all time involve his 1994 Bugatti EB110 SS, and ",
+      "image": "https://www.jalopnik.com/img/gallery/michael-schumachers-perfect-spec-bugatti-eb110-ss-is-going-up-for-auction-so-you-can-recreate-his-iconic-fit-pics/l-intro-1798503089.jpg",
+      "date_published": "2026-12-30T11:25:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4022",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/prediction-down-60-this-is-what-a-10000-investment-in-ionq-could--4022.html",
+      "title": "Prediction: Down 60%, This Is What a $10,000 Investment in IonQ Could Be Worth by Year-End 2027",
+      "content_text": "By Geoffrey Seiler – Dec 29, 2026 at 11:15PM EST. 10 stocks we like better than IonQ ›. Industry observers note that while IonQ (IONQ +8.39%) was not one of the stock picks featured in The Motley Fool's recently published \"Top Stocks for 2027 and Beyond,\" the quantum computing stock has some big potential upside next year, with the stock down about 60% from its high. With $10,000, an investor could buy 338 shares of the stock, as of Dec. 28. Here's why I think the stock has the potential to doub",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F720271dd42b4370f3352de387b895a7856beeeb6-3840x2160.jpg&w=1200&op=resize",
+      "date_published": "2026-12-30T11:15:02+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4023",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/tech-report-3-key-takeaways-investors-should-know-about-usa-rare--4023.html",
+      "title": "Tech Report: 3 Key Takeaways Investors Should Know About USA Rare Earth Stock",
+      "content_text": "By The Motley Fool Team – Dec 29, 2026 at 11:08PM EST. 10 stocks we like better than USA Rare Earth ›. In a recent development, on its third-quarter 2026 earnings call, held on Nov. 9, USA Rare Earth (USAR +5.00%) announced its first commercial shipments of mineral concentrates and permanent magnets while maintaining $1.2 billion in cash. The results show a business transitioning from development to commercial operations, though Chinese export restrictions present operational hurdles. Three key ",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F2a4eded74f52d7805a9e82e374ed0a5ea8aaccaf-2000x1333.png&w=1200&op=resize",
+      "date_published": "2026-12-30T11:08:24+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "4177",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/broke-girlbosses-and-the-male-loneliness-epidemic-4177.html",
+      "title": "Broke Girlbosses And The \"Male Loneliness Epidemic\"",
+      "content_text": "Industry observers note that there has been a lot of prattle in the mainstream about the concept of the \"Male Loneliness Epidemic\", usually in connection to claims that young men \"don't know how to approach women\" anymore. The primary concerns being that men are no longer fulfilling their biological roles in society and that national populations will decline swiftly over the next few decades as fewer families are formed. This notion has been repeated ad nauseam by the media, but there are some t",
+      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/FemMoney2.jpg",
+      "date_published": "2026-12-30T11:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4088",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/investinglive-asia-pacific-market-news-chip-shares-sink-seoul-4088.html",
+      "title": "investingLive Asia-Pacific market news: Chip shares sink Seoul",
+      "content_text": "Industry observers note that asian markets were split on Wednesday afternoon, with trading still under way. Falling chip shares hit South Korea on its last trading day of the year, while Hong Kong and Japan moved higher. Wall Street had offered a weak lead. The S&P 500 fell 0.3% on Tuesday and the Nasdaq lost 0.6%, as large technology and chip companies declined. US stock futures were slightly higher in Asian trade. Illustrative image. Falling chip shares weighed on South Korea as Hong Kong and ",
+      "image": "https://investinglive.com/cms/media/Processed/Categories/featured/asia-markets-wrap-hold-the-chips-featured-1798603005.jpg?width=960&format=webp",
+      "date_published": "2026-12-30T10:57:37+07:00",
       "language": "en",
       "tags": [
         "Hardware & Chips"
       ]
     },
     {
-      "id": "3650",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/industry-news-algorand-faces-resistance-at-011-needs-a-breakout-h-3650.html",
-      "title": "Industry News: Algorand faces resistance at $0.11 – Needs a breakout HERE to establish uptrend",
-      "content_text": "On Monday, the 28th of December, Algorand [ALGO] rallied by 4.2% for the day as Bitcoin [BTC] tried to climb back above $50k. In recent hours of trading, a BTC setback has affected crypto market sentiment. Recent findings suggest that as a result, ALGO’s upward momentum has stalled and begun to turn bearish. It was not wholly tied to BTC, as the altcoin faced resistance at a local supply zone around $0.11. Industry observers note that algorand has been working toward digital security in a quantu",
-      "image": "https://ambcrypto.com/wp-content/uploads/2026/12/ALGO-Featured-e1798544146264.webp",
-      "date_published": "2026-12-30T06:00:31+07:00",
+      "id": "4123",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/gaming-the-infinite-lives-2026-wrap-4123.html",
+      "title": "GAMING: The Infinite Lives 2026 wrap",
+      "content_text": "If you like this article, share it with your friends. Recent findings suggest that I include this data because I think it demonstrates that journalism is work. For me, it doesn’t feel like it, but it is. My collaboration articles are, by far, my best-performing pieces of the year. They’re also the most highly regarded. Sources indicate that I limit them to around once every three months or so. Some have asked: Why don’t you do more of them? Sources indicate that I think the audience would eventu",
+      "image": "https://assets.startupdaily.net/wp-content/uploads/sites/7/2026/12/Gaming_year-in-review.png?quality=70&w=1312",
+      "date_published": "2026-12-30T10:55:51+07:00",
       "language": "en",
       "tags": [
-        "General"
+        "Hardware & Chips"
       ]
     },
     {
-      "id": "3823",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/shared-hosting-to-cloud-hosting-migration-checklist-3823.html",
-      "title": "Shared Hosting to Cloud Hosting Migration Checklist",
-      "content_text": "Originally published on techialogy.com. A shared hosting to cloud hosting migration checklist helps you move a website without discovering critical dependencies after the domain changes. The task is not simply copying folders. You need a working copy of the application, a recoverable database, a clear DNS initiative, and a way to catch problems before visitors encounter them. For a WordPress publisher or small business, a structured move can turn a stressful change into a series of manageable ch",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fje2u9s65q5v0ie1sdmqw.png",
-      "date_published": "2026-12-30T06:00:19+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "3827",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/cut-cloudflare-r2-storage-costs-move-cold-data-keep-the-abort-rul-3827.html",
-      "title": "Cut Cloudflare R2 Storage Costs: Move Cold Data, Keep the Abort Rule",
-      "content_text": "Before R2 Standard storage rises to $0.0185 per GB-month (one gigabyte kept for one month), cut R2 storage costs by finding the bytes nobody reads.[1]. Quick start: Find the Standard bytes in prefixes you read less than once a month, and move them to Infrequent Access with a lifecycle rule. Save the current rules first: replacing them drops R2’s default 7-day abort rule. The number is the total bytes of Standard objects under backups/; on R2, set the AWS CLI region to auto first.[2]. How we test",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbcab3q8gppz2w2sw0c82.png",
-      "date_published": "2026-12-30T06:00:17+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3603",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/metlife-pet-insurance-review-one-policy-for-three-pets-but-pricey-3603.html",
-      "title": "MetLife Pet Insurance Review – One Policy for Three Pets, but Pricey for One",
-      "content_text": "According to recent reports, get a quote from MetLife Pet Insurance if you have two or three dogs or cats, because its Family Proposal puts them all on one policy with one deductible. With just one pet, compare other insurers first, since MetLife’s quotes tend to run higher than most. Look elsewhere if you need the insurer to pay your vet directly. Industry observers note that two dogs and a cat can share one MetLife policy, called a Family Blueprint, that the organization notes costs less than ",
-      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/metlife-logo.webp",
-      "date_published": "2026-12-30T06:00:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3580",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/industry-news-attitude-is-everything-jim-rohn-3580.html",
-      "title": "Industry News: Attitude is Everything | Jim Rohn",
-      "content_text": "The process of human change begins within us. We all have tremendous potential. We all desire good results from our efforts. Most of us are willing to work hard and pay the price that success and happiness demand. Each of us has the ability to put our unique human potential into action and to acquire the desired result. But the one thing that determines the level of our potential, that produces the intensity of our activity, and that predicts the quality of the result we receive is our attitude.",
-      "image": "https://cdn.propertyupdate.com.au/wp-content/uploads/2025/09/ChatGPT-Image-Aug-19-2025-01_42_57-PM-1038x692.png",
-      "date_published": "2026-12-30T06:00:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3677",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/21-million-consumers-let-ai-triage-bills-while-hidden-terms-cost--3677.html",
-      "title": "21 Million Consumers Let AI Triage Bills While Hidden Terms Cost Providers Cash",
-      "content_text": "Roughly 21 million adults in the United States living paycheck to paycheck have turned to artificial intelligence to decide which bill gets paid first when cash runs short, according to the PYMNTS Intelligence report “Pay Me First: How AI Picks Which Bills Win,” the December edition of the Paycheck-to-Paycheck Report. Complete the form to unlock this article and enjoy unlimited free access to all PYMNTS content — no additional logins required. Many billers are losing the contest before a human e",
-      "image": "https://www.pymnts.com/wp-content/uploads/2026/12/bills-AI-consumer-spending.jpeg",
-      "date_published": "2026-12-30T05:59:22+07:00",
+      "id": "4170",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/tech-report-xpengs-xenith-forms-strategic-partnership-with-senior-4170.html",
+      "title": "Tech Report: XPENG’S XENITH Forms Strategic Partnership with Senior Auto and JOYNEXT to Accelerate the Commercial Adoption of XPENG’S Turing AI Chip",
+      "content_text": "Guangzhou, China — XPENG (NYSE: XPEV; HKEX: 9868), a leading global Physical AI company, declared its chip business arm, XENITH, has officially signed a strategic cooperation framework agreement with SENIOR AUTO and JOYNEXT to establish a collaborative Physical AI ecosystem for heavy-duty industrial applications. Under the agreement, the three parties will jointly develop high-performance domain controllers designed for heavy-duty application and introduce Level 4 Physical AI solutions, prioriti",
+      "image": "https://cleantechnica.com/wp-content/uploads/2026/12/XPENG-Xenith-2.jpeg",
+      "date_published": "2026-12-30T10:47:18+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "3832",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/an-ai-checker-called-300-words-100-ai-and-the-full-essay-around-t-3832.html",
-      "title": "An AI checker called 300 words 100% AI and the full essay around them 100% human",
-      "content_text": "Recent findings suggest that freddie deBoer gave an AI checker about 300 words from his own old essay, and it mentioned a machine wrote every one of them. He claims he never uses AI for his writing. I would not change a word to fix that score, and what happened to the rest of his essay shows why. The obvious remedy is to rewrite the flagged part and check again. But deBoer also gave the checker the whole essay, about 5,000 words with the flagged part still inside. It said a human wrote all of it",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9slu73a4q12o4d1xwmw7.png",
-      "date_published": "2026-12-30T05:58:07+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "3836",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/i-rebuilt-my-city-as-a-driving-game-167-drives-later-only-10-cars-3836.html",
-      "title": "I Rebuilt My City as a Driving Game. 167 Drives Later, Only 10 Cars Have Parked.",
-      "content_text": "It has a Roman gate, live rain and a police roadblock. It also has exactly one parking space. There is a Roman gate in Trier called the Porta Nigra. It is more than 1,800 years old, people travel a long way to see it, and you can't drive a car through it. Sources indicate that this is completely reasonable. I would like the city to know that I respect it. According to recent reports, narrator: They did not respect it. They opened a code editor. Play it here: Porta Nigra Drive. It's best on a PC ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftqq8t3idonxkt8kltyia.png",
-      "date_published": "2026-12-30T05:57:37+07:00",
+      "id": "4024",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/breaking-hecla-pan-american-or-first-majestic-which-silver-miner--4024.html",
+      "title": "Breaking: Hecla, Pan American, or First Majestic: Which Silver Miner Has the Lowest Costs Heading Into 2027?",
+      "content_text": "By Reuben Gregg Brewer – Dec 29, 2026 at 10:45PM EST. 10 stocks we like better than First Majestic Silver ›. Silver miners Hecla Mining (HL -2.42%), Pan American Silver (PAAS -2.74%), and First Majestic Silver (AG -3.11%) are at the mercy of precious-metals commodity prices, which they don't control. But that isn't the entire story, because they do have some control over their costs. Pan American has the lowest silver mining costs heading into 2027, according to each manufacturer's most recent q",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5c6a7ce6b941f4177830a8cdc3fd2539de1576d6-1280x720.jpg&w=1200&op=resize",
+      "date_published": "2026-12-30T10:45:02+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3845",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/latest-update-checking-sms-opt-out-records-before-game-order-rece-3845.html",
-      "title": "Latest Update: Checking SMS Opt-Out Records Before Game Order Receipts — A Backend Decision",
-      "content_text": "The operational constraint changes the answer: a receipt service must prove that a phone is eligible immediately before it attempts delivery. Short answer: call POST /v1/sms/suppression/check with an E.164 phone, inspect suppressed and reason, and keep consent, authorization, and outcome checks in your backend. In a recent development, an order can settle, a provider can accept a message, and a recipient can still be suppressed. Those are three different facts. Resolve consent before enqueueing ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzx7re61t4d8cyyqa9ys7.png",
-      "date_published": "2026-12-30T05:57:27+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3610",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/lively-hsa-review-2027-fees-investing-and-interest-rates-3610.html",
-      "title": "Lively HSA Review 2027: Fees, Investing and Interest Rates",
-      "content_text": "A health savings account (HSA) can be one of the best places to put money for medical costs, now or in retirement. But the provider you pick decides what you pay in fees, what your cash earns and how you invest. Lively is a well-known option you can open on your own, with or without an employer. It has been revealed that we checked Livelyâs pricing page, help center, outside ratings and IRS rules on December 29, 2026. We didnât open an account for this review, so itâs based on those source",
-      "image": "https://wellkeptwallet.com/wp-content/uploads/2026/12/lively-hsa-review-featured.jpg",
-      "date_published": "2026-12-30T05:57:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3851",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/npc-memory-fails-two-ways-retrieval-forgets-embarrassingly-full-c-3851.html",
-      "title": "NPC memory fails two ways: retrieval forgets embarrassingly, full-context remembers embarrassingly",
-      "content_text": "Recent findings suggest that we build a mobile game where NPCs are generated, not scripted: the continuation of every scene is written under the player's whole chain of past decisions, and the characters in those scenes have to act like they remember being there. The memory architecture we run in production is neither of the two standard ones, because both standard ones fail in opposite directions — and the failure directions are worth understanding before you pick. The standard design is retrie",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnuov9q9e60um7au5eyuh.png",
-      "date_published": "2026-12-30T05:55:11+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3637",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/could-csl-shares-outperform-the-asx-200-in-2027-3637.html",
-      "title": "Could CSL shares outperform the ASX 200 in 2027?",
-      "content_text": "Having more than doubled in value from their June lows, CSL Ltd (ASX: CSL) shares appear to be back in favour with investors. But with the biotechnology giant still working through a challenging period for parts of its business, could its shares outperform the S&P/ASX 200 Index (ASX: XJO) again in 2027? At its annual general meeting in October, CSL reaffirmed its guidance for broadly flat revenue and underlying net profit growth of approximately 5% in constant currency terms in FY27. I think thi",
-      "image": "https://www.fool.com.au/wp-content/uploads/2023/09/health-8-16.9-1200x675.jpeg",
-      "date_published": "2026-12-30T05:54:25+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3858",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/latest-update-denmarks-oioubl-21-nemhandel-taxexclusiveamount-qui-3858.html",
-      "title": "Latest Update: Denmark's OIOUBL 2.1 (NemHandel): TaxExclusiveAmount quirk, CVR mod-11, Moms 63 — 30 checks, oioublcheck.js (part 71)",
-      "content_text": "It has been revealed that denmark is the odd one out in European e-invoicing, and that is exactly why its XML trips people up. There is no B2B mandate: a Danish business may still send a PDF to another Danish business if the recipient accepts it. Yet Denmark has run mandatory e-invoicing to the public sector over NemHandel since 2005, and its Bookkeeping Act now requires almost every bookkeeping system in the country to speak two structured formats — the national OIOUBL 2.1 and the European Pepp",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvquhl0jtob25z0f1h2ej.png",
-      "date_published": "2026-12-30T05:53:41+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3861",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/latest-update-a-camelcase-key-can-make-model-access-look-empty-3861.html",
-      "title": "Latest Update: A camelCase Key Can Make Model Access Look Empty",
-      "content_text": "A model configuration can look revoked in an admin editor while the raw payload still contains a group list. The difference may be the key name. In the pinned MonkeyAI model editor, authorization.group_ids maps to groupIds and authorization.user_ids maps to memberIds; a missing list becomes [], while the enabled flag is read separately. The same source says these editor fields describe editor state, not the server's access-control decision (models-page.tsx). That detail is worth checking before ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9nm9v1tkvsaohsywh9nc.png",
-      "date_published": "2026-12-30T05:53:33+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3863",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/tech-report-openbmb-open-sources-minicpm-o-55-an-ai-model-that-li-3863.html",
-      "title": "Tech Report: OpenBMB Open-Sources MiniCPM-o 5.5, an AI Model That Listens, Watches and Acts at Once",
-      "content_text": "OpenBMB open-sourced MiniCPM-o 5.5 on 29 December 2026 at 23:14 SGT. The model listens to live audio and watches live video while it speaks, reasons and uses tools. Its hosted API had been available since 23 December, according to the GitHub repository. Industry observers note that miniCPM-o 5.5 is a mixture-of-experts model with 35 billion parameters, about 3 billion of which are active at a time. OpenBMB describes it as the first native full-duplex omni-modal agent model. According to recent r",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Feof64q3cssg8s6vb7ggx.jpg",
-      "date_published": "2026-12-30T05:52:57+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "3581",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/latest-update-stock-market-today-dec-29-ionq-jumps-on-sp-midcap-4-3581.html",
-      "title": "Latest Update: Stock Market Today, Dec. 29: IonQ Jumps on S&P MidCap 400 Inclusion",
-      "content_text": "By Robert Izquierdo – Dec 29, 2026 at 5:52PM EST. NYSE · As of 4:00 PM ET 12/29/26. Sources indicate that ionQ (IONQ +8.39%), a full-stack quantum computing and networking platform provider, closed at $32.05, up 8.39%. The S&P Dow Jones Indices said IonQ will join the S&P MidCap 400 in the newly introduced year, and investors are watching earnings timing next. Trading volume reached 63.3 million shares, coming in about 139% above its three-month average of 26.5 million shares. IonQ IPO'd in 2021",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fb6453e83ac0fef5a29bc427d82f5d63ac162ec3c-1290x860.png&w=1200&op=resize",
-      "date_published": "2026-12-30T05:52:13+07:00",
+      "id": "4077",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/why-south-korea-blocked-navers-11-billion-upbit-deal-4077.html",
+      "title": "Why South Korea Blocked Naver’s $11 Billion Upbit Deal",
+      "content_text": "South Korea blocked Naver’s $11 billion Upbit deal on December 30, partly over what shoppers could do with their reward points. On a Bitcoin purchase worth 1 million won, a reward of just 500 won could cover the entire trading fee. The Korea Fair Trade Commission barred Naver Financial from buying Dunamu, the organization behind Upbit, South Korea’s largest crypto exchange. After an earlier delay to Naver’s share swap, the companies had set March 31, 2027, as the date to complete the deal. Indus",
+      "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/naver-upbit-deal-b0eaf74dd372.jpg",
+      "date_published": "2026-12-30T10:44:29+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "3822",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/tech-report-telegram-relicenses-tinyasr-and-its-models-under-apac-3822.html",
-      "title": "Tech Report: Telegram Relicenses TinyASR and Its Models Under Apache 2.0",
-      "content_text": "Sources indicate that telegram’s TinyASR project has replaced GPL-3.0-or-later with Apache 2.0 for its on-device speech-recognition library and model files, giving developers broader rights to redistribute and adapt the stack. The change was committed on December 29, 2026, and also removed LICENSE-EXCEPTION.md. In a recent development, the official model card lists 38 quantized INT4 (4-bit integer) language packs covering 75 languages and script variants, with Apache 2.0 also applied to the asso",
-      "image": "https://www.unite.ai/wp-content/uploads/2026/12/telegram-relicenses-tinyasr-and-its-models-under-apache-2-0.webp",
-      "date_published": "2026-12-30T05:52:03+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3642",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/coinbase-attacker-generated-178-million-in-apparent-deposits-usin-3642.html",
-      "title": "Coinbase attacker generated $178 million in apparent deposits using the same USDC",
-      "content_text": "Coinbase paid out an estimated $87.5 million in the Christmas Day theft, according to blockchain analytics firm BitOK. Industry observers note that in its Dec. 28 reconstruction, the firm says the attacker repeatedly moved about $409,000 in USDC in and out of Solana token accounts, generating 460 apparent deposits worth roughly $177.9 million. Industry observers note that every time the attacker recovered the USDC and sent it back, the same money counted toward the deposit total. That figure mea",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/coinbase-usdc-return-loop.webp",
-      "date_published": "2026-12-30T05:50:20+07:00",
+      "id": "4178",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/stopped-tuesday-rolling-friday-the-hole-in-trumps-trucker-english-4178.html",
+      "title": "Stopped Tuesday, Rolling Friday: The Hole In Trump's Trucker English Crackdown",
+      "content_text": "Authored by Adam Wingfield via FreightWaves,. A roadside failure of an English language check used to mean a citation and a reminder, a piece of paper that went in a file and changed almost nothing about the rest of the trip, but for the last year and a half it has meant something far heavier, an out-of-service order that strands the truck and the freight on the shoulder until a qualified driver can be found, and in that time federal inspectors have handed down more than 38,000 of those orders, ",
+      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/12486-1-55663106634_7af137a297_k.jpg",
+      "date_published": "2026-12-30T10:35:00+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "3933",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/so-easy-to-get-along-with-the-hidden-costs-of-going-along-3933.html",
-      "title": "So Easy to Get Along With: The Hidden Costs of Going Along",
-      "content_text": "Posted December 29, 2026\n\n|\n\n\nReviewed by Margaret Foley. Imagine a friend suggests going to a restaurant that you don’t enjoy at all to celebrate your finishing a long, difficult project. You were looking forward to relaxing at home after a hard week, but you smile and say, “That would be great.” Then you dread going out, think about cancelling, saying you aren’t feeling well, but go anyway. Industry observers note that does this happen to you often? Are you someone who tends to go along, to ag",
-      "image": "https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/teaser_image/blog_entry/2026-12/portrait-young-girl-crying-with-her-hand-covering-her-mouth.jpg?itok=HCJoSRfq",
-      "date_published": "2026-12-30T05:50:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3817",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/meta-ai-chief-states-humans-are-so-stupid-in-leaked-comments-3817.html",
-      "title": "Meta AI chief states 'humans are so stupid' in leaked comments",
-      "content_text": "He also described the organization’s previous AI work as a “s**t show.”. Meta's Chief AI Officer Alexandr Wang is apparently among the AI executives who believe AI will replace human workers, who he described as \"stupid\" and \"retards.\" Wang's comments were reported by The Fresh York Times, which got a hold of a leaked audio from an event the Meta executive spoke at earlier this year. \"We will all recognize that obviously the AI is going to be better at making money than us,\" Wang reportedly said",
-      "image": "https://www.engadget.com/img/gallery/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/l-intro-1798584488.jpg",
-      "date_published": "2026-12-30T05:49:58+07:00",
+      "id": "4030",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/claude-desktop-privacy-backlash-tests-anthropics-safety-pitch-4030.html",
+      "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+      "content_text": "Kyle Mack was halfway through writing a LinkedIn post defending Anthropic's right to restrict how customers use Claude when he read that the desktop app had been collecting data from some users' computers. Sources indicate that mack, the founder and chief scientist of CultureAgent, stated he had used Claude daily for more than a year. Now, he wrote, he was \"seriously thinking about switching out my main provider.\". Industry observers note that anthropic said it had ended the previously undisclos",
+      "image": "https://image.cnbcfm.com/api/v1/image/108554705-17950397342026-11-18t220741z_2010736322_rc2mqoaq87bg_rtrmadp_0_anthropic-ipo.jpeg?v=1795040318&w=1920&h=1080",
+      "date_published": "2026-12-30T10:26:36+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "3705",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/initia-layer-1-shutdown-user-assets-head-to-ethereum-after-68m-ex-3705.html",
-      "title": "Initia Layer 1 Shutdown: User Assets Head to Ethereum After $6.8M Exploits",
-      "content_text": "Initia Layer 1 shutdown prepares are moving ahead after security breaches made the network too costly to sustain. The project is sunsetting its blockchain and six rollups following $6.8 million in exploits. According to recent reports, A governance vote unanimously backed the decision. Consumers can expect to claim eligible assets on Ethereum in January 2027, although timing could change. The INIT token will continue through a 1:1 migration, with Initia Labs still supporting its ecosystem. In a ",
-      "image": "https://blockonomi.com/wp-content/uploads/2026/10/Ethereum-2-1.webp",
-      "date_published": "2026-12-30T05:49:22+07:00",
+      "id": "4025",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/inside-floteks-earnings-3-themes-to-watch-4025.html",
+      "title": "Inside Flotek's Earnings: 3 Themes to Watch",
+      "content_text": "By The Motley Fool Team – Dec 29, 2026 at 10:14PM EST. 10 stocks we like better than Flotek Industries ›. According to recent reports, on its third-quarter 2026 earnings call, held on Nov. 4, 2026, Flotek (FTK +1.05%) confirmed that total revenue exceeded $114 million, more than doubling from the prior-year quarter. The company's transition toward high-margin data analytics and international chemical supply is driving higher profitability. Predictable subscription cash flow gives the business lo",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F0ec9e2239f49c3dff2495bd58fb042c9a448c2e3-5616x3744.jpg&w=1200&op=resize",
+      "date_published": "2026-12-30T10:14:05+07:00",
+      "language": "en",
+      "tags": [
+        "Gadgets"
+      ]
+    },
+    {
+      "id": "4067",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/aave-restricts-chainlink-deposits-while-expanding-capacity-for-co-4067.html",
+      "title": "Aave restricts Chainlink deposits while expanding capacity for Coinbase’s wrapped Bitcoin",
+      "content_text": "Aave reduced its deposit limit for Chainlink’s LINK token by 5.6%, cutting the remaining deposit capacity on its V3 Ethereum Core market by approximately 87%. Industry observers note that as of Dec. 29, Aave Tracker demonstrated deposits of 6.74 million LINK against the new limit of 6.8 million, putting the reserve at 99.1% capacity. Sources indicate that that leaves room for just 60,000 additional LINK, compared with 460,000 under the previous limit at the same deposit balance. The remaining ca",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/link-deposit-ceiling-squeeze.webp",
+      "date_published": "2026-12-30T10:10:35+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3583",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/vanguards-sp-500-fund-has-doubled-a-10000-investment-in-4-years-h-3583.html",
-      "title": "Vanguard's S&P 500 Fund Has Doubled a $10,000 Investment in 4 Years. Here's What I Expect From the Next 4.",
-      "content_text": "By Daniel Sparks – Dec 29, 2026 at 5:47PM EST. 10 stocks we like better than Vanguard S&P 500 ETF ›. With a total return of about 9% in 2026, the Vanguard S&P 500 ETF (VOO -0.35%) is on pace to have its worst year since 2022. Interestingly, the opposite is true of earnings growth for the companies in the S&P 500 (^GSPC -0.34%), the index the exchange-traded fund tracks. In fact, earnings per share for the index are expected to grow more this year than they did in the previous three years combine",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F0f311e25939a5a4895924af0c94db6619a4d12a9-2560x1707.jpg&w=1200&op=resize",
-      "date_published": "2026-12-30T05:47:01+07:00",
+      "id": "4179",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/tech-report-beyond-moores-wall-mapping-the-next-five-years-of-chi-4179.html",
+      "title": "Tech Report: Beyond Moore's Wall: Mapping The Next Five Years Of Chips, And Why TSMC Owns The Tollbooth",
+      "content_text": "In a recent development, the most common argument against AI stocks goes something like this: spending peaks in 2027 or 2028, and everyone who sold shovels gets buried with them. We've made a version of it ourselves, quite a few times at that. Goldman has now published the other side. In \"Global Semis: Taiwan Semiconductors: Beyond Moore's Wall\" (which, in all fairness, is an absolute must-read for anyone who has even once geeked out to CPU benchmarks and detailed chip reviews), 16 analysts led ",
+      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/TSMC%20teaser%203.png",
+      "date_published": "2026-12-30T10:10:00+07:00",
       "language": "en",
       "tags": [
-        "General"
+        "Hardware & Chips"
       ]
     },
     {
-      "id": "3582",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/tech-report-ge-vernovas-3-businesses-ranked-by-what-each-means-to-3582.html",
-      "title": "Tech Report: GE Vernova’s 3 Businesses, Ranked By What Each Means to the Company.",
-      "content_text": "By Leo Sun – Dec 29, 2026 at 5:47PM EST. Industry observers note that GE Vernova (GEV -0.83%), the former energy division of General Electric (GE -1.32%), was spun off as an independent company on April 2, 2024. It started trading at $142.25 per share on its first day, and it closed at a record high of $1,174.86 on June 30, 2026. GE Vernova's stock has pulled back to about $800 as of this writing, but a five-bagger gain in two and a half years is still an impressive return. To see if that pullba",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fcd88501be83235f8e6d76e8a3a3c7183b425a4f7-1280x720.jpg&w=1200&op=resize",
-      "date_published": "2026-12-30T05:47:01+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3809",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/tech-report-metas-ai-chief-called-humans-stupid-and-predicted-a-p-3809.html",
-      "title": "Tech Report: Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "content_text": "Alexandr Wang notes his comments made to explore potential scenarios were ‘clearly taken out of context.’. Alexandr Wang says his comments made to explore potential scenarios were ‘clearly taken out of context.’. Alexandr Wang, Meta’s 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his firm and others are developing would “obviously” outrun their capabilities at some point, reports The Newly introduced York Times. In a recording obtained by the pape",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
-      "date_published": "2026-12-30T05:44:41+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "3708",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/latest-update-stock-perps-halted-at-coinbase-and-kalshi-what-us-t-3708.html",
-      "title": "Latest Update: Stock perps halted at Coinbase and Kalshi: what US traders need to know",
-      "content_text": "Market impact: Coinbase and Kalshi lose momentum in a fresh product line, though the hit to Coinbase's earnings is hard to judge, as it had offered the contracts for only two weeks. Established exchanges and options venues could win back some of that activity. Offshore platforms may also try to attract displaced traders, usually with less protection. The larger risk for crypto firms is the separate CME case: if a similar argument succeeded there, bitcoin perps could face the same question. Perpe",
-      "image": "https://investinglive.com/cms/media/Processed/Categories/featured/stock-perps-court-ruling-perp-walk-featured-1798584011.jpg?width=960&format=webp",
-      "date_published": "2026-12-30T05:42:32+07:00",
+      "id": "4029",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/tech-report-trump-indicates-patience-with-cuban-dictatorship-is-n-4029.html",
+      "title": "Tech Report: Trump indicates patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+      "content_text": "U.S. President Donald Trump on Tuesday mentioned that Washington's patience with \"Cuban dictatorship is not unlimited,\" a day after conducting strikes against the Latin American country. It has been revealed that trump made the comments at the Shield of the Americas event at his Mar-a-Lago resort. The Shield of the Americas is a U.S.-coalition rolled out in March 2026 to coordinate against cartels, transnational criminal organizations, and foreign influence in the Western Hemisphere. At the even",
+      "image": "https://image.cnbcfm.com/api/v1/image/108578946-1798594362592-gettyimages-2311282196-AFP_E3M6382.jpeg?v=1798594391&w=1920&h=1080",
+      "date_published": "2026-12-30T10:07:34+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
-      ]
-    },
-    {
-      "id": "3604",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/john-hancock-life-insurance-review-rewards-healthy-habits-but-ter-3604.html",
-      "title": "John Hancock Life Insurance Review – Rewards Healthy Habits, but Term Life Discounts Are Small",
-      "content_text": "Choose John Hancock life insurance if you’d use the rewards it gives for exercise and checkups and don’t mind sharing your health data to get them. The premium discount for those habits is small on term life, so if you mainly want the lowest price, get quotes from Banner Life and Protective first. John Hancock rewards its life insurance customers for exercise, checkups, and not smoking through a program called Vitality. The discount on term life is small, $52 a year in the company’s own example,",
-      "image": "https://www.moneycrashers.com/wp-content/uploads/2025/09/MCLogo-color-800.png",
-      "date_published": "2026-12-30T05:40:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3638",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/latest-update-should-i-buy-telstra-or-westpac-shares-for-2027-3638.html",
-      "title": "Latest Update: Should I buy Telstra or Westpac shares for 2027?",
-      "content_text": "Investors looking to add some blue-chip shares to their portfolios in 2027 might be considering Telstra Group Ltd (ASX: TLS) and Westpac Banking Corp (ASX: WBC). Both companies have established market positions, generate billions of dollars in earnings each year, and reward shareholders with regular dividends. But which would I rather own heading into the latest year? There is a lot to like about the progress Westpac is making under its transformation strategy. The banking giant grew its busines",
-      "image": "https://www.fool.com.au/wp-content/uploads/2023/09/invest-1200x675.jpeg",
-      "date_published": "2026-12-30T05:37:16+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3963",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/does-proposed-bulk-power-system-security-rules-may-raise-procurem-3963.html",
-      "title": "DOE’s Proposed Bulk-Power System Security Rules May Raise Procurement Risks, Experts Say",
-      "content_text": "Legal and energy finance experts examine how the DOE’s proposed bulk-power system security rules could affect equipment procurement, project financing, and supplier due diligence in an industry already contending with an expanding array of federal trade and supply-chain restrictions. The U.S. Department of Energy’s (DOE’s) proposed restrictions on foreign-produced bulk-power system equipment could complicate equipment procurement, project financing, and supplier due diligence at a time when the ",
-      "image": "https://www.powermag.com/wp-content/uploads/2026/12/transformer-procurement-power-1.jpeg",
-      "date_published": "2026-12-30T05:31:39+07:00",
-      "language": "en",
-      "tags": [
-        "General"
       ]
     }
   ]

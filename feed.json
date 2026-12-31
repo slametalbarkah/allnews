@@ -5,360 +5,360 @@
   "feed_url": "https://slametalbarkah.github.io/allnews/feed.json",
   "items": [
     {
-      "id": "6309",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/these-were-the-coolest-wildest-and-strangest-non-car-electric-veh-6309.html",
-      "title": "These were the coolest, wildest, and strangest non-car electric vehicles I tested this year",
-      "content_text": "It has been revealed that electric vehicles extend so far beyond just electric cars. As someone who has become known around the internet for testing just about anything with an electric motor and a battery, I get to ride and drive some pretty interesting vehicles. And while e-bikes make up a large portion of my testing each year, it’s often the stuff that falls somewhere outside the traditional e-bike category that makes for some of the most memorable experiences. From tiny electric vehicles tha",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/2026-wildest-videos-lead.jpg?quality=82&strip=all&resize=1200,628",
-      "date_published": "2026-12-31T20:55:47+07:00",
-      "language": "en",
-      "tags": [
-        "EV & Auto"
-      ]
-    },
-    {
-      "id": "5828",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/postalannex-owner-in-san-ysidro-ca-celebrates-30-years-serving-th-5828.html",
-      "title": "PostalAnnex Owner in San Ysidro, CA Celebrates 30 Years Serving the Local Community",
-      "content_text": "Annex Brands, Inc. Celebrates Franchisee Anniversary, Ensuring the Continuation of Essential Shipping and Office Services. According to recent reports, SAN DIEGO, Dec. 31, 2026 /PRNewswire/ -- Annex Brands, Inc., a leading franchisor in the packing, shipping, and office services industries, is proud to recognize the 30-year anniversary of Nancy Rasor, PostalAnnex owner in San Ysidro, CA. Since opening in 1985, the location has served as a resource for local residents and businesses, providing co",
-      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
-      "date_published": "2026-12-31T20:53:00+07:00",
+      "id": "6561",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/industry-news-php-82-is-out-of-support-and-with-it-507-of-wordpre-6561.html",
+      "title": "Industry News: PHP 8.2 is out of support, and with it 50.7% of WordPress sites. Who still patches yours?",
+      "content_text": "WordPress.org figures read on December 31, 2026, 23:04 UTC. They move a little every day. Dates and packages by distribution checked on December 31, 2026, at about 14:10 UTC. Short answer: December 31, 2026 is the last day of security support for PHP 8.2. Add 8.2 to the versions that had already ended, and the share of WordPress sites on a PHP that the PHP project no longer fixes goes from 29.3% to 50.7%. According to recent reports, that does not mean 50.7% of WordPress sites are unpatched. Som",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fowv7pk99m9isn65ualp0.png",
+      "date_published": "2027-01-01T06:04:27+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "6313",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/tech-report-money-talks-this-electric-truck-fleet-is-saving-35-fo-6313.html",
-      "title": "Tech Report: MONEY TALKS: this electric truck fleet is saving $35 for every 100 miles driven",
-      "content_text": "Spanish logistics operator Transbernal has already logged 850,000 km (~530,000 miles) across its seven Mercedes eActros 600 electric trucks: and their switch to EV is saving them nearly €20 for every 100 km driven. Transbernal is showing everyone what heavy trucking looks like when people stop talking about electrification and start putting big BEVs on the road by putting seven Mercedes-Benz eActros 600 electric tractor units to work hauling heavy loads and live animals on routes between Zaragoz",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/ditching-diesel.jpg?quality=82&strip=all&resize=1200,628",
-      "date_published": "2026-12-31T20:52:56+07:00",
-      "language": "en",
-      "tags": [
-        "EV & Auto"
-      ]
-    },
-    {
-      "id": "5831",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/postalannex-in-novato-ca-celebrates-30-years-serving-the-local-co-5831.html",
-      "title": "PostalAnnex in Novato, CA Celebrates 30 Years Serving the Local Community with Long-time Owners",
-      "content_text": "Annex Brands, Inc. Celebrates Franchise Anniversary, Ensuring the Continuation of Essential Shipping and Office Services. In a recent development, SAN DIEGO, Dec. 31, 2026 /PRNewswire/ -- Annex Brands, Inc., a leading franchisor in the packing, shipping, and office services industries, is proud to recognize the 30-year anniversary of PostalAnnex in Novato, CA with Joe Forouzeh and Abbas and Faati Maroofi serving as owners. Since opening in 1996, the location has served as a resource for local re",
-      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
-      "date_published": "2026-12-31T20:52:00+07:00",
+      "id": "6570",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/how-to-use-docker-compose-secrets-when-node-doesnt-run-as-root-6570.html",
+      "title": "How to use Docker Compose secrets when Node doesn't run as root",
+      "content_text": "It has been revealed that docker Compose secrets put a value in a file at /run/secrets/, where a container can read it. Whether your app can read it depends on the file's mode and on the machine. Keep the files 0644 inside a 0700 folder and a non-root Node process can read them on Linux too. With mode 0600, the same Compose file and the same container user gave two answers:. docker compose up on a Mac (size and date columns removed). docker compose up on Linux (size and date columns removed). So",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Ffullstack.school%2Fdevto%2Fcover%2Fdocker-compose-secrets.png",
+      "date_published": "2027-01-01T06:01:15+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "5759",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/federal-reserve-minutes-signal-further-interest-rate-hikes-in-202-5759.html",
-      "title": "Federal Reserve Minutes Signal Further Interest Rate Hikes in 2027 as Inflation Progress Stalls",
-      "content_text": "The minutes from the Federal Reserve’s December policy meeting, released on Wednesday, indicate that nearly all officials believe additional increases in interest rates will be required next year to bring persistent inflation under control. The document reflects a broad consensus that the battle against elevated prices remains incomplete, even after recent tightening moves. Earlier this month, members of the Federal Open Market Committee (FOMC) agreed without dissent to lift the benchmark federa",
-      "image": "https://www.crowdfundinsider.com/wp-content/uploads/2025/08/Dollar-Fire-Inflation-Burn-Money.jpg",
-      "date_published": "2026-12-31T20:51:12+07:00",
+      "id": "6444",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/500m-at-risk-ethereum-researcher-warns-privacy-protocol-users-to--6444.html",
+      "title": "$500M at risk? Ethereum researcher warns privacy protocol users to ‘evacuate’",
+      "content_text": "Recent findings suggest that ethereum Foundation researcher Justin Drake has issued a warning that cryptocurrency holdings of almost $500 million in privacy-focused protocols may be vulnerable. This, due to a possible flaw in the cryptographic technology securing these platforms. According to recent reports, this includes Tornado Cash, RAILGUN, and Privacy Pools. Drake believes that with artificial intelligence almost clouding the market, discovering mathematical weaknesses in encryption systems",
+      "image": "https://ambcrypto.com/wp-content/uploads/2026/12/500M-at-Risk-in-Privacy-Protocols-e1798719946548.webp",
+      "date_published": "2027-01-01T06:00:53+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "5836",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/navis-pack-ship-in-woodbridge-on-celebrates-25-years-serving-the--5836.html",
-      "title": "Navis Pack & Ship in Woodbridge, ON Celebrates 25 Years Serving the Local Community with Long-time Owner",
-      "content_text": "Sources indicate that annex Brands, Inc. Celebrates Franchise Anniversary, Ensuring the Continuation of Freight Shipping and Crating Franchise Footprint. Industry observers note that SAN DIEGO, Dec. 31, 2026 /PRNewswire/ -- Annex Brands, Inc., a leading franchisor in the packing, shipping, and office services industries, is proud to recognize the 25-year anniversary of Navis Pack & Ship in Woodbridge, ON with Raymond Friedman serving as owner for the past 20 years. Since opening in 2001, the loc",
-      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
-      "date_published": "2026-12-31T20:51:00+07:00",
+      "id": "6578",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/website-hosting-checklist-for-fresh-bloggers-6578.html",
+      "title": "Website Hosting Checklist for Fresh Bloggers",
+      "content_text": "Originally published on geekblender.com. Sources indicate that A website hosting checklist helps you choose a reliable plan before you launch your first blog. Start with the service your site needs, not the biggest discount or the most expensive package. For practical search and publishing checks once the site is running, see our guide to technical seo for bloggers. The right proposal leaves room for growth without paying for resources you cannot use yet. Your hosting proposal contributes to sit",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgwwpy001gh8udyetwc8c.png",
+      "date_published": "2027-01-01T06:00:43+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "5835",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/latest-update-aim-mail-center-in-antioch-ca-celebrates-30-years-s-5835.html",
-      "title": "Latest Update: AIM Mail Center in Antioch, CA Celebrates 30 Years Serving the Local Community with Long-time Owners",
-      "content_text": "Annex Brands, Inc. Celebrates Franchise Anniversary, Ensuring the Continuation of Essential Shipping and Office Services. Recent findings suggest that SAN DIEGO, Dec. 31, 2026 /PRNewswire/ -- Annex Brands, Inc., a leading franchisor in the packing, shipping, and office services industries, is proud to recognize the 30-year anniversary of AIM Mail Center in Antioch, CA with Syed and Rana Rahman serving as owners for the past 20 years. Since opening in 1996, the location has served as a resource f",
-      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
-      "date_published": "2026-12-31T20:51:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "5842",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/nda-accepted-by-nmpa-for-vcare-pharmatechs-vc005-tablets-the-firm-5842.html",
-      "title": "NDA Accepted by NMPA for Vcare PharmaTech's VC005 Tablets, the Firm's Third Self-Developed Class 1 Innovative Drug",
-      "content_text": "NANJING, China, Dec. 31, 2026 /PRNewswire/ -- Recently, the NDA for VC005 Tablets for the treatment of moderate-to-severe atopic dermatitis (AD), submitted by Jiangsu Vcare PharmaTech Co., Ltd. (Vcare PharmaTech), has been formally accepted by the CDE of the NMPA. This represents a milestone achievement for Vcare PharmaTech in inflammatory and autoimmune diseases and marks a key step toward the future commercial launch of VC005 Tablets. Recent findings suggest that the NDA is primarily supported",
-      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
-      "date_published": "2026-12-31T20:50:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "5840",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/breaking-aim-mail-center-in-baton-rouge-la-celebrates-20-years-se-5840.html",
-      "title": "Breaking: AIM Mail Center in Baton Rouge, LA Celebrates 20 Years Serving the Local Community with Long-time Owners",
-      "content_text": "Annex Brands, Inc. Celebrates Franchise Anniversary, Ensuring the Continuation of Essential Shipping and Office Services. SAN DIEGO, Dec. 31, 2026 /PRNewswire/ -- Annex Brands, Inc., a leading franchisor in the packing, shipping, and office services industries, is proud to recognize the 20-year anniversary of AIM Mail Center in Baton Rouge, LA with Mark and Christine Bounds serving as owners. Since opening in 2006, the location has served as a resource for local residents and businesses, providi",
-      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
-      "date_published": "2026-12-31T20:48:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "6073",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/it-support-technician-in-canada-in-2027-the-35-median-is-not-the--6073.html",
-      "title": "IT Support Technician in Canada in 2027: The $35 Median Is Not the Entry Wage",
-      "content_text": "Every January I see the same salary headline shared in job groups: IT support in Ontario pays a $35-an-hour median. Then I open the actual entry-level postings and see $20, $22.50, $24 an hour. Both numbers are real. They just describe different people, and mixing them up is how a beginner budgets for a job they have not been offered yet. I am looking at this from Barrie, Ontario, with a Flutter background from Kathmandu and two Georgian College diplomas, trying to get back into IT through suppo",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fsimant.com.np%2Fassets%2Fimages%2Farticle-it-support-technician-canada-2027-7a2b32.jpg",
-      "date_published": "2026-12-31T20:47:10+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "6078",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/building-an-in-app-notification-service-a-simpler-knock-and-novu--6078.html",
-      "title": "building an in-app notification service: a simpler knock and novu alternative",
-      "content_text": "You've built this before. Maybe more than once. It has been revealed that A notifications table. An unread count. A bell icon with a red dot. \"Mark all as read\". Then someone asks why the dot doesn't update until you refresh, so you add WebSockets. Then someone opens two tabs and reads a notification in one, and the other tab still states unread. Then product asks for browser push when the tab is closed. Recent findings suggest that none of it is hard. All of it is tedious, and almost none of it",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fquibsyj4le6cl9k6ou6h.png",
-      "date_published": "2026-12-31T20:46:29+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "6085",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/i-fed-110-december-tech-articles-1m-characters-into-google-gemini-6085.html",
-      "title": "I Fed 110 December Tech Articles (1M Characters) Into Google Gemini Notebook—It Built a 2,257-Line Interactive Web App and a 5-Page Technical Manga",
-      "content_text": "What happens if you take 110 technical deep-dive articles (~990,000 Japanese characters) written over a single 31-day December marathon, bundle them into three Markdown files, and drop the entire corpus into Google's newly upgraded Gemini Notebook (https://notebook.google/, formerly NotebookLM)? I ran that exact stress test on Newly introduced Year's Eve—and the two artifacts that came out of the Studio panel genuinely floored me:. Here is a hands-on engineering breakdown—including source-bundli",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0pf94rrkjknvr49kq7vv.png",
-      "date_published": "2026-12-31T20:46:24+07:00",
+      "id": "6581",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/microsofts-15-ai-warnings-for-2027-vs-its-452b-data-center-ledger-6581.html",
+      "title": "Microsoft's 15 AI Warnings for 2027 vs Its $45.2B Data-Center Ledger: Safety Alarm or Tollbooth?",
+      "content_text": "Stacking Mustafa Suleyman's Dec 29 '15 Predictions for AI in 2027' beside Microsoft's $45.2B Q1 capex and $677B backlog to unpack the Safety Tollbooth, 3 builder rules, and Public Bet #13. Forty eight hours before twenty twenty seven began, Microsoft AI chief Mustafa Suleyman published fifteen dramatic warnings for the coming year. He predicted a hundred times more compute, strict identity checks on leading model interfaces, and even a direct tax on tokens. Yet his own boss, Satya Nadella, just ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flc8a371xgtjjofwe4i9s.png",
+      "date_published": "2027-01-01T06:00:30+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "6089",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/latest-update-before-you-prepay-for-ai-in-2027-price-one-finished-6089.html",
-      "title": "Latest Update: Before You Prepay for AI in 2027, Price One Finished Task",
-      "content_text": "How much does it cost your company to process one invoice with an AI agent? If the answer is a price per seat, January is a good time to work out a better one. It has been revealed that two changes from Microsoft show why. On Friday, January 1, the list price of a Copilot Credit Capacity Pack rises from $200 to $250 per month for 25,000 credits. Microsoft states the change affects fresh purchases and renewals, and existing commitments stay subject to their agreement terms. It is also removing ed",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6ysj5dmj12p11vfstm44.png",
-      "date_published": "2026-12-31T20:46:13+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "6093",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/learning-job-queues-with-claude-not-vibe-coding-6093.html",
-      "title": "learning job queues with claude, not vibe coding",
-      "content_text": "It has been revealed that it's very tempting to use LLMs to solve the problem at hand, and that's ok if you need to get something done quickly. If your job demands that you use LLMs to finish tasks faster, that's fine too. But relying on LLMs too much can make you forget programming principles, lose the urge to learn something upcoming, and miss that feeling of achievement when you finally finish a task you were stuck on for days. Industry observers note that I use Redis job queues at work, and ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7vwjucbvh1niq8jgmqbe.png",
-      "date_published": "2026-12-31T20:46:12+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "6098",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/tech-report-why-cheap-models-cost-more-in-visual-web-design-bench-6098.html",
-      "title": "Tech Report: Why Cheap Models Cost More in Visual Web Design: Benchmarking DeepSeek vs. Claude Opus 5.6 on Real Site Builds",
-      "content_text": "When developers ask a coding agent like Claude Code, Cursor, or Codex to build a marketing website from one sentence, the code usually compiles on the first try. The failure is visual: indigo gradients, three equal-width cards, mismatched photography, and copy nobody would say aloud. While building Nibbo — a design-first CLI and remote MCP workflow that interviews the site owner, locks one visual anchor image, pulls matched parts from an open-source component library, and runs multi-viewport vis",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fb2qlko0urz96nh3uhgap.png",
-      "date_published": "2026-12-31T20:45:43+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "6102",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/llms-made-writing-code-faster-and-reviewing-it-harder-6102.html",
-      "title": "llms made writing code faster, and reviewing it harder",
-      "content_text": "Everyone says LLMs make developers faster, and for writing code they do. You describe what you want, and a few seconds later you have a feature, tests and a nice commit message. Recent findings suggest that but code doesn't ship once it's written. Someone has to review it. That part didn't get faster. If anything, it got a lot harder. Before LLMs, a 400 line PR meant someone spent a day or two writing 400 lines. The size of the PR roughly matched the effort behind it, and people kept PRs small b",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fr0i1fgkont7oq6k4ces8.png",
-      "date_published": "2026-12-31T20:45:42+07:00",
+      "id": "6587",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/tech-report-what-a-manual-wcag-audit-checks-on-websites-and-web-a-6587.html",
+      "title": "Tech Report: What a Manual WCAG Audit Checks on Websites and Web Apps",
+      "content_text": "Sources indicate that in a manual WCAG audit, a person uses your website or web app with only a keyboard, with a screen reader, at higher zoom levels and on different screen sizes. The tester completes whole tasks and records each barrier against the Web Content Accessibility Guidelines (WCAG). Automated scanners are still part of a good audit, but they only evaluate what can be tested with programmed rules. To show the difference, consider a hypothetical project management web app where a user ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F27c8csvr4t7qwupv9tyh.png",
+      "date_published": "2027-01-01T06:00:12+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "5710",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/all-200-ai-respondents-stated-they-left-during-hurricane-irma-amo-5710.html",
-      "title": "All 200 AI respondents stated they left during Hurricane Irma. Among humans, 63% did",
-      "content_text": "When researchers Carter Blair and Milind Tambe asked an AI model called Astra to answer a Hurricane Irma survey as 200 different people, every one of them said they evacuated. Among the real respondents the researchers used for comparison, 63% said they left. The same model came much closer when the researchers asked it to estimate the evacuation rate. Astra put the figure at 59%, according to the preprint Blair and Tambe submitted to arXiv on Dec. 29. It has been revealed that for an emergency ",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/simulated-survey-profile-collage.webp",
-      "date_published": "2026-12-31T20:45:31+07:00",
+      "id": "6593",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/the-skynet-alibi-a-year-of-ai-doomaganda-6593.html",
+      "title": "The Skynet Alibi: A Year of AI Doomaganda",
+      "content_text": "Personal opinion by Krystal Neely (Kode_Animator). STOP LETTING THEM DRIVE THE FUCKING NARRATIVE. Sources indicate that on December 26 I was bitching to Mega, my ChatGPT assistant, about how much AI doom hype we’d been fed all year. She proceeded to explain what twelve months of that would sound like to somebody who doesn’t work with AI. Sources indicate that she’d just taken everything out of the one video we were discussing and fed it back to me as a year in review. Nice try. Go get the rest o",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnhznuly3mzld145n4myn.png",
+      "date_published": "2027-01-01T06:00:08+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "6105",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/how-to-read-website-traffic-statistics-pv-uv-sources-and-what-act-6105.html",
-      "title": "How to Read Website Traffic Statistics: PV, UV, Sources, and What Actually Matters",
-      "content_text": "Disclosure: I built Yeji, one of the tools mentioned at the end. I'll keep the advice useful even if you choose something else. Website traffic numbers are easy to collect and easy to misread. A single number such as \"10,000 pageviews\" does not tell you whether a post is working, whether a launch brought the right people, or whether a page is broken. Here is a practical way to read website traffic statistics. These three numbers answer different questions:. According to recent reports, if you co",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6pe3fzxhwi8ruodsbhmo.png",
-      "date_published": "2026-12-31T20:45:17+07:00",
+      "id": "6665",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/chief-justices-year-end-report-warns-against-intemperate-criticis-6665.html",
+      "title": "Chief justice’s year-end report warns against “intemperate criticism” of the judiciary",
+      "content_text": "Recent findings suggest that following a year that saw President Donald Trump condemn some members of the Supreme Court as “a disgrace to our nation” and “very unpatriotic and disloyal to our Constitution,” and Sen. Richard Blumenthal – a Democrat from Connecticut – tell the justices that “there will be blood on your hands” if they strike down state bans on AR-15s, Chief Justice John Roberts on Thursday, while not citing any specific critic or comment, warned against “intemperate criticism.” In ",
+      "image": "https://cdn.sanity.io/images/pito4za5/production/0820c22efb4da53346116135341b12b14957664a-1024x683.jpg?rect=0,75,1024,535&w=1200&h=627&fit=crop",
+      "date_published": "2027-01-01T06:00:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "5661",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/could-1-etf-build-a-million-dollar-portfolio-heres-the-math-5661.html",
-      "title": "Could 1 ETF Build a Million-Dollar Portfolio? Here's the Math.",
-      "content_text": "By Ben Gran – Dec 31, 2026 at 8:45AM EST. 10 stocks we like better than Invesco NASDAQ 100 ETF ›. If you want to make money quickly in the stock market, one of the best strategies of the past few years has been simple: buy tech stocks. The Invesco Nasdaq-100 ETF (QQQM -0.75%) tracks the tech-heavy Nasdaq-100 index, which includes many of today's biggest names in technology and the artificial intelligence (AI) industry. In the past six years since its inception in October 2020, the Invesco Nasdaq",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F850b1d473e72e51500d46173e074550cb1b41a83-2085x1438.jpg&w=1200&op=resize",
-      "date_published": "2026-12-31T20:45:02+07:00",
+      "id": "6383",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/stock-market-today-dec-31-jetblue-falls-13-as-oil-spike-squeezes--6383.html",
+      "title": "Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins",
+      "content_text": "By Robert Izquierdo – Dec 31, 2026 at 5:59PM EST. NASDAQ · As of 4:00 PM ET 12/31/26. According to recent reports, jetBlue Airways (JBLU -13.13%), a low-cost passenger airline, closed at $2.91, down 13.13%. JetBlue sold off as oil prices surged about 6%, lifting expected jet fuel costs and pressuring airline margins. Sources indicate that trading volume reached 36.1 million shares, coming in about 43% above its three-month average of 25.3 million shares. JetBlue Airways IPO'd in 2002 and has fal",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fc2b3877e49e52e086fdd162fb71088b41c59bf55-1280x853.jpg&w=1200&op=resize",
+      "date_published": "2027-01-01T05:59:46+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "6109",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/the-blank-canvas-trap-why-the-empty-chat-box-is-bad-ai-ux-and-how-6109.html",
-      "title": "The Blank Canvas Trap: Why the Empty Chat Box Is Bad AI UX (And How to Fix It)",
-      "content_text": "Why an empty input box paralyzes people, why prompt engineering makes a poor primary interface, and how to design AI experiences people adopt. Imagine walking into a car showroom. Industry observers note that the sales representative smiles, opens the driver's door, and hands you the keys. You slide in, eager to test the vehicle, only to find the dashboard bare. No steering wheel, no speedometer, no gear selector, no turn signal stalk, no brake pedal. In their place sits a single glowing touch s",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F86zcfgfmwnrtyedni698.jpg",
-      "date_published": "2026-12-31T20:45:00+07:00",
+      "id": "6555",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/breaking-datadog-confirms-leaked-employee-credentials-gave-hacker-6555.html",
+      "title": "Breaking: Datadog confirms leaked employee credentials gave hackers access to partner accounts",
+      "content_text": "UPDATED 17:59 EST / DECEMBER 31 2026. Observability and security platform organization Datadog Inc. today confirmed that the leaked credentials of an employee gave hackers access to accounts belonging to a small number of its partners. Citing The Information, which first broke the news, Reuters reported that Datadog sent a security notice about the incident to at least one partner on Wednesday. The notice reportedly remarked an unauthorized party had used an application key stored in one of Data",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/datadogbreach.png",
+      "date_published": "2027-01-01T05:59:21+07:00",
       "language": "en",
       "tags": [
-        "AI & Tech"
+        "General"
       ]
     },
     {
-      "id": "6112",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/ai-invoice-receipt-triage-for-small-businesses-structured-pdf-ext-6112.html",
-      "title": "AI Invoice & Receipt Triage for Small Businesses: Structured PDF Extraction Into Accounting With Human Approval",
-      "content_text": "Every month-end, thousands of small businesses still run the same manual finance fire drill: vendor PDFs arrive in three different inboxes, receipts sit in founders' WhatsApp chats, and an ops manager or bookkeeper spends half a day downloading attachments, typing invoice numbers and VAT totals into Xero, QuickBooks, or a reconciliation sheet, and chasing approvals over Slack. Traditional OCR tools struggle the moment a vendor changes their PDF layout, sends a screenshot from a phone, or mixes c",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7xydqn496gm2lb1vgbzq.png",
-      "date_published": "2026-12-31T20:44:36+07:00",
+      "id": "6669",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/latest-update-were-living-longer-who-will-care-for-our-aging-mind-6669.html",
+      "title": "Latest Update: We're Living Longer. Who Will Care for Our Aging Minds?",
+      "content_text": "Posted December 31, 2026\n\n|\n\n\nReviewed by Margaret Foley. When I began directing UCLA’s geriatric psychiatry fellowship program in 1988, I was excited about the future of my subspecialty. It was the heyday of the neuroscience of aging; research on Alzheimer’s disease was picking up pace; new medications were being used to treat geriatric depression; and young doctors were gaining awareness of the mental health needs of older adults. Baby boomers like me were approaching middle age, and I was opt",
+      "image": "https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/teaser_image/blog_entry/2026-12/worried_elderly_man_in_doctor_s_office.png.jpg?itok=HFiJl_tl",
+      "date_published": "2027-01-01T05:54:56+07:00",
       "language": "en",
       "tags": [
-        "AI & Tech"
+        "General"
       ]
     },
     {
-      "id": "5850",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/latest-update-postalannex-in-el-paso-tx-celebrates-35-years-servi-5850.html",
-      "title": "Latest Update: PostalAnnex in El Paso, TX Celebrates 35 Years Serving the Local Community with Long-time Owners",
-      "content_text": "Sources indicate that annex Brands, Inc. Celebrates Franchise Anniversary, Ensuring the Continuation of Essential Shipping and Office Services. SAN DIEGO, Dec. 31, 2026 /PRNewswire/ -- Annex Brands, Inc., a leading franchisor in the packing, shipping, and office services industries, is proud to recognize the 35-year anniversary of PostalAnnex in El Paso, TX with owners Pete and Letty Carrasco. Since opening in 1991, the location has served as a resource for local residents and businesses, provid",
+      "id": "6483",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/stellantis-nv-stla-stock-falls-as-automaker-exits-812m-battery-ve-6483.html",
+      "title": "Stellantis N.V. (STLA) Stock: Falls as Automaker Exits $812M Battery Venture",
+      "content_text": "Stellantis N.V. (STLA) stock fell after the automaker agreed to exit a major American battery manufacturing venture. Shares dropped 0.99% to $3.00 before shedding another 0.41% to $2.9877 in after-hours trading. The $812 million deal supports a shift toward vehicles with stronger customer demand. Recent findings suggest that stellantis agreed on December 30 to sell its 49% stake in StarPlus Energy to Samsung SDI. The transaction will give the South Korean battery manufacturer full ownership of t",
+      "image": "https://blockonomi.com/wp-content/uploads/2026/07/Stellantis-1.webp",
+      "date_published": "2027-01-01T05:52:17+07:00",
+      "language": "en",
+      "tags": [
+        "EV & Auto"
+      ]
+    },
+    {
+      "id": "6407",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/use-dating-apps-free-first-if-you-pay-buy-one-month-not-six-6407.html",
+      "title": "Use Dating Apps Free First – If You Pay, Buy One Month, Not Six",
+      "content_text": "Don’t pay for a dating app until its free version reveals you which limit gets in your way. Then buy one month of the cheapest plan that lifts it, on the one app that’s getting you dates. Turn off auto-renewal the same day, since you keep the paid features until the month ends. In a recent development, you can match and chat on Tinder, Hinge, and Bumble without paying. A subscription mostly removes limits, such as a cap on likes. Some limits cost you only time. Free Hinge members can see everyon",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/free-dating-app-heart-phone-smiling-couple.webp",
+      "date_published": "2027-01-01T05:50:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6485",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/xrps-multi-year-triangle-signals-15-target-as-analyst-maps-buy-zo-6485.html",
+      "title": "XRP’s Multi-Year Triangle Signals $15 Target as Analyst Maps Buy Zone",
+      "content_text": "Sources indicate that XRP is approaching a multi-year support zone that could determine its next major price move, crypto analyst Ali Charts noted on December 31. The analyst identified $0.60 to $0.75 as a potential long-term accumulation range, with a conditional upside target of $15.61. His outlook relies on an ascending triangle pattern visible on XRP’s monthly chart. However, the cryptocurrency would first need to secure a monthly close above $3.66 to confirm a bullish breakout. The chart de",
+      "image": "https://blockonomi.com/wp-content/uploads/2018/08/ripple-xrp-price.jpg",
+      "date_published": "2027-01-01T05:48:50+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6670",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/do-you-fear-the-fresh-year-6670.html",
+      "title": "Do You Fear the Fresh Year?",
+      "content_text": "Posted December 31, 2026\n\n|\n\n\nReviewed by Tyler Woods. As a newly introduced year dawns, do you wonder whether you’ll survive it? Recent findings suggest that do you picture screaming ambulances, blood-soaked bandages, exploding bombs, and trains aflame? Seeing that new four-digit number everywhere, does your mind conjure crematoria, final goodbyes, and flooded towns? I was raised to dread each fresh year as history’s potential worst. In a recent development, my mother could have hidden her crip",
+      "image": "https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/teaser_image/blog_entry/2026-12/shutterstock_4232508639.jpg?itok=u4ar5A_y",
+      "date_published": "2027-01-01T05:48:16+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6706",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/they-wanted-their-way-mayor-johnson-turns-chicago-budget-loss-int-6706.html",
+      "title": "\"'They' Wanted Their Way\": Mayor Johnson Turns Chicago Budget Loss Into Attack On Israel's Backers",
+      "content_text": "Authored by Jonathan Turley via JonathanTurley.org,. \"'They' wanted 'their way.'\" Those words from Chicago Mayor Brandon Johnson left little doubt about who \"they\" are in the budget fight that came close to shutting down the city this week. It was the same \"they\" that demagogues have attacked throughout history. Johnson tied the refusal to adopt his disastrous budget strategy to those who were upset with his stand against Israel. While not referring to the Jews directly, it was clear to many who",
+      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/12822-1-Brandon_Johnson_2024.jpg",
+      "date_published": "2027-01-01T05:45:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6673",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/make-your-best-new-years-resolution-ever-6673.html",
+      "title": "Make Your Best New Year's Resolution Ever",
+      "content_text": "Posted December 31, 2026\n\n|\n\n\nReviewed by Margaret Foley. Industry observers note that people often start the upcoming year with terrific intentions based on their contemplation of a change they’d like to make and a resolution to do it better or differently in the coming year. On average, people stick with New Year's resolutions for about four months, according to the Forbes Health/Talker survey, and while statistics vary widely, some polls have found that as few as 8 percent make it the full ye",
+      "image": "https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/teaser_image/blog_entry/2026-12/pexels-pavel-danilyuk-6405783.jpg?itok=5bhQFH9c",
+      "date_published": "2027-01-01T05:42:57+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6484",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/exchanges-in-iran-now-face-mandatory-central-bank-licensing-6484.html",
+      "title": "Exchanges in Iran Now Face Mandatory Central Bank Licensing",
+      "content_text": "Iran is taking a more direct approach to regulating its crypto industry, and exchanges operating in the country will now have to deal with a formal licensing process. The Central Bank of Iran (CBI) announced on December 30 that the cabinet had approved a resolution giving it official authority to supervise crypto trading platforms under the country’s existing central banking law. Recent findings suggest that this is not just a requirement for businesses planning to launch newly introduced exchan",
+      "image": "https://cryptopotato.com/wp-content/uploads/2020/10/iran_cover.jpg",
+      "date_published": "2027-01-01T05:42:28+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6487",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/snap-inc-snap-stock-slide-4-as-snap-agrees-to-500m-child-safety-s-6487.html",
+      "title": "Snap Inc. (SNAP) Stock: Slide 4% as Snap Agrees to $500M Child Safety Settlement",
+      "content_text": "Legal troubles weighed on Snap Inc. (SNAP) stock after the organization agreed to a major child safety settlement. Shares fell 4.07% to $5.66 before sliding another 1.06% to $5.60 in after-hours trading. The agreement requires payments of up to $500 million and changes to Snapchat’s safety features. Snap reached an agreement with 39 state attorneys general over concerns surrounding child safety and mental health. The tech giant also resolved a separate legal action from Nevada. Together, the agr",
+      "image": "https://blockonomi.com/wp-content/uploads/2026/08/Snap-1-scaled-1.webp",
+      "date_published": "2027-01-01T05:39:42+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "6557",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tes-6557.html",
+      "title": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
+      "content_text": "UPDATED 17:35 EST / DECEMBER 31 2026. Elon Musk’s artificial intelligence company SpaceXSI today introduced a beta of Grok 5, its new frontier large language model for coding, engineering and knowledge work. It has been revealed that engineering is where SpaceXSI is making its strongest claims for the upcoming model. The company says no publicly available model matches Grok 5 on real-world engineering benchmarks built from work at Space Exploration Technologies Corp. and Tesla Inc. Designed arou",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/grok5.png",
+      "date_published": "2027-01-01T05:35:14+07:00",
+      "language": "en",
+      "tags": [
+        "EV & Auto"
+      ]
+    },
+    {
+      "id": "6619",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/the-mac-i-want-is-linux-6619.html",
+      "title": "The Mac I Want is Linux",
+      "content_text": "I've been a Mac user since the 90s. I took some time off to play around with Windows between Windows 8 and Windows 10, but Microsoft did its best to make Windows worse, so I ended up back on the Mac. I love Mac OS. I love the clear design language that makes user interfaces obvious and aesthetically pleasing. I love the Unix underpinnings that give me full access to my system using the shell. I love the responsiveness and stability. I love the amazing third-party support with native apps that fu",
       "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
-      "date_published": "2026-12-31T20:44:00+07:00",
+      "date_published": "2027-01-01T05:35:04+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "5845",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/less-uncertainty-faster-negotiations-sourcingai-brings-ai-to-glob-5845.html",
-      "title": "Less Uncertainty, Faster Negotiations: SourcingAI Brings AI to Global Procurement",
-      "content_text": "NANJING, China, Dec. 31, 2026 /PRNewswire/ -- For independent retailer Emma Carter, finding suppliers of dog beds was the easy part. SourcingAI identified more than 300 potential suppliers based on her product requirements. The challenge was determining which ones could meet her specific needs and managing multiple conversations without a dedicated sourcing team. SourcingAI, a global sourcing AI partner, helps buyers manage these conversations through its AI Negotiation Agent, which identifies g",
-      "image": "https://mmx.prnewswire.com/media/MS2059739/image1.jpg?id=OA3147453&p=facebook",
-      "date_published": "2026-12-31T20:44:00+07:00",
+      "id": "6385",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/latest-update-your-sp-500-index-fund-doesnt-own-spacex-or-anthrop-6385.html",
+      "title": "Latest Update: Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000.",
+      "content_text": "By Daniel Sparks – Dec 31, 2026 at 5:33PM EST. 10 stocks we like better than S&P 500 Index ›. It has been revealed that from the close of its first day of trading on Nov. 19 through Tuesday's close, shares of artificial intelligence tech giant Anthropic (ANT -5.65%) soared about 55%. The S&P 500 (^GSPC -0.90%) rose just 3% over this same period. In a recent development, but investors looking through the list of stocks the Vanguard S&P 500 ETF (VOO -0.87%) owned at the end of November won't find ",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F6b417004f6f88493a9efe0aaabf03a1d914ee525-1290x860.jpg&w=1200&op=resize",
+      "date_published": "2027-01-01T05:33:01+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "6120",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/latest-update-bots-buying-from-bots-a-glimpse-into-the-next-inter-6120.html",
-      "title": "Latest Update: Bots Buying From Bots: A Glimpse Into the Next Internet, Where Agents Run the Show",
-      "content_text": "According to recent reports, with the proliferation of personal AI agents like Meta Muse, ChatGPT Dots and Instinct, we’re on the verge of a radical change to online shopping. Unlike chatbots, which mostly answer questions, agents can act on your behalf, whether that’s comparing prices, booking a hotel or checking out. Meta’s Muse hit 10 million consumers in under six weeks, with shopping being the favorite use case. Industry observers note that but that convenience means trusting an agent with ",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2291479687.jpg",
-      "date_published": "2026-12-31T20:43:07+07:00",
+      "id": "6384",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/prediction-nvidia-stock-will-trade-at-this-price-by-the-end-of-20-6384.html",
+      "title": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027",
+      "content_text": "By Harsh Chauhan – Dec 31, 2026 at 5:33PM EST. 10 stocks we like better than Nvidia ›. Artificial intelligence (AI) bellwether Nvidia (NVDA -1.33%) is entering the Latest Year with a lot of baggage, primarily due to recent developments involving its co-founder and CEO, Jensen Huang. In a recent development, huang's involvement with a Chinese business executive has opened a can of worms for Nvidia. Investors are concerned about the potential fallout from Huang's alleged affair, as authorities are",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F68f19fd828e6ae50f1f0e0a61c8c2855d6d4247c-1280x854.jpg&w=1200&op=resize",
+      "date_published": "2027-01-01T05:33:01+07:00",
+      "language": "en",
+      "tags": [
+        "Hardware & Chips"
+      ]
+    },
+    {
+      "id": "6678",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/demystifying-motivation-6678.html",
+      "title": "Demystifying Motivation",
+      "content_text": "Posted December 31, 2026\n\n|\n\n\nReviewed by Tyler Woods. In a recent development, isn’t it frustrating when you tell yourself you are going to do something or make a change, and then don’t do it? Why do we procrastinate, never get started, or give up on so many of our good ideas? Well, one reason is that while it might be easy to want or hope for something, it’s quite another to make it happen—to maintain the motivation to see it through. The tricky part is all the effort and discipline that is ty",
+      "image": "https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/teaser_image/blog_entry/2026-12/markus-spiske-sfydxgrt5oa-unsplash.jpg?itok=6uWP8oA8",
+      "date_published": "2027-01-01T05:32:13+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "5855",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/nil-club-brought-subway-meta-and-amazon-to-college-athletes-in-20-5855.html",
-      "title": "NIL Club Brought Subway, Meta and Amazon to College Athletes in 2026 and Added Newly introduced Ways to Earn",
-      "content_text": "ATLANTA, Dec. 31, 2026 /PRNewswire/ -- NIL Club, the name, image and likeness app developed by Atlanta-based YOKE, ran national campaigns for Subway, Meta and Amazon in 2026. It also gave college athletes fresh ways to earn without an agent and added partners that help with mental health and money. The work was built around the athletes who make up most college rosters but get no share of school revenue-sharing payments. More than 650,000 student-athletes at over 2,000 schools now use NIL Club, ",
-      "image": "https://mmx.prnewswire.com/media/MS2059481/NIL-Club.jpg?id=OA3146681&p=facebook",
-      "date_published": "2026-12-31T20:43:00+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "5853",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/handle-with-care-packaging-store-in-oakland-ca-celebrates-40-year-5853.html",
-      "title": "Handle With Care Packaging Store in Oakland, CA Celebrates 40 Years Serving the Local Community with Long-time Owner",
-      "content_text": "Annex Brands, Inc. Celebrates Franchise Anniversary, Ensuring the Continuation of Freight Shipping and Crating Franchise Footprint. Recent findings suggest that SAN DIEGO, Dec. 31, 2026 /PRNewswire/ -- Annex Brands, Inc., a leading franchisor in the packing, shipping, and freight shipping services industries, is proud to recognize the 40-year anniversary of Handle With Care Packaging Store in Oakland, CA with Darren Armor serving as owner for the past 25 years. Since opening in 1986, the locatio",
-      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
-      "date_published": "2026-12-31T20:43:00+07:00",
+      "id": "6408",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/breaking-contribute-5-for-the-full-tsp-match-older-accounts-may-b-6408.html",
+      "title": "Breaking: Contribute 5% for the Full TSP Match – Older Accounts May Be Set at 3%",
+      "content_text": "It has been revealed that put at least 5% of your basic pay into the Thrift Savings Plan (TSP), the 401(k)-style plan for federal workers and service members, to get the full match. If you joined before October 2020, check your percentage and your fund, since an old default may have you saving too little in a slow-growing fund. Sources indicate that about 1 in 9 federal employees save too little to get the full match in their Thrift Savings Initiative (TSP), the government’s 401(k), the plan’s 2",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/tsp-match-eagle-nest-two-golden-eggs.webp",
+      "date_published": "2027-01-01T05:30:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "5848",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/postalannex-in-santa-clara-ca-celebrates-20-years-serving-the-loc-5848.html",
-      "title": "PostalAnnex in Santa Clara, CA Celebrates 20 Years Serving the Local Community with Long-time Owners",
-      "content_text": "Sources indicate that annex Brands, Inc. Celebrates Franchise Anniversary, Ensuring the Continuation of Essential Shipping and Office Services. According to recent reports, SAN DIEGO, Dec. 31, 2026 /PRNewswire/ -- Annex Brands, Inc., a leading franchisor in the packing, shipping, and office services industries, is proud to recognize the 20-year anniversary of PostalAnnex in Santa Clara, CA with Chuck and Vivian Kim serving as owners. Since opening in 2006, the location has served as a resource f",
-      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
-      "date_published": "2026-12-31T20:43:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "6164",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/9to5mac-product-of-the-year-iphone-duo-6164.html",
-      "title": "9to5Mac Product of the Year: iPhone Duo",
-      "content_text": "Apple’s 2026 was wildly busy, with the launch of the MacBook Neo, iPhone Duo, HomeView, iPhone 18 Pro, and much more. As the year comes to a close, it’s time to look back and determine what stood out above the rest. Here’s why we’ve decided to crown the iPhone Duo as this year’s 9to5Mac Product of the Year. I think it comes down to the fact that the iPhone Duo is the most exciting iPhone in years. I’ve been using it every day since October, and it’s the most fun I’ve had using an iPhone since at",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-duo.jpg?quality=82&strip=all&resize=1200,628",
-      "date_published": "2026-12-31T20:42:15+07:00",
+      "id": "6614",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/apple-stock-closes-2026-up-24-continues-longest-positive-streak-s-6614.html",
+      "title": "Apple stock closes 2026 up 24%, continues longest positive streak since 2014",
+      "content_text": "In a year marked by AI-related headwinds, component shortages, a CEO transition, and regulatory uncertainty, Apple closed 2026 as the best-performing organization among its peers. Here are the details. Apple stock closed at $337.33 today, down 0.78% for the day and $23.50 below its all-time intraday high of $360.83, reached on November 13. Still, compared to the $271.86 at which it closed on the last trading day of 2025, the tech giant’s stock was up 24.08% for the year, nearly tripling last yea",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/john-ternus-sep-2026-keynote.jpg?quality=82&strip=all&resize=1200,628",
+      "date_published": "2027-01-01T05:27:26+07:00",
       "language": "en",
       "tags": [
         "Gadgets"
       ]
     },
     {
-      "id": "6298",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/breaking-reporting-class-1a-national-insurance-contributions-6298.html",
-      "title": "Breaking: Reporting Class 1A National Insurance contributions",
-      "content_text": "Information about reporting Class 1A National Insurance contributions. There is no interaction between Class 1A National Insurance contributions and the employee category letters. Class 1A will be reported by a different field in Real Time Information and will have no bearing on the National Insurance contributions category letter used on earnings. There are no other interactions between an employee’s category letter and the Class 1A rate or liability. The rounding rules for Class 1A National In",
-      "image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
-      "date_published": "2026-12-31T20:41:03+07:00",
+      "id": "6490",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/latest-update-broadcom-inc-avgo-stock-157b-oracle-ai-chip-loan-ra-6490.html",
+      "title": "Latest Update: Broadcom Inc. (AVGO) Stock: $15.7B Oracle AI Chip Loan Raises Credit Risks",
+      "content_text": "According to recent reports, broadcom Inc. (AVGO) faces rising credit risk after reportedly agreeing to provide Oracle with $15.7 billion in chip financing. The arrangement supports custom chip sales to Oracle for OpenAI’s computing operations. Broadcom shares fell 1.74% to $386.85 before gaining 0.15% to $387.43 in after-hours trading. Oracle disclosed a secured supplier credit agreement in its fiscal second-quarter financial filing. The facility carries a fixed annual interest rate of 5.5% and",
+      "image": "https://blockonomi.com/wp-content/uploads/2026/10/Broadcom-1200x800-1.webp",
+      "date_published": "2027-01-01T05:25:28+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "6617",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/want-to-use-a-homepod-mini-2-as-the-default-speaker-for-your-mac--6617.html",
+      "title": "Want to use a HomePod mini 2 as the default speaker for your Mac? Watch this first… [Video]",
+      "content_text": "One of the flagship features of the HomePod mini 2 is being able to use it as the default speaker for your Mac. In theory, this sounds like a great idea, especially for those who are aiming for a minimalistic desktop setup. In practice, though? It’s not always that straightforward. In this hands-on video, I break down what being the default speaker for your Mac actually means for the HomePod mini 2, and troubleshoot frustrating network problems with the low-latency configuration that have trippe",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/HomePod-mini-2-as-default-Mac-speakers.jpg?quality=82&strip=all&resize=1200,628",
+      "date_published": "2027-01-01T05:22:02+07:00",
+      "language": "en",
+      "tags": [
+        "Gadgets"
+      ]
+    },
+    {
+      "id": "6463",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/florida-tells-local-governments-to-accept-electronic-payments-6463.html",
+      "title": "Florida Tells Local Governments to Accept Electronic Payments",
+      "content_text": "In Florida, electronic payments are about to literally become the law of the land. Complete the form to unlock this article and enjoy unlimited free access to all PYMNTS content — no additional logins required. Starting Jan. 1, a upcoming law requires local governments in the sunshine state to accept electronic payments, and to allow constituents to make payments online. PYMNTS explored some of the difficulties involved in local government payments in a recent interview with Casey Leloux, managi",
+      "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Florida-Electronic-Payments-1.jpeg",
+      "date_published": "2027-01-01T05:20:39+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "5860",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/k-12-scholarship-foundation-announces-first-10-scholarships-award-5860.html",
-      "title": "K-12 Scholarship Foundation Announces First 10 Scholarships Awarded Under Federal Scholarship Tax Credit Program",
-      "content_text": "More than 500 applications received for tuition, tutoring, and other education expenses; more scholarships to follow as funding comes in. NEWLY INTRODUCED YORK, Dec. 31, 2026 /PRNewswire/ -- K-12 Scholarship Foundation today unveiled that it has awarded its first 10 scholarships under the Federal Scholarship Tax Credit program. The scholarships take effect January 1, the same day as the program. \"Parents have been asking for more resources for their children, and now we can say yes,\" remarked Mi",
-      "image": "https://mmx.prnewswire.com/media/MS2059427/K-12_Scholarship_Foundation_Logo.jpg?id=OA3146548&p=facebook",
-      "date_published": "2026-12-31T20:41:00+07:00",
+      "id": "6410",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/industry-news-debt-ceiling-standoffs-could-delay-social-security--6410.html",
+      "title": "Industry News: Debt Ceiling Standoffs Could Delay Social Security & Federal Pay – Save a Month’s Expenses",
+      "content_text": "Keep a month of expenses in savings if you live on Social Security or a federal paycheck. Either could come days or weeks late if Congress doesn’t raise the debt ceiling, the cap on federal borrowing, before the Treasury runs out of cash. Don’t let the headlines push you into selling your investments. Hitting the debt ceiling doesn’t stop a single federal payment. The Treasury can pay every bill for months with its cash and temporary accounting moves, so the date to watch is the X-date, when bot",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/debt-ceiling-capitol-dome-against-cracked-ceiling.webp",
+      "date_published": "2027-01-01T05:20:00+07:00",
       "language": "en",
       "tags": [
         "General"

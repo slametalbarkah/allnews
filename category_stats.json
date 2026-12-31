@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-31T21:01:14+07:00",
-  "total_articles": 4687,
+  "generated_at": "2027-01-01T06:14:20+07:00",
+  "total_articles": 5063,
   "by_category": {
-    "EV & Auto": 181,
-    "General": 3018,
-    "AI & Tech": 780,
-    "Business & Policy": 507,
-    "Gadgets": 116,
-    "Hardware & Chips": 85
+    "General": 3250,
+    "AI & Tech": 842,
+    "Business & Policy": 550,
+    "EV & Auto": 192,
+    "Hardware & Chips": 92,
+    "Gadgets": 137
   },
   "top_sources": {
     "Forbes": 211,
-    "Com": 143,
-    "CNBC": 135,
-    "Zerohedge": 120,
-    "Fool": 115,
-    "Moneycrashers": 112,
-    "Prnewswire": 93,
-    "Investinglive": 90,
-    "Dev": 74,
-    "Psychologytoday": 72,
-    "Insurancejournal": 70,
-    "Mashable": 70,
-    "Tomsguide": 64,
-    "Pymnts": 63,
-    "Unite": 61
+    "Com": 146,
+    "CNBC": 143,
+    "Zerohedge": 134,
+    "Fool": 130,
+    "Moneycrashers": 127,
+    "Prnewswire": 114,
+    "Investinglive": 97,
+    "Psychologytoday": 87,
+    "Mashable": 81,
+    "Dev": 80,
+    "Insurancejournal": 78,
+    "Pymnts": 73,
+    "Tomsguide": 69,
+    "Unite": 68
   }
 }

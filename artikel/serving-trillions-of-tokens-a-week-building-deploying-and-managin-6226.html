@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serving trillions of tokens a week: Building, deploying, and managing a distributed inference platform with Red Hat AI</title>
+    <meta name="description" content="As enterprises look for ways to contain rising inference bills, Red Hat Global Engineering cut our effective token spend by 40% to 70% by serving open-weig">
+    <meta name="keywords" content="serving, trillions, tokens, week, building, deploying">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews/artikel/serving-trillions-of-tokens-a-week-building-deploying-and-managin-6226.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Serving trillions of tokens a week: Building, deploying, and managing a distributed inference platform with Red Hat AI">
+    <meta property="og:description" content="As enterprises look for ways to contain rising inference bills, Red Hat Global Engineering cut our effective token spend by 40% to 70% by serving open-weig">
+    <meta property="og:image" content="https://www.redhat.com/themes/custom/rhdc/img/red-hat-social-share.jpg">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews/artikel/serving-trillions-of-tokens-a-week-building-deploying-and-managin-6226.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-31T20:56:48+07:00">
+    <meta name="pubdate" content="2026-12-16T05:05:10+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Serving trillions of tokens a week: Building, deploying, and managing a distributed inference platform with Re", "image": ["https://www.redhat.com/themes/custom/rhdc/img/red-hat-social-share.jpg"], "datePublished": "2026-12-16T05:05:10+07:00", "dateModified": "2026-12-31T20:56:48+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews/artikel/serving-trillions-of-tokens-a-week-building-deploying-and-managin-6226.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://slametalbarkah.github.io/allnews/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "Serving trillions of tokens a week: Building, deploying, and managing a distributed inference platform with Re", "item": "https://slametalbarkah.github.io/allnews/artikel/serving-trillions-of-tokens-a-week-building-deploying-and-managin-6226.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Serving trillions of tokens a week: Building, deploying, and managing a distribu?", "acceptedAnswer": {"@type": "Answer", "text": "As enterprises look for ways to contain rising inference bills, Red Hat Global Engineering cut our effective token spend by 40% to 70% by serving open-weight models on our own Red Hat AI platform. Curvebender—a self-managed Engineering Model-as-a-Service (EnMaaS) platform managed in partnership with"}}, {"@type": "Question", "name": "What are the key details about Serving trillions of tokens a week: Building, deploying, and managing a distribu?", "acceptedAnswer": {"@type": "Answer", "text": "Today, we're serving well over a trillion tokens every week, and we've learned first-hand what it takes to scale the platform to meet growing demand while keeping costs down. Moving beyond a self-hosted pilot meant planning GPU capacity for long prompts, keeping interactive response latency predicta"}}]}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2026-12-16T05:05:10+07:00">
+    <meta property="article:modified_time" content="2026-12-31T20:56:48+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Serving trillions of tokens a week: Building, deploying, and managing a distributed inference platform with Red Hat AI">
+    <meta name="twitter:description" content="As enterprises look for ways to contain rising inference bills, Red Hat Global Engineering cut our effective token spend by 40% to 70% by serving open-weig">
+    <meta name="twitter:image" content="https://www.redhat.com/themes/custom/rhdc/img/red-hat-social-share.jpg">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Serving trillions of tokens a week: Building, deploying, and managing a distributed inference platform with Red Hat AI</h1>
+        <div class="meta-line">🌐 Source: <strong>Redhat</strong> &bull; 📅 <time datetime="2026-12-16T05:05:10+07:00">16 Dec 2026, 05:05 (15 days ago)</time> &bull; ⏱️ 10 min read (1933 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Serving trillions of tokens a week: Building, deploying, and managing a distributed inference platform with Red Hat AI%20https://slametalbarkah.github.io/allnews/artikel/serving-trillions-of-tokens-a-week-building-deploying-and-managin-6226.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Serving trillions of tokens a week: Building, deploying, and managing a distributed inference platform with Red Hat AI&url=https://slametalbarkah.github.io/allnews/artikel/serving-trillions-of-tokens-a-week-building-deploying-and-managin-6226.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>As enterprises look for ways to contain rising inference bills, Red Hat Global Engineering cut our effective token spend by 40% to 70% by serving open-weight models on our own Red Hat AI platform.</li><li style='margin-bottom:6px;'>Today, we're serving well over a trillion tokens every week, and we've learned first-hand what it takes to scale the platform to meet growing demand while keeping costs down.</li><li style='margin-bottom:6px;'>Recent findings suggest that through EnMaaS, engineers and teams across Red Hat and IBM access both commercial and self-hosted open-weight models through Red Hat AI gateway, powered by Praxis, an open source proxy framework.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-6226"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-6226"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-6226"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Serving trillions of tokens a week: Building, deploying, and managing a distributed inference platform with Red Hat AI" loading="lazy" src="https://www.redhat.com/themes/custom/rhdc/img/red-hat-social-share.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-6226">As enterprises look for ways to contain rising inference bills, Red Hat Global Engineering cut our effective token spend by 40% to 70% by serving open-weight models on our own Red Hat AI platform. Curvebender—a self-managed Engineering Model-as-a-Service (EnMaaS) platform managed in partnership with IBM Research—uses Praxis AI gateway to give engineers a single key to access both commercial and open-weight models, and  llm-d to serve the platform’s self-hosted models at scale. Just 4 weeks after we published that article, the platform handled nearly a trillion tokens in 3 days, growing over 30% week to week.</p>
+<p>Today, we're serving well over a trillion tokens every week, and we've learned first-hand what it takes to scale the platform to meet growing demand while keeping costs down. Moving beyond a self-hosted pilot meant planning GPU capacity for long prompts, keeping interactive response latency predictable when evaluation jobs use the same GPUs, and rolling out model updates while engineers continue using them. Below we share how we put EnMaaS into production, and where to start with Red Hat AI.</p>
+<p>Recent findings suggest that through EnMaaS, engineers and teams across Red Hat and IBM access both commercial and self-hosted open-weight models through Red Hat AI gateway, powered by Praxis, an open source proxy framework. In the pilot, use shifted from 70% commercial frontier model APIs to 70% internally hosted open-weight models. Teams now rely on the platform for everything from daily work in Red Hat's agentic software development lifecycle (agentic SDLC) to Lightwell, a joint initiative between Red Hat and IBM focused on securing the open source software supply chain.</p>
+<p>Figure 1: Self-hosted models went from 30% to 70% of developer traffic during the EnMaaS pilot.</p>
+<p>To take the platform from pilot to production, we built it around 4 requirements:.</p>
+<p>Red Hat AI makes this possible using a combination of open source solutions to serve open-weight models on shared GPU infrastructure.</p>
+<p>Red Hat AI’s inference capabilities use open source projects like llm-d, KServe, and vLLM to serve models across GPU nodes. llm-d selects model servers based on load and cached prompt context, and vLLM runs the models. Flow control is an llm-d feature that enables multi-tenant inference on shared GPUs by implementing a queueing system with priority and fairness policies.</p>
+<p>Praxis sends each request to either a commercial provider or one of three self-hosted clusters: IBM Cloud, on-premise, and CoreWeave.</p>
+<p>Recent findings suggest that figure 2: The  Red Hat AI gateway cluster connects to self-hosted models on IBM Cloud (H100 GPUs on Red Hat OpenShift), on-premise (H200 GPUs on Red Hat OpenShift), and CoreWeave (GB200 GPUs on CoreWeave Kubernetes Service (CKS)). Praxis also routes to commercial providers and records use in a separate metering service. The IBM Cloud detail demonstrates llm-d, Envoy Proxy and vLLM, with Prometheus, Thanos, and Perses for monitoring.</p>
+<p>Recent findings suggest that we started with the workload requirements. Lightwell runs evaluation jobs that send requests in bursts. Bursts of evaluation requests need to run reliably alongside developers’ long-lived coding sessions, where each turn depends on the model’s previous response. We needed to keep evaluations moving and coding sessions responsive, while reusing the prompt context those agents send from one turn to the next.</p>
+<p>Figure 3: Lightwell evaluation pipelines show brief spikes in prompt tokens per second, while multi-turn coding sessions generate steadier traffic over the same period.</p>
+<p>It has been revealed that our coding agents need to reason across a codebase, carry a change through several files, and revise it when tests expose a problem. Serving a model large enough to handle our workloads requires distributing it across GPU nodes.</p>
+<p>It has been revealed that figure 4: Client requests enter the Kubernetes cluster through Envoy. llm-d’s active-active Endpoint Pickers route requests to separate vLLM prefill and decode groups. Prefill replicas reuse cached context from a peer or CPU memory and pass the KV cache to a decode worker to generate the response.</p>
+<p>Recent findings suggest that for our agentic workloads, each turn of a coding session adds newly introduced input to a prompt that contains much of the same code and conversation history. In one measured week, 2 models on our platform served 1.34 trillion of their 1.4 trillion input tokens from cache. With 96% of input tokens served from cache, preserving context for the next turn became a requirement for our platform.</p>
+<p>According to recent reports, to keep reusable context available as GPU memory fills, we configured vLLM to offload KV cache blocks to CPU memory. On a subsequent turn, llm-d’s cache-aware routing favors a worker that already holds the prompt prefix. When llm-d routes a follow-up request to a less busy worker, that worker fetches the cached prefix from its peer and skips the GPU computation for those tokens. In an llm-d benchmark on gpt-oss-120b, reusing a 48K-token prefix this way cut prefill latency by 88%, from nearly 2 seconds to 235 milliseconds.</p>
+<p>Recent findings suggest that the same distinction between reusing a prompt and processing it again shows up in API pricing, where providers offer models that charge 90% less per input token on a cache hit. On our own platform, reusing a prompt prefix frees GPU capacity for the new input arriving on each turn. When one engine restart temporarily emptied the cache, first-token p90 rose from 1.4 seconds to 18 seconds until the cache was rebuilt, showing why tiered KV cache offloading and cache-aware routing are critical for production.</p>
+<p>It has been revealed that figure 5: Each node has capacity for ~20 million cached tokens in CPU memory, roughly 7 times the ~2.75 million capacity of GPU memory. In one day, GLM-5.3’s prefill engines restored 22.9% of prompt tokens from CPU memory and computed only ~2.5% from scratch. During periods of heavy load, llm-d distributed ~5% of prompts, fetching cached context from a peer via P2P transfer and avoiding recomputation.</p>
+<p>Industry observers note that once teams depended on the platform for daily engineering, we had to protect coding session latency even when evaluation traffic spiked. We also needed to ship model and platform updates with zero downtime.</p>
+<p>When Lightwell releases an evaluation run, its requests draw on the same model capacity as developers’ coding sessions. Evaluations use spare capacity between turns. When demand exceeds capacity, we use llm-d flow control to prioritize requests across teams. The gateway assigns a priority band, and llm-d queues requests by tenant within each band. As demand rose on GLM-5.3, best-effort requests waited for capacity while interactive requests continued to enter service.</p>
+<p>In a recent development, figure 6: The top plot highlights requests per minute for interactive, batch, and best-effort traffic on GLM-5.3 over 10 hours. The bottom plot shows the 90th-percentile time to first token for each group. During the busiest period, interactive latency stayed near 4 seconds while best-effort latency reached 2 minutes or more. Even under heavy load, llm-d’s flow control kept coding sessions responsive by giving interactive requests priority while best-effort requests waited for capacity.</p>
+<p>Sources indicate that tuning our model deployments for mixed traffic required experimentation, benchmarking, and robust observability across the production serving stack. Once the models were serving traffic at scale, platform reliability was the immediate next priority.</p>
+<p>A single llm-d Endpoint Picker was enough to start serving traffic, but a restart or failure could interrupt routing for the whole platform. Platform reliability requires highly available routing, so we moved to active-active Endpoint Pickers. During planned rollouts or unexpected failures, the remaining replicas continue routing new requests.</p>
+<p>As our production deployments grew, llm-d’s active-active Endpoint Picker architecture evolved alongside. Working with the upstream community, we contributed changes to vLLM and llm-d so a restarted picker could rebuild its view of cached context directly from the serving engines. Deploying those changes cut the time to rebuild the picker’s cache index from 70–160 seconds to under 21 seconds in production.</p>
+<p id="sec-mid-6226">Sources indicate that highly available routing was one piece. Three other practices let us keep changing the platform while teams were using it:.</p>
+<p>Recent findings suggest that figure 7: The stacked areas show requests completed per minute by the old revision (gray) and the upcoming revision (red). Both served traffic during the rollout. By about 80 minutes, the new revision handled all completions.</p>
+<p>It has been revealed that that resilience held in production. When a decode group lost all 8 ranks during production traffic, token latency rose 39% but the remaining groups absorbed the work and users saw zero server errors.</p>
+<p>The decisions we made map to configurations you can deploy with Red Hat AI today. Start from the model. The Red Hat AI Inference deployment guide walks through serving a model with llm-d on your infrastructure, the llm-d AI quickstart shows how to route requests across model replicas, and tools like ConfigIQ can give you an initial estimate to start capacity planning.</p>
+<p>In a recent development, coding agents resend long prompts with small additions each turn, and that pattern is why 96% of our input tokens were served from cache. The cache-aware routing recipe indicates how to send follow-up requests to workers that already hold the context, and the prefill and decode recipe shows how to scale the 2 stages independently when long prompts bottleneck prefill.</p>
+<p>Sources indicate that once multiple teams share the platform, flow control determines who waits when demand exceeds capacity. The tuning guide and Red Hat's inference benchmark harness can help you test priorities against your own traffic before you open the platform to more teams.</p>
+<p>Sources indicate that when engineers depend on the service, updates have to happen while it serves. The safe rollouts guide walks through how llm-d drains active streams and routes newly introduced requests to healthy groups during a deployment change. We used this for 46 changes in 30 days with zero downtime.</p>
+<p>Everything we've talked about in this post runs on Red Hat AI, the exact same product you can deploy on your own infrastructure.</p>
+<p>You can get started with a 60-day no-cost trial of Red Hat AI Inference wherever your AI pilots are running (AWS EKS, Microsoft Azure AKS or CoreWeave CKS), or try Red Hat's metal to agent AI platform, Red Hat AI Enterprise, on your cloud of choice.</p>
+<p>Senior Principal Software Engineer and Forward Deployed Engineer.</p>
+<p>Alexa Griffith is a Senior Principal Software Engineer and Forward Deployed Engineer at Red Hat, focused on distributed AI inference, Kubernetes, and open source infrastructure. She contributes to llm-d and KServe, serves as a CNCF TAG Infrastructure Tech Lead, and hosts Alexa’s Input (AI).</p>
+<p>Research Scientist &amp; Architect, IBM Research.</p>
+<p>It has been revealed that maroon Ayoub is a systems engineer at IBM Research focused on distributed AI infrastructure. He co-leads development of llm-d and specializes in scaling LLM inference with Kubernetes-native architectures, caching strategies, and open source integrations.</p>
+<p>Senior Principal Product Manager.</p>
+<p>Sources indicate that naina Singh leads AI Inference Product Strategy at Red Hat, where she works with enterprises running LLM inference in production. She focuses on the operational and economic decisions that determine whether inference runs profitably at scale. She holds two patents and an MBA from UNC Kenan-Flagler.</p>
+<p>The latest on IT automation for tech, teams, and environments.</p>
+<p>Updates on the platforms that free customers to run AI workloads anywhere.</p>
+<p>Explore how we build a more flexible future with hybrid cloud.</p>
+<p>The latest on how we reduce risks across environments and technologies.</p>
+<p>Updates on the platforms that simplify operations at the edge.</p>
+<p>The latest on the world’s leading enterprise Linux platform.</p>
+<p>Inside our solutions to the toughest application challenges.</p>
+<p id="sec-end-6226">The future of enterprise virtualization for your workloads on-premise or across clouds.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="breaking-energy-tech-giant-takes-control-of-it-operations-with-re-6254.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Breaking: Energy tech giant takes control of IT operations with Red Hat Ansible Automation Platform</a></li><li><a href="tech-report-red-hat-investigating-ansible-galaxy-hack-3304.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: Red Hat Investigating Ansible Galaxy Hack</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://www.redhat.com/en/blog/serving-trillions-tokens-week-red-hat-ai" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="13-ways-to-maintain-mental-acuity-as-you-age-with-adhd-1835.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #1835. 13 Ways to Maintain Mental Acuity As You Age with ADHD</a></div>
+        <div><a href="multi-agency-report-emphasises-need-for-sustained-action-on-antim-1766.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #1766. Multi-agency report emphasises need for sustained actio &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="breaking-energy-tech-giant-takes-control-of-it-operations-with-re-6254.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #6254. Breaking: Energy tech giant takes control of IT operations with Red Hat Ansible Automation Platform
+        </a>
+        
+        <a href="breaking-bring-your-own-model-to-ibm-bob-with-red-hat-openshift-a-6261.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #6261. Breaking: Bring your own model to IBM Bob with Red Hat OpenShift AI
+        </a>
+        
+        <a href="industry-news-red-hat-openshift-year-in-review-how-customers-mode-6242.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #6242. Industry News: Red Hat OpenShift year in review: How customers modernized, strengthened, and scaled AI
+        </a>
+        
+        <a href="friday-five-december-25-2026-red-hat-6223.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #6223. Friday Five — December 25, 2026 | Red Hat
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="these-were-the-coolest-wildest-and-strangest-non-car-electric-veh-6309.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6309. These were the coolest, wildest, and strangest non-car electric vehicles I tested this year</a></li><li style="margin-bottom:5px;"><a href="postalannex-owner-in-san-ysidro-ca-celebrates-30-years-serving-th-5828.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5828. PostalAnnex Owner in San Ysidro, CA Celebrates 30 Years Serving the Local Community</a></li><li style="margin-bottom:5px;"><a href="tech-report-money-talks-this-electric-truck-fleet-is-saving-35-fo-6313.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6313. Tech Report: MONEY TALKS: this electric truck fleet is saving $35 for every 100 miles driven</a></li><li style="margin-bottom:5px;"><a href="postalannex-in-novato-ca-celebrates-30-years-serving-the-local-co-5831.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5831. PostalAnnex in Novato, CA Celebrates 30 Years Serving the Local Community with Long-time Owners</a></li><li style="margin-bottom:5px;"><a href="federal-reserve-minutes-signal-further-interest-rate-hikes-in-202-5759.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5759. Federal Reserve Minutes Signal Further Interest Rate Hikes in 2027 as Inflation Progress Stalls</a></li><li style="margin-bottom:5px;"><a href="navis-pack-ship-in-woodbridge-on-celebrates-25-years-serving-the--5836.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5836. Navis Pack &amp; Ship in Woodbridge, ON Celebrates 25 Years Serving the Local Community with Long-time Owner</a></li><li style="margin-bottom:5px;"><a href="latest-update-aim-mail-center-in-antioch-ca-celebrates-30-years-s-5835.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5835. Latest Update: AIM Mail Center in Antioch, CA Celebrates 30 Years Serving the Local Community with Long-time Owners</a></li><li style="margin-bottom:5px;"><a href="nda-accepted-by-nmpa-for-vcare-pharmatechs-vc005-tablets-the-firm-5842.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5842. NDA Accepted by NMPA for Vcare PharmaTech&#x27;s VC005 Tablets, the Firm&#x27;s Third Self-Developed Class 1 Innovative Drug</a></li><li style="margin-bottom:5px;"><a href="breaking-aim-mail-center-in-baton-rouge-la-celebrates-20-years-se-5840.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5840. Breaking: AIM Mail Center in Baton Rouge, LA Celebrates 20 Years Serving the Local Community with Long-time Owners</a></li><li style="margin-bottom:5px;"><a href="it-support-technician-in-canada-in-2027-the-35-median-is-not-the--6073.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6073. IT Support Technician in Canada in 2027: The $35 Median Is Not the Entry Wage</a></li><li style="margin-bottom:5px;"><a href="building-an-in-app-notification-service-a-simpler-knock-and-novu--6078.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6078. building an in-app notification service: a simpler knock and novu alternative</a></li><li style="margin-bottom:5px;"><a href="i-fed-110-december-tech-articles-1m-characters-into-google-gemini-6085.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6085. I Fed 110 December Tech Articles (1M Characters) Into Google Gemini Notebook—It Built a 2,257-Line Interactive Web App and a 5-Page Technical Manga</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

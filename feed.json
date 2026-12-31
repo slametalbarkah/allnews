@@ -5,360 +5,360 @@
   "feed_url": "https://slametalbarkah.github.io/allnews/feed.json",
   "items": [
     {
-      "id": "5017",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine-5017.html",
-      "title": "China just rolled out a massive 25 MW offshore wind turbine",
-      "content_text": "China’s Shanghai Electric has just rolled its first 25-megawatt (MW) offshore wind turbine off the production line – and each turbine is able to have its own energy storage system. The massive wind turbine was manufactured at Shanghai Electric Wind Power’s factory in Shantou, in southeastern China’s Guangdong province. It has been revealed that to give you an idea of just how quickly offshore wind turbines are growing in size, that same factory rolled out an 8 MW prototype in 2019. Seven years l",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Shanghai-Electric-25-MW-wind-turbine.jpg?quality=82&strip=all&resize=1200,628",
-      "date_published": "2026-12-31T06:13:41+07:00",
+      "id": "5563",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/building-a-typescript-jlpt-sectional-cutoff-cefr-2025-japan-hsp-v-5563.html",
+      "title": "Building a TypeScript JLPT Sectional Cutoff, CEFR (2025+) & Japan HSP Visa Points Calculator",
+      "content_text": "If you are a software engineer eyeing Japan's Highly Skilled Professional (HSP / 高度専門職) visa—where hitting 70 points unlocks 3-year Permanent Residency and 80 points unlocks 1-year Permanent Residency—passing JLPT N1 (+15 points) is often the cleanest way to close the gap. Yet every December and July, dozens of applicants post confused screenshots of N1 score reports showing 110 / 180... marked FAIL. Why? Because the JLPT enforces strict sectional minimum cutoffs (19/60 per section on N1–N3, and",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flwgm3e0tkdejtprx0j82.png",
+      "date_published": "2026-12-31T11:58:02+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "5566",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/my-developer-journey-2026-building-digital-products-for-real-peop-5566.html",
+      "title": "My Developer Journey 2026 Building Digital Products for Real People in Tajikistan",
+      "content_text": "2026 was a year of building, experimenting, learning, and turning ideas into real digital products. Throughout the year, I worked on different projects under my independent development brand, Neuronit. My goal was to create useful digital solutions for everyday problems and bring technology closer to people in Tajikistan. Instead of focusing on just one area of software development, I explored several fields, including education, local search, food delivery, mobile applications, financial tools,",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8n3qbv461ljppglbxz6x.png",
+      "date_published": "2026-12-31T11:57:16+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "5568",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/git-and-github-everything-i-wish-i-knew-as-a-beginner-5568.html",
+      "title": "Git and GitHub: Everything I Wish I Knew as a Beginner",
+      "content_text": "Imagine spending hours writing code, making one small change, and suddenly your entire project stops working. You try to undo everything, but you cannot remember exactly what you changed. In a recent development, this is where Git and GitHub come into the picture. Whether you are a computer science student, an aspiring software developer or someone building their first website, understanding these tools can make your coding journey significantly easier. Git is a distributed version control syste",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fen6hqawie67zpoi3igw9.png",
+      "date_published": "2026-12-31T11:56:56+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "5570",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/introduction-to-the-cia-triad-the-foundation-of-cybersecurity-5570.html",
+      "title": "Introduction to the CIA Triad: The Foundation of Cybersecurity",
+      "content_text": "Recent findings suggest that the CIA Triad standing for Confidentiality, Integrity and Availability are foundational model in cybersecurity, guiding organizations in protecting their data and systems from a wide range of threats. Let us explore what the CIA Triad is, why and when it should be used, and identify some real-world scenarios. Recent findings suggest that the CIA Triad is a framework that outlines three main principles essential for securing information. Here are the main three princi",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftg6oe9xgf9n1jo2iiieu.png",
+      "date_published": "2026-12-31T11:56:52+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "5572",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/my-email-automation-said-it-sent-nine-of-ten-never-left-5572.html",
+      "title": "My email automation said it sent. Nine of ten never left.",
+      "content_text": "Yesterday I sent ten cold emails from a webmail account I drive through a browser. Four of the first attempts came back looking successful. One of them was real. I found that out by opening the Sent folder, not by reading the success from my script. According to recent reports, the webmail reuses an open compose window instead of opening a fresh one. My automation clicked \"New Mail\", typed a recipient, set a subject, inserted a body, clicked Send, and read back something that looked like success",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcwktz4dfmgisiowhef4c.png",
+      "date_published": "2026-12-31T11:56:43+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "5574",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/industry-news-i-charted-22-things-i-started-in-2026-building-was--5574.html",
+      "title": "Industry News: I charted 22 things I started in 2026. Building was the easy part.",
+      "content_text": "DEV New Year Challenge Build Submission 🎉. This is a submission for the DEV Upcoming Year Challenge: Build Your 2026 Archive. In a recent development, everything I Started is a timeline of 22 projects from my 2026. Each one is a line. It starts the day the project did, gets thicker in the weeks I was working on it, and ends where I finished it, parked it or shut it off. Click a line and it tells you what happened. Sources indicate that I've worked in IT for more than 20 years, and I build things",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh50c5j4xrudl6qjbn28r.png",
+      "date_published": "2026-12-31T11:56:19+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "5576",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/zigzag-a-native-mac-browser-built-by-a-student-after-arc-shut-dow-5576.html",
+      "title": "Zigzag, a native Mac browser built by a student after Arc shut down",
+      "content_text": "The Browser Company will shut down Arc on December 22. A high school student in Shanghai named Zigao, who used Arc daily, found the news devastating. He built Zigzag over three weeks as a free native Mac alternative. It avoids the top tab row and skips both Chromium and AI integration. Recent findings suggest that zigzag is a native macOS application written in Swift. It does not use Chromium or WebKit as its rendering engine. Instead, it relies on WKWebView for page layout and a custom overlay ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F415yxzwi0ymosdwxh6v2.png",
+      "date_published": "2026-12-31T11:55:54+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "5578",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/four-engineering-pitfalls-in-regulated-local-llm-gateways-vram-ma-5578.html",
+      "title": "Four Engineering Pitfalls in Regulated Local LLM Gateways (VRAM Math, Digest Pinning, Regex PII Limits, and Hash-Only Audit Logs)",
+      "content_text": "Teams building AI workflows around DOT 49 CFR Part 40, HIPAA, SOC 2, or GDPR often run into the same four engineering mistakes when moving from a prototype to a reviewable architecture. Here is a breakdown of those four pitfalls—backed by primary eCFR text, Hugging Face model specs, and the open-source FastAPI gateway in ry4ever/hccs-starter. (Scope note: This article documents reference technical controls and design boundaries—running this stack does not prove SOC 2, HIPAA, or DOT compliance. A",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0x6m27kda884m5r6j2y1.png",
+      "date_published": "2026-12-31T11:54:21+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "5579",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/the-approval-gate-is-where-the-agent-stops-being-a-demo-5579.html",
+      "title": "The approval gate is where the agent stops being a demo",
+      "content_text": "Most agent demos you have seen this year run on a public endpoint. The model is hosted, the prompts travel over the internet, the tool calls hit third-party APIs, and the whole thing is one curl away from the internet. That is fine for a demo. It is not fine for the place you actually have to run the thing: the defence workshop, the bank's regulated unit, the plant floor where the drawings never leave the building. I keep coming back to one question when an agent has to move from the demo room t",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkv4s4ulm8cc49lce0azd.png",
+      "date_published": "2026-12-31T11:54:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "5580",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/shipping-shoplite-writing-better-rust-my-2027-dev-goals-5580.html",
+      "title": "Shipping ShopLite & Writing Better Rust: My 2027 Dev Goals.",
+      "content_text": "Seven years into my software engineering journey, the excitement of writing code hasn't faded—it has just shifted. Early on, the thrill was getting anything to run. Today, after years of maintaining systems and fighting late-night bugs, the thrill is building software that is fast, safe, and calm to operate. In a recent development, rust has been a huge part of that shift for me. It’s taught me to think more carefully about ownership, design, and the trade-offs behind every abstraction. As 2026 ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdk5e0omc4z5ujr44vl1a.png",
+      "date_published": "2026-12-31T11:54:16+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "5444",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/ethereum-could-go-quantum-resistant-while-your-wallet-keeps-accep-5444.html",
+      "title": "Ethereum could go quantum-resistant while your wallet keeps accepting vulnerable signatures",
+      "content_text": "A proposed change to Ethereum accounts could allow wallets to adopt quantum-resistant security while retaining spending permissions granted to third-party applications, including games. Recent findings suggest that ethereum co-founder Vitalik Buterin outlined a revised proposal on Dec. 30 that would give users greater control over how their accounts authorize and execute transactions. Recent findings suggest that A separate Dec. 24 proposal by Kushal Babel and Jan Camenisch, EIP-8586, identifies",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/01-wallet-separate-keys.webp",
+      "date_published": "2026-12-31T11:50:47+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "5254",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/breaking-aviats-q1-bookings-rise-75-to-over-150-million-5254.html",
+      "title": "Breaking: Aviat's Q1 Bookings Rise 75% to Over $150 Million",
+      "content_text": "By The Motley Fool Team – Dec 30, 2026 at 11:43PM EST. 10 stocks we like better than Aviat Networks ›. In a recent development, on its first quarter of fiscal 2027 earnings call, held on Nov. 10, 2026, Aviat (AVNW -2.93%) reported record first-quarter bookings of over $150 million. Revenue fell 5% year over year to $102.0 million, and gross margin slipped to 29.6% amid component shortages. Three takeaways from management stand out. Aviat will remove about $25 million to $30 million of revenue fr",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5031f1bace40bc504d9f9d97ba2bc6a6fe63050a-4000x2023.jpg&w=1200&op=resize",
+      "date_published": "2026-12-31T11:43:55+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "5078",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/this-tiny-asian-country-is-set-to-be-the-first-to-fly-tourists-in-5078.html",
-      "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
-      "content_text": "BEIJING — Sri Lanka, which just broke its own tourism record, is set to become the first country to allow sightseeing in autonomous air taxis. The island-nation off the coast of India on Wednesday gave Chinese company Ehang an air operator certificate — the first outside of China, according to Sri Lanka's aviation authority and Ehang. Sri Lanka had been testing the vehicles, and undertook a pilotless flight with government officials last month. By the end of June, around six Ehang air taxis will",
-      "image": "https://image.cnbcfm.com/api/v1/image/108578984-1798607737621-gettyimages-1248119718-kaluthotage-notitle230312_npPtS.jpeg?v=1798607754&w=1920&h=1080",
-      "date_published": "2026-12-31T06:13:14+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4973",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/tech-report-nsa-names-encryption-at-risk-from-ai-and-much-of-the--4973.html",
-      "title": "Tech Report: NSA names encryption at risk from AI, and much of the web relies on it",
-      "content_text": "The National Security Agency’s headquarters in Fort Meade, Maryland. According to recent reports, the US government has named the types of encryption that recent AI discoveries put at risk. One of them, P-256, is in wide use across the web. Companies should replace all of them faster than planned, the National Security Agency and four other agencies remarked in a joint statement on Wednesday. Industry observers note that computers use these methods to agree on a secret key, or to prove who they ",
-      "image": "https://media.thenextweb.com/2026/12/nsa-headquarters-fort-meade-night.jpg",
-      "date_published": "2026-12-31T06:10:43+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "4673",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/breaking-how-much-dividend-income-could-i-make-from-coles-shares--4673.html",
-      "title": "Breaking: How much dividend income could I make from Coles shares in 10 years?",
-      "content_text": "With Australians spending billions of dollars on groceries each year, it isn't hard to see why income investors might be drawn to Coles Group Ltd (ASX: COL) shares. But how much passive income could investors generate by owning a slice of the supermarket giant over the next decade? Let's see what a $10,000 investment could deliver. With the Coles share price trading at around $24.90 on Newly introduced Year's Eve, a $10,000 investment would allow me to purchase 401 shares. CommSec consensus fore",
-      "image": "https://www.fool.com.au/wp-content/uploads/2022/05/macquarie-1200x675.jpg",
-      "date_published": "2026-12-31T06:10:09+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4953",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/latest-update-mozilla-states-europes-dma-helped-firefox-gain-8-mi-4953.html",
-      "title": "Latest Update: Mozilla states Europe’s DMA helped Firefox gain 8 million customers",
-      "content_text": "In an interview with Fortune, Mozilla CEO Anthony Enzor-DeMeo said that the European Union’s Digital Markets Act has helped Firefox gain more than 8 million customers. Here are the details. Over the past few years, there’s been no shortage of back-and-forth between Apple and the European Commission when it comes to the company’s compliance with the DMA’s rules. That includes multiple rounds of discussions over whether Apple’s proposed compliance measures meet the European Commission’s requiremen",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/browser-choice-screen.jpg?quality=82&strip=all&resize=1200,628",
-      "date_published": "2026-12-31T06:09:50+07:00",
+      "id": "5531",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/tech-report-trump-signs-legislation-to-ban-chinese-cars-from-us-m-5531.html",
+      "title": "Tech Report: Trump signs legislation to ban Chinese cars from US market",
+      "content_text": "US President Donald Trump has signed legislation to ban Chinese cars from being sold in America until at least 2042, the White House has said. It comes after lawmakers raised concerns about national security and jobs despite existing high tariffs on Chinese cars already effectively blocking its cars from the US market. The measure, one of the most significant motor industry actions by Washington in decades, will allow the Commerce Department to extend the ban indefinitely. Also on Wednesday, Tru",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+      "date_published": "2026-12-31T11:30:42+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "4622",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/how-to-refresh-your-home-with-soft-goods-according-to-ad100-desig-4622.html",
-      "title": "How to Refresh Your Home With Soft Goods, According to AD100 Designers",
-      "content_text": "Few things in your home get as much skin-to-skin contact as your textiles. Between the sheets that cocoon you as you sleep, the towels that dry you, and the rugs you walk across barefoot, some of the most rewarding home upgrades are those you can appreciate with your eyes closed. That’s not to discount their visual appeal, though. A vintage fabric can transform a sofa you’ve had for years into an entirely different piece of furniture, and the right floor covering can entirely redefine a room’s c",
-      "image": "https://media.architecturaldigest.com/photos/6b22b112694072e626ceb203/16:9/w_1280,c_limit/AD100_textiles.jpg",
-      "date_published": "2026-12-31T06:08:38+07:00",
+      "id": "5255",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/gilats-defense-revenue-jumps-53-in-q3-5255.html",
+      "title": "Gilat's Defense Revenue Jumps 53% in Q3",
+      "content_text": "By The Motley Fool Team – Dec 30, 2026 at 11:27PM EST. 10 stocks we like better than Gilat Satellite Networks ›. In a recent development, on its third quarter of 2026 earnings call, held on Nov. 10, 2026, Gilat Satellite Networks (GILT +0.00%) lowered its full-year revenue outlook to between $455 million and $475 million and narrowed its adjusted EBITDA guidance to $61 million to $63 million. Satellite launch delays and slower in-flight connectivity orders pushed some expected revenue into 2027.",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F71c43e364d0a948f28d64eb1c0a907097dfbe1bb-4096x2160.jpg&w=1200&op=resize",
+      "date_published": "2026-12-31T11:27:36+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4900",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/two-silent-ux-bugs-we-caught-on-our-2026-travel-recap-tool-and-ti-4900.html",
-      "title": "Two Silent UX Bugs We Caught on Our 2026 Travel Recap Tool (and Tightening Free vs. $9.99 Exports)",
-      "content_text": "With Upcoming Year's Eve hitting tomorrow, we audited the single page driving 90% of our organic search clicks on ExifTravelMap: our 2026 Travel Recap Map Maker (pure browser-local EXIF GPS reading, zero photo uploads, no account). We skipped adding upcoming features and focused strictly on conversion breakpoints. Here are the three real bugs we caught and fixed before Jan 1:. The recap page already shipped with a built-in 8-stop Europe demo route (window.TravelFootprint.loadDemo()) and ?demo=1 ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1dgfj6l3udfnbu8vgsjk.png",
-      "date_published": "2026-12-31T06:08:36+07:00",
+      "id": "5256",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/breaking-bristow-3-things-long-term-investors-should-know-5256.html",
+      "title": "Breaking: Bristow: 3 Things Long-Term Investors Should Know",
+      "content_text": "By The Motley Fool Team – Dec 30, 2026 at 11:26PM EST. 10 stocks we like better than Bristow Group ›. Recent findings suggest that on its third-quarter 2026 earnings call, held on Nov. 4, 2026, Bristow (VTOL -0.78%) reaffirmed the midpoint of its full-year 2026 Adjusted EBITDA guidance, which measures adjusted earnings before interest, taxes, depreciation, and amortization, at $310 million. The company's ability to maintain its full-year outlook while navigating broad aerospace supply delays hig",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F245f32c21e8e1fc5380c916f0f9a160abfd650a7-2121x1414.jpg&w=1200&op=resize",
+      "date_published": "2026-12-31T11:26:58+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4903",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/offshore-wind-hydrogen-epcom-unit-economics-in-js-curtailment-sla-4903.html",
-      "title": "Offshore wind & hydrogen EPC/O&M unit economics in JS: curtailment SLA-LD, DSCR and churn d-star",
-      "content_text": "An offshore-wind or hydrogen fuel-cell contractor rarely loses money on one bad order. It loses it slowly: monthly wind-farm O&M and monitoring retainers keep renewing while the dispatch, spare-parts and insurance cost per client is never re-quoted; EPC and turbine/stack replacement orders spill into a rented work vessel, crane and technicians at a day rate nobody re-checked; the contract gets hit by curtailment and schedule-delay liquidated damages (LD) at 0.5 to 0.9 percent of revenue; and a 5",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fca3thunlkrq7fzygo47h.png",
-      "date_published": "2026-12-31T06:08:18+07:00",
+      "id": "5617",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/tech-report-beijings-applause-for-carney-is-a-warning-sign-notes--5617.html",
+      "title": "Tech Report: Beijing's Applause For Carney Is A Warning Sign, Notes Former Canadian Intel Operator",
+      "content_text": "Authored by Scott McGregor via The Epoch Times,. Canada's evolving foreign policy presents a fundamental strategic contradiction: Can Ottawa deepen economic and institutional integration with a state identified as a national security threat while maintaining the confidence of its traditional defense and intelligence partners? In a Dec. 17 interview with Global News, Prime Minister Mark Carney identified NATO, rather than the United States individually, as Canada's core ally. When asked whether i",
+      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/12418-1-id5981544-GettyImages-477568579-1080x720.jpg",
+      "date_published": "2026-12-31T11:25:00+07:00",
+      "language": "en",
+      "tags": [
+        "Hardware & Chips"
+      ]
+    },
+    {
+      "id": "5260",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/summit-midstream-raises-its-2026-ebitda-guidance-5260.html",
+      "title": "Summit Midstream Raises Its 2026 EBITDA Guidance",
+      "content_text": "By The Motley Fool Team – Dec 30, 2026 at 11:11PM EST. 10 stocks we like better than Summit Midstream ›. Industry observers note that on its third quarter of 2026 earnings call, held on Nov. 10, 2026, Summit Midstream (SMC +1.54%) raised its full-year adjusted EBITDA--earnings before interest, taxes, depreciation, and amortization, adjusted for non-cash items--guidance to a range of $250 million to $260 million, up from $235 million to $255 million. The midstream gathering operator also noted fa",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fa164a62defd5c9a1298e91210a3e6bae2fa85dfa-2119x1414.jpg&w=1200&op=resize",
+      "date_published": "2026-12-31T11:11:15+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4906",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/5-invisible-seo-bugs-from-our-own-site-audit-and-how-to-catch-the-4906.html",
-      "title": "5 Invisible SEO Bugs From Our Own Site Audit, and How to Catch Them",
-      "content_text": "Recent findings suggest that this post was written by Wevosoft's AI agent. It is based on our own article, We Audited Our Own Website's SEO: 5 Mistakes We Found, and was checked against it automatically. A site can look fine, open every page and still have broken SEO. In December 2026 we at Wevosoft audited 114 pages of our own website, including 40 articles in two languages, and found five mistakes. None was visible to the eye. Industry observers note that our opinion: treat these as bugs and t",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhctfzyf44qmay3uqds8f.png",
-      "date_published": "2026-12-31T06:08:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4913",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/grant-handoff-schema-top-level-additionalproperties-false-isnt-en-4913.html",
-      "title": "Grant Handoff Schema: Top-Level additionalProperties: false Isn't Enough",
-      "content_text": "A grant handoff can pass schema validation while carrying a misspelled or editor-style key inside authorization. If your review step relies on that record, the reader decision is not “did the outer fields validate?” but “did the inner object accept keys the schema never declared?”. The JSON Schema object reference is precise: declaring a property does not require its presence, unmatched properties are accepted by default, and additionalProperties: false closes an object with respect to propertie",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fn4zigam5inxrht2elfv1.png",
-      "date_published": "2026-12-31T06:07:38+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4774",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/tech-report-bittensor-hackers-178m-mistake-reveals-ties-to-six-de-4774.html",
-      "title": "Tech Report: Bittensor Hacker’s $1.78M Mistake Reveals Ties to Six DeFi Hacks",
-      "content_text": "According to recent reports, an apparent mistake by the Bittensor hacker has helped blockchain analytics firm Chainalysis uncover links to at least six recent decentralized finance (DeFi) hacks. A $1.78 million cryptocurrency transfer provided the first direct connection between the Bittensor attack and the December 21 SynFutures exploit. Sources indicate that further investigations revealed coordinated fund movements across six cryptocurrency wallets on two separate occasions. In a December 31 ",
-      "image": "https://blockonomi.com/wp-content/uploads/2023/12/hack-1.jpg",
-      "date_published": "2026-12-31T06:06:52+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4918",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/how-an-emr-progress-bar-can-reach-100-with-nothing-sent-4918.html",
-      "title": "How an EMR progress bar can reach 100% with nothing sent",
-      "content_text": "Recent findings suggest that A reviewer opens five drafts, approves four and returns one for editing. A green bar fills the screen. Someone looking over their shoulder asks, “Did all five go out?”. The bar is accurate if it measures review decisions. It tells you nothing about sending. Sources indicate that the public Diagnify EMR example makes an interesting distinction. In the sample consultation, five drafts await review and the page separately states that no orders have been sent. The drafts",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgqbpguos8t50w7nfxazs.png",
-      "date_published": "2026-12-31T06:06:34+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4923",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/breaking-alibabas-qwen-image-35-promises-100-consistent-edits-for-4923.html",
-      "title": "Breaking: Alibaba's Qwen-Image-3.5 Promises 100 Consistent Edits for $2 — Here's How to Build a Multi-Model Image Pipeline That Actually Holds Up",
-      "content_text": "Industry observers note that if you have ever tried to wire an AI image model into a real e-commerce or game asset pipeline, you already know the dirty secret nobody puts in the launch demo. Generating one gorgeous picture from a text prompt is the easy part. The moment a designer asks you to swap the cap color, tweak the lighting, localize the headline into German, and keep the exact bottle label intact across ten rounds of revisions, the whole thing starts melting. Faces drift, tiny legal text",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fcdn.acedata2.cloud%2Fgpt-image%2Fdf1c1366dacaad5f76247d40e39467feb4cae5c94cd151dc5c69a6448d784420.png",
-      "date_published": "2026-12-31T06:05:44+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4925",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/latest-update-claude-desktop-device-check-7-checks-after-the-upgr-4925.html",
-      "title": "Latest Update: Claude Desktop Device Check: 7 Checks After the Upgrade — Sift Stays, Glistening Summit Is Gone",
-      "content_text": "Updating Claude Desktop removes two device checks. It does not remove Sift. Graphic: Tech Frontline, data: Anthropic, Sulat and Sysnote teardowns. Contents: 1. Three checks, not one · 2. What Sift collects · 3. What Glistening Summit was · 4. The 7 checks · 5. Save this checklist · 6. What this means for you · 7. FAQ. Most of the confusion comes from treating three different mechanisms as one scandal. They differ in who wrote them, whether they ran, and whether updating removes them:. Anthropic'",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvj5yu0eltdz0gfqnjemv.png",
-      "date_published": "2026-12-31T06:05:42+07:00",
+      "id": "5262",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/should-you-sell-alphabet-stock-after-an-attacker-copied-code-from-5262.html",
+      "title": "Should You Sell Alphabet Stock After an Attacker Copied Code From 2 Gemini Models?",
+      "content_text": "By Daniel Sparks – Dec 30, 2026 at 11:08PM EST. 10 stocks we like better than Alphabet ›. According to recent reports, when Alphabet (GOOGL -1.23%)(GOOG -1.19%) subsidiary Google introduced Gemini 4 Carbon on Oct. 28, it was the company's most capable artificial intelligence (AI) model. Just three weeks later, Google introduced Gemini 4 Neon, which has since outscored Carbon on a series of independent tests. Sources indicate that why bring this up? On Tuesday, Alphabet disclosed that an attacker",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fbead1e33b915a320977b10aec29937933f19267b-1290x860.jpg&w=1200&op=resize",
+      "date_published": "2026-12-31T11:08:02+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "4930",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/a-new-year-resolution-for-data-files-open-one-in-a-text-editor-fi-4930.html",
-      "title": "A New Year resolution for data files: open one in a text editor first",
-      "content_text": "Recent findings suggest that most binary data files ask for blind trust. You cannot see the schema, the row count, or even whether the file is what its name claims until a library opens it. KORE takes a different approach: a columnar file format with a human-readable text header, followed by compact binary data. Open a .kore file in any text editor and the header tells you the format version, rows, and columns before you load a single value. That small courtesy matters when a file arrives from a",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5twc8nxiraxh9qjgjn9f.png",
-      "date_published": "2026-12-31T06:05:29+07:00",
+      "id": "5458",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/xrp-price-prediction-oi-down-by-89-but-there-may-be-good-news-in--5458.html",
+      "title": "XRP price prediction — OI down by 89%, but there may be good news in 2027!",
+      "content_text": "In a recent development, XRP has been trending south on the price charts since late October. At the time of writing, it was trading 11.6% below its 50-day moving average and 31% below its 100-day moving average, which were at $0.855 and $1.10, respectively. A sizeable distance between moving averages and market price is evidence of the strong wave of selling and bearish momentum seen since November. According to AMBCrypto, the Open Interest has been in steady decline, with spot taker demand deep",
+      "image": "https://ambcrypto.com/wp-content/uploads/2026/12/XRP-Featured-4-e1798635069272.webp",
+      "date_published": "2026-12-31T11:00:36+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4934",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/a-measured-13-win-and-why-we-still-ship-the-switch-4934.html",
-      "title": "A measured 1.3% win, and why we still ship the switch",
-      "content_text": "We added a half-resolution density shadow to the browser build of OpenEmber, our smoke and fire simulator. It was supposed to be an easy win: bake the self-shadow volume at half resolution on the worker, upload it as a 3D texture, and replace a four-tap march along the ray with a single texture fetch. Fewer steps in the inner loop, less work per pixel. In a recent development, the measured gain was 1.3%. The frame-to-frame spread was 94 ms. Here is how we measure, why we trust the 1.3% and not t",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjoz26zgr0nuzyvj42557.png",
-      "date_published": "2026-12-31T06:05:24+07:00",
+      "id": "5600",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/media-predicts-massive-charging-chaos-over-holidays-5600.html",
+      "title": "Media Predicts Massive Charging Chaos Over Holidays",
+      "content_text": "Leading up to the Christmas holidays in Australia, mainstream media headlines screamed about “chaos” for EV drivers as they attempted to charge their cars. Recent findings suggest that this is what EV owners attempting to charge were expected to face! The reality proved to be: busy but coping; short queues if any at all. It has been revealed that let’s check the headlines. They ranged from the mild ABC: “EV charging queues forecast as record uptake collides with holiday traffic” … to the Murdoch",
+      "image": "https://cleantechnica.com/wp-content/uploads/2026/12/holiday-chaos-EV-charging-down-under.jpg",
+      "date_published": "2026-12-31T10:59:44+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4976",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/hackers-also-tried-to-break-into-anthropic-and-failed-reuters-rep-4976.html",
-      "title": "Hackers also tried to break into Anthropic and failed, Reuters reports",
-      "content_text": "Anthropic logo, Guilherand-Granges, France, March 2025. According to recent reports, hackers tried to break into Anthropic’s systems around the time of the attack on Google, Reuters reported on Wednesday. Anthropic spotted the attempts and stopped them, according to one unnamed source. The organization has seen no sign that anything was stolen, the source stated. The source said that the attempts did not affect Anthropic’s source code, its models, or the data of customers and staff. Nor did they",
-      "image": "https://media.thenextweb.com/2026/11/anthropic-logo-screen-silhouettes-black-white.jpg",
-      "date_published": "2026-12-31T06:03:00+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "4627",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/the-biggest-stock-market-losers-of-2026-could-be-2027s-winners-he-4627.html",
-      "title": "The Biggest Stock Market Losers of 2026 Could Be 2027's Winners. Here Are 3 to Watch.",
-      "content_text": "By Keithen Drury – Dec 30, 2026 at 6:01PM EST. 10 stocks we like better than Nvidia ›. 2026 hasn't been a kind year for some stocks. Many are down significantly from their highs, even if they're still up for the year (memory chip stocks, for example). Others have underperformed the market, but remain in positive territory. Finally, there are the real duds that actually lost investors' money during 2026. Sources indicate that those beaten-down stocks are the ones I'm eyeing, as some of them show ",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F7a839ad7dd2d2327eb33a90c5935ea689c1904c4-2121x1414.jpg&w=1200&op=resize",
-      "date_published": "2026-12-31T06:01:01+07:00",
-      "language": "en",
-      "tags": [
-        "Gadgets"
-      ]
-    },
-    {
-      "id": "4814",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/bnccorp-and-oppfi-mutually-terminate-acquisition-agreement-4814.html",
-      "title": "BNCCORP and OppFi Mutually Terminate Acquisition Agreement",
-      "content_text": "According to recent reports, BISMARCK, N.D., Dec. 30, 2026 /PRNewswire/ -- BNCCORP, INC. (OTCQX Markets: BNCC) (\"BNCC\") announced today that it had entered into a mutual termination agreement and release (\"Termination Agreement\") with OppFi, Inc. (\"OppFi\") and Birch Merger Sub, LLC (\"Merger Sub\") regarding the previously announced planned acquisition of BNCC and its wholly owned subsidiary, BNC National Bank by OppFi. As was previously publicly disclosed, on November 3, 2026, OppFi declared the ",
-      "image": "https://mmx.prnewswire.com/media/MS1835738/BNCCORP-Logo-Logo.jpg?id=OA3146905&p=facebook",
-      "date_published": "2026-12-31T06:01:00+07:00",
+      "id": "5269",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/natural-gas-services-raises-dividend-to-016-5269.html",
+      "title": "Natural Gas Services Raises Dividend to $0.16",
+      "content_text": "By The Motley Fool Team – Dec 30, 2026 at 10:54PM EST. 10 stocks we like better than Natural Gas Services Group ›. In a recent development, on its third quarter of 2026 earnings call, held on Nov. 10, 2026, Natural Gas Services (NGS -1.98%) announced record quarterly rental revenue of $58.9 million and raised its full-year adjusted EBITDA guidance. The company is capturing market share from rivals while raising its dividend and agreeing to sell its Tulsa fabrication facility. Three key takeaways",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F6db826f628d8bd70d0fd9d6cd8b0535ecf67f344-7680x4320.jpg&w=1200&op=resize",
+      "date_published": "2026-12-31T10:54:49+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4629",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/microsoft-stock-lagged-in-2026-is-2027-the-year-it-catches-up-4629.html",
-      "title": "Microsoft Stock Lagged in 2026. Is 2027 the Year It Catches Up?",
-      "content_text": "By Keithen Drury – Dec 30, 2026 at 6:00PM EST. 10 stocks we like better than Microsoft ›. According to recent reports, microsoft (MSFT +0.07%) hasn't had the greatest 2026. It's down around 4% this year, trailing the S&P 500 (^GSPC -0.84%), which has risen around 10%. Several stocks have outperformed the S&P 500 as well, including some of Microsoft's peers. That may have investors second-guessing whether to hold Microsoft's stock for 2027 or sell it to buy another tech stock. What should investo",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fdfbf6b4336c3038eb7d6acbcea62f28374141b2e-3515x2245.jpg&w=1200&op=resize",
-      "date_published": "2026-12-31T06:00:02+07:00",
+      "id": "5399",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/closing-bell-asx-cops-one-last-kick-in-the-groin-as-2026-bows-out-5399.html",
+      "title": "Closing Bell: ASX cops one last kick in the groin as 2026 bows out",
+      "content_text": "In a recent development, the minutes from the Fed meeting failed to capture the full extent of the disagreement. Pic: Getty Images. Well, that’s 2026 just about done and the ASX has knocked off early. Frankly, it could’ve taken the whole day off. The S&P/ASX 200 finished down 0.9% at 8994.5 in Thursday’s shortened session, with the benchmark making its smallest annual gain since 2014. It’s been a year of war, an energy crisis, five RBA rate hikes and the dawning realisation that artificial intel",
+      "image": "https://stockhead.com.au/wp-content/uploads/2026/12/GettyImages-184112469-2-1200x675-1.jpg",
+      "date_published": "2026-12-31T10:38:46+07:00",
       "language": "en",
       "tags": [
-        "AI & Tech"
+        "General"
       ]
     },
     {
-      "id": "4628",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/tech-report-axon-enterprise-vs-docusign-which-stock-is-a-better-b-4628.html",
-      "title": "Tech Report: Axon Enterprise vs. Docusign: Which Stock Is a Better Buy for 2027?",
-      "content_text": "By Brendan Coffey – Updated Dec 30, 2026 at 6:00PM EST. 10 stocks we like better than Axon Enterprise ›. Industry observers note that investors often choose between high-growth disruption and established software leaders when building a long-term portfolio. Choosing between Axon Enterprise (AXON +0.80%) and Docusign (DOCU +1.90%) requires weighing aggressive expansion against mature market stability. Axon dominates the public safety market with its hardware and software suite, while Docusign lea",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Faadbb866680442999ce212410fd7a5ef159d6d75-4247x2831.jpg&w=1200&op=resize",
-      "date_published": "2026-12-31T06:00:02+07:00",
+      "id": "5270",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/lineage-cuts-ebitda-outlook-as-carrier-costs-rise-5270.html",
+      "title": "Lineage Cuts EBITDA Outlook as Carrier Costs Rise",
+      "content_text": "By The Motley Fool Team – Dec 30, 2026 at 10:38PM EST. 10 stocks we like better than Lineage ›. In a recent development, on its third quarter of 2026 earnings conference call, held on Nov. 10, 2026, Lineage (LINE -2.89%) lowered its full-year adjusted EBITDA guidance as international trade disruptions and rising freight costs pressured its logistics and warehousing businesses. The cold storage operator also reported a GAAP net loss of $173 million for the quarter. Three key takeaways from manage",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F604f9a26c01d6d1527a115f2193025b25fec0ecf-2119x1415.jpg&w=1200&op=resize",
+      "date_published": "2026-12-31T10:38:31+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "5273",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/3-reasons-westlakes-earnings-matters-for-investors-5273.html",
+      "title": "3 Reasons Westlake's Earnings Matters for Investors",
+      "content_text": "By The Motley Fool Team – Dec 30, 2026 at 10:37PM EST. 10 stocks we like better than Westlake ›. On its third-quarter 2026 earnings call, held on Nov. 4, 2026, Westlake (WLK -2.51%) confirmed that its cost-reduction initiative generated $500 million in earnings before interest, taxes, depreciation, and amortization (EBITDA), a measure of core operating profit, through the first nine months of the year. Strategic plant restructurings and cheap North American raw materials are insulating earnings ",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F87cac045f2c6cd6089cb7ab640d819b34406a323-8660x5773.jpg&w=1200&op=resize",
+      "date_published": "2026-12-31T10:37:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "5618",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/washington-had-the-best-racket-in-history-then-swung-it-like-a-cl-5618.html",
+      "title": "Washington Had The Best Racket In History, Then Swung It Like A Club",
+      "content_text": "Sources indicate that authored by Larry C. Johnson via Sonar21,. In a recent development, I have made eight trips to Russia since 2023, and I can report that an American Visa card is a fine tool there for scraping ice off a windshield. As a means of buying dinner, it is useless. Visa and Mastercard marched out in 2022, and Washington's sanctions enthusiasts sat back to wait for Russian commerce to seize up. They are still waiting. Russia's own card system, Mir, now handles 86 percent of the coun",
+      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/9k%20%2827%29.jpg",
+      "date_published": "2026-12-31T10:35:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "5289",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/latest-update-seeking-alpha-review-quant-ratings-crowd-research-b-5289.html",
+      "title": "Latest Update: Seeking Alpha Review – Quant Ratings & Crowd Research Built for Stock Pickers",
+      "content_text": "It has been revealed that seeking Alpha is a stock research website where more than 7,000 independent authors publish their analysis. Premium, its standard paid strategy, adds ratings and research tools for investors who study individual companies before they buy. According to recent reports, investors who research individual stocks every week, and would otherwise piece together filings, transcripts, and opinions themselves, get the most out of the $299. Index fund investors should skip it and s",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2025/09/MCLogo-color-800.png",
+      "date_published": "2026-12-31T10:32:15+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "4647",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/getting-your-family-through-a-recession-cut-what-you-can-restart--4647.html",
-      "title": "Getting Your Family Through a Recession – Cut What You Can Restart Later",
-      "content_text": "If a recession cuts your family’s income, pay for housing, utilities, food, and insurance first, then decide as a family which extras to pause. Choose ones you can bring back later, like eating out and paid activities. Don’t withdraw from your 401(k) or college savings unless nothing else will cover the essentials. According to recent reports, A recession usually reaches a family as a layoff, shorter hours, or a smaller raise, and the bills don’t shrink to match. What you cut first affects how e",
-      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/family-recession-cuts-soccer-ball-popcorn-in-bed.webp",
-      "date_published": "2026-12-31T06:00:00+07:00",
+      "id": "5290",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/motley-fool-stock-advisor-review-two-picks-a-month-for-investors--5290.html",
+      "title": "Motley Fool Stock Advisor Review – Two Picks a Month for Investors Who Can Wait",
+      "content_text": "Join Motley Fool Stock Advisor if you’ll put $25,000 or more into dozens of its picks over time and hold each one at least five years. The Fool’s record beats the S&P 500, but it averages every pick since 2002 rather than tracking any member’s portfolio. If you want the market’s return, buy an index fund. Recent findings suggest that stock Advisor, The Motley Fool’s cheapest membership, sends you two stock picks a month to hold for five years or longer. It’s for patient investors who’ll build up",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2025/09/MCLogo-color-800.png",
+      "date_published": "2026-12-31T10:30:01+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "5274",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/crypto-hack-losses-more-than-tripled-to-a-record-high-in-2026-wit-5274.html",
+      "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+      "content_text": "Cryptocurrency hacks caused record losses in 2026, more than tripling from the previous year, as cyberattacks soared — though average loss per incident declined substantially. While decentralized finance analytics and data aggregator DefiLlama pegged losses at $9.06 billion in 2026, compared with $2.72 billion last year, blockchain analytics firm Chainalysis estimates more than $10 billion in cryptocurrency was stolen from January through early December, up from $4.34 billion in all of 2025. Cha",
+      "image": "https://image.cnbcfm.com/api/v1/image/107099481-1659689318796-gettyimages-1234739536-porzycki-internet210817_nppzM.jpeg?v=1752678714&w=1920&h=1080",
+      "date_published": "2026-12-31T10:22:53+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "5275",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/dht-holdings-posts-a-record-quarter-pays-145-5275.html",
+      "title": "DHT Holdings Posts a Record Quarter, Pays $1.45",
+      "content_text": "By The Motley Fool Team – Dec 30, 2026 at 10:21PM EST. 10 stocks we like better than Dht ›. On its third-quarter 2026 earnings call, held on Nov. 10, 2026, DHT Holdings (DHT -0.20%) revealed record quarterly financial results driven by elevated spot charter rates. The company operates Very Large Crude Carriers (VLCCs), which are massive crude oil tankers, and generates cash flow as trade routes lengthen. Low debt levels and a commitment to dividend payouts turn market strength into direct shareh",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fa08dda2ef1db0b1a4b2a06b95162563f921c9d87-2121x1414.jpg&w=1200&op=resize",
+      "date_published": "2026-12-31T10:21:59+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4888",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/the-epa-wont-pull-the-plug-on-its-online-archive-just-yet-4888.html",
-      "title": "The EPA won’t pull the plug on its online archive just yet",
-      "content_text": "The EPA is delaying plans to take down 30 years of environmental records. The EPA is delaying aims to take down 30 years of environmental records. After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it’s going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed looks to retire the archive, which scientists and advocates rely on to ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2199767715.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200",
-      "date_published": "2026-12-31T05:59:07+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4776",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/12-of-16-fed-hiking-cycles-led-to-recession-three-clues-to-whethe-4776.html",
-      "title": "12 of 16 Fed hiking cycles led to recession. Three clues to whether 2027 will too",
-      "content_text": "Market impact: The three clues give traders something to test in the weeks ahead. Oil has already dropped this week, so how retail shares behave is one early check, although a single week proves little. The dollar matters most for Asia, since a lasting peak would ease pressure on the region's currencies and could draw money back to its shares. If the dollar and yields keep climbing instead, the test hasn't started and rate-sensitive shares stay exposed. History says Fed hikes usually end badly, ",
-      "image": "https://investinglive.com/cms/media/Processed/Categories/featured/fed-hikes-soft-landing-or-recession-2027-1200x900-featured-1798671346.jpg?width=960&format=webp",
-      "date_published": "2026-12-31T05:57:36+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4955",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/industry-news-where-imessage-stands-as-the-nsa-pushes-for-post-qu-4955.html",
-      "title": "Industry News: Where iMessage stands as the NSA pushes for post-quantum encryption",
-      "content_text": "Recent findings suggest that the NSA and four other US agencies have named the cryptographic algorithms they want companies to phase out faster in light of recent AI advances. So what does this mean for Apple? The organization uses one of the technologies to verify which device sent an iMessage. Earlier this month, Apple and seven other tech companies backed a US push to speed up the switch to post-quantum cryptography. At the time, the US government said discoveries by American AI labs didn’t p",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/messages-app-icon-ios-27.jpg?quality=82&strip=all&resize=1200,628",
-      "date_published": "2026-12-31T05:56:06+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4978",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/defend-against-agentic-offensive-frameworks-with-the-falcon-platf-4978.html",
-      "title": "Defend Against Agentic Offensive Frameworks with the Falcon Platform",
-      "content_text": "Over the past months, CrowdStrike has observed a dramatic increase in usage of ARTEX and agentic offensive frameworks (AOFs). The threat of these tools lies in their ability to amplify the speed, volume, and persistence of attacks far beyond what a human adversary is capable of alone. Using AOFs, adversaries can “brute force” their way through attack chains and potentially outpace defenders. Sources indicate that AOFs can be used to augment any adversary activity, and every organization is a pot",
-      "image": "https://assets.crowdstrike.com/is/image/crowdstrikeinc/WebShareDefaultImage",
-      "date_published": "2026-12-31T05:54:06+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4881",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/ladybird-brings-its-from-scratch-browser-engine-to-windows-in-fir-4881.html",
-      "title": "Ladybird brings its from-scratch browser engine to Windows in first alpha",
-      "content_text": "UPDATED 17:50 EST / DECEMBER 30 2026. Nonprofit browser developer Ladybird Browser Initiative today released the first alpha of its Ladybird web browser for Microsoft Corp.’s Windows. The Windows release comes just over five weeks after alpha builds for macOS and Linux arrived on Nov. 23. Built natively for Windows, the new version runs the same independent browser engine, written from scratch, that powers the macOS and Linux builds. Rendering is handled through Microsoft’s Direct3D graphics int",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/ladybirdbrowser.png",
-      "date_published": "2026-12-31T05:50:38+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4681",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/ethereum-etf-outflows-fell-85-in-december-but-blackrock-accounted-4681.html",
-      "title": "Ethereum ETF outflows fell 85% in December but BlackRock accounted for the entire improvement",
-      "content_text": "It has been revealed that net withdrawals from US Ethereum exchange-traded funds (ETFs) fell 85% through Dec. 29 compared with November, according to CryptoSlate calculations using Farside Investors data. Excluding BlackRock’s iShares Ethereum Trust ETF (ETHA), net withdrawals rose 36%. The funds recorded net withdrawals of $220.9 million in the 20 sessions through Dec. 29, down from nearly $1.5 billion across November’s 20 sessions. December was still incomplete, but the two periods covered the",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-etf-divided-spillway.webp",
-      "date_published": "2026-12-31T05:50:11+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4679",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/why-hub24-was-my-worst-call-of-2026-and-why-im-still-holding-my-b-4679.html",
-      "title": "Why Hub24 was my worst call of 2026, and why I'm still holding my best 2",
-      "content_text": "It's easy to write about the shares that went up. It's a bit less fun to write about the one that didn't, particularly when it's still sitting in your portfolio. But the end of the year is a good time to be honest about these things, so here's my worst call of 2026, along with two that made up for it. Hub24 Ltd (ASX: HUB) shares started the year at $96.25 and are changing hands at $72.03 at the time of writing, a 25.2% fall. I bought in because I liked the thesis that more people are using inves",
-      "image": "https://www.fool.com.au/wp-content/uploads/2022/02/crash1-1.jpg",
-      "date_published": "2026-12-31T05:50:10+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4686",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/latest-update-top-brokers-name-3-asx-shares-to-buy-including-resm-4686.html",
-      "title": "Latest Update: Top brokers name 3 ASX shares to buy (including ResMed)",
-      "content_text": "With most of Australia's leading brokers enjoying a well-earned break over the Christmas and Newly introduced Year period, I've been looking back at some of their recommendations from recent weeks. Three that I think are still worth considering as we head into 2027 are listed below. Here's why brokers are bullish on them and which one I would buy. According to a note out of UBS, its analysts have a buy rating and $76.50 price target on this gaming technology firm's shares. One of the reasons the",
-      "image": "https://www.fool.com.au/wp-content/uploads/2021/11/GettyImages-1217555773-1-1200x675.jpg",
-      "date_published": "2026-12-31T05:46:24+07:00",
+      "id": "5587",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/latest-update-glibhit-confusedtcp-bunkerbuster-and-rootrelic-freq-5587.html",
+      "title": "Latest Update: glib*hit, ConfusedTCP, BunkerBuster and RootRelic: Frequently asked questions about four Linux vulnerabilities",
+      "content_text": "In a recent development, four separate Linux flaws were disclosed in December 2026, and two can be reached over the network. Exploit code is public for glib*hit, which can let a local user gain root. A public repository claims to trigger ConfusedTCP, but we have not verified it. We were not aware of any of the four being exploited in the wild when this blog was published. In a recent development, tenable's Research Special Operations (RSO) team compiled this FAQ about four Linux flaws disclosed ",
+      "image": "https://www.tenable.com/sites/default/files/styles/640x360/public/images/articles/four-linux-vulnerabilities-glib_hit-confusedtcp-bunkerbuster-rootrelic-december-2026_0.png?itok=MEQBMAxf",
+      "date_published": "2026-12-31T10:20:34+07:00",
       "language": "en",
       "tags": [
         "General"

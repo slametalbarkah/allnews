@@ -8,233 +8,224 @@
     <link>https://slametalbarkah.github.io/allnews/</link>
     <description>Hourly curated English technology, automotive, and business news.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 21:34:48 +0700</lastBuildDate>
-    <pubDate>Fri, 01 Jan 2027 21:34:48 +0700</pubDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:25:42 +0700</lastBuildDate>
+    <pubDate>Sat, 02 Jan 2027 06:25:42 +0700</pubDate>
     
         <item>
-            <title>Latest Update: The Zero-Backend Indie Architecture Checklist: 5 Tools Without a Monthly Server Bill</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/latest-update-the-zero-backend-indie-architecture-checklist-5-too-7383.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/latest-update-the-zero-backend-indie-architecture-checklist-5-too-7383.html</guid>
-            <pubDate>Fri, 01 Jan 2027 21:27:44 +0700</pubDate>
-            <description>When indie developers kick off a newly introduced side project, the default reflex is to spin up the whole stack before validating a single user: managed Postgres, auth middleware, API routes, S3 buckets, rate limiting, and monitoring alerts. Before anyone opens the site, you alr...</description>
+            <title>Zero-Copy Lexing and Clear Diagnostics Inside Nevaarize Programming Language</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/zero-copy-lexing-and-clear-diagnostics-inside-nevaarize-programmi-7684.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/zero-copy-lexing-and-clear-diagnostics-inside-nevaarize-programmi-7684.html</guid>
+            <pubDate>Sat, 02 Jan 2027 06:14:07 +0700</pubDate>
+            <description>A lexer rarely gets much glory when people talk about programming languages. Yet the lexer touches every single byte of every single script you ever run, before the parser, type checker, or JIT compiler even sees a token. If your lexer allocates a brand upcoming heap string for e...</description>
         </item>
         <item>
-            <title>Build log: the tool list changed mid-pagination, so my runner learned to re-read</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/build-log-the-tool-list-changed-mid-pagination-so-my-runner-learn-7384.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/build-log-the-tool-list-changed-mid-pagination-so-my-runner-learn-7384.html</guid>
-            <pubDate>Fri, 01 Jan 2027 21:27:01 +0700</pubDate>
-            <description>A comment from Syed Fahad on dev.to found a hole in mcp-server-contract-test-runner, the TypeScript MCP contract test runner I have been building. The missing case: notifications/tools/list_changed arriving while the runner is still paginating through the tools list. Page one fro...</description>
+            <title>Dynamic Beads in Practice: The Nested Run Pack Measured Inside the vLLM Serving Engine</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/dynamic-beads-in-practice-the-nested-run-pack-measured-inside-the-7688.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/dynamic-beads-in-practice-the-nested-run-pack-measured-inside-the-7688.html</guid>
+            <pubDate>Sat, 02 Jan 2027 06:13:21 +0700</pubDate>
+            <description>What per-token layer skipping saves, what it keeps exact and what it does not yet deliver, once it runs inside a production serving engine on one GPU. Benny Goldstein · Benny Labs Foundation, Upcoming York · b@bennylabs.org
+Working paper, December 2026 · Results measured October ...</description>
         </item>
         <item>
-            <title>Industry News: Only 6 of 105 AI sandbox providers changed a list price in December. Their free tiers are another story</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/industry-news-only-6-of-105-ai-sandbox-providers-changed-a-list-p-7386.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/industry-news-only-6-of-105-ai-sandbox-providers-changed-a-list-p-7386.html</guid>
-            <pubDate>Fri, 01 Jan 2027 21:26:33 +0700</pubDate>
-            <description>According to recent reports, if you compare AI agent sandboxes by their hourly rate, December 2026 was a quiet month. If you rely on a free tier, it was not. We check the pricing pages of every sandbox provider we list, every day: code sandboxes, dev boxes, cloud browsers, GPU sa...</description>
+            <title>Building SKYBREAKER: A 60-Second Esports Duel With Zero Backend, Pure-JS QR Rematches, and a Real Mobile Bug Caught by Screenshot QA</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/building-skybreaker-a-60-second-esports-duel-with-zero-backend-pu-7693.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/building-skybreaker-a-60-second-esports-duel-with-zero-backend-pu-7693.html</guid>
+            <pubDate>Sat, 02 Jan 2027 06:12:36 +0700</pubDate>
+            <description>Most event booth mini-games fail in one of two ways: either they take two minutes to explain, or the match ends in a forgettable score screen with no reason for the next person in line to step up. For the Cloud9 × JetBrains: Sky's The Limit Hackathon, we built SKYBREAKER — a zero...</description>
         </item>
         <item>
-            <title>Pollybase in 2026 — 15 Days, 120 Commits, and the Row I Couldn't See</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/pollybase-in-2026-15-days-120-commits-and-the-row-i-couldnt-see-7389.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/pollybase-in-2026-15-days-120-commits-and-the-row-i-couldnt-see-7389.html</guid>
-            <pubDate>Fri, 01 Jan 2027 21:26:19 +0700</pubDate>
-            <description>This is a submission for the DEV Newly introduced Year Challenge: Build Your 2026 Archive. On December 31, I added a record through the Pollybase API and watched the table in Explorer. The row was in the database. The table on my screen was out of date. I could have refreshed it ...</description>
+            <title>What If You Could Program How an AI Agent Learns, Reasons, and Plans — Not Just What It Does?</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/what-if-you-could-program-how-an-ai-agent-learns-reasons-and-plan-7696.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/what-if-you-could-program-how-an-ai-agent-learns-reasons-and-plan-7696.html</guid>
+            <pubDate>Sat, 02 Jan 2027 06:11:08 +0700</pubDate>
+            <description>Most AI development focuses on programming what an intelligent system should do. But what if we could program the mechanisms through which it learns, reasons, explores, adapts, and makes decisions? That is the direction behind IX-AGI-Lang, an open-source cognitive programming lan...</description>
         </item>
         <item>
-            <title>From $35B in Inflows to $7.3B in Outflows: Bitcoin ETFs’ First Negative Year</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/from-35b-in-inflows-to-73b-in-outflows-bitcoin-etfs-first-negativ-7330.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/from-35b-in-inflows-to-73b-in-outflows-bitcoin-etfs-first-negativ-7330.html</guid>
-            <pubDate>Fri, 01 Jan 2027 21:25:42 +0700</pubDate>
-            <description>The spot Bitcoin ETFs closed 2026 with a net outflow of about $7.3 billion, their first year in the red since they saw the light of day in January 2024. According to recent reports, the reversal is quite striking when we compare it with the net inflows of over $35 billion during ...</description>
+            <title>How do you rerun only failed GitHub Actions jobs without rerunning the whole workflow?</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/how-do-you-rerun-only-failed-github-actions-jobs-without-rerunnin-7699.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/how-do-you-rerun-only-failed-github-actions-jobs-without-rerunnin-7699.html</guid>
+            <pubDate>Sat, 02 Jan 2027 06:10:07 +0700</pubDate>
+            <description>A workflow run can fail for one job while the rest of the pipeline already proved useful work. Rerunning the whole workflow repeats the successful jobs and makes it harder to see which failure still matters. Sources indicate that this runbook shows when to rerun the whole run, wh...</description>
         </item>
         <item>
-            <title>Docker logs filling up disk? How to set up log rotation</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/docker-logs-filling-up-disk-how-to-set-up-log-rotation-7393.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/docker-logs-filling-up-disk-how-to-set-up-log-rotation-7393.html</guid>
-            <pubDate>Fri, 01 Jan 2027 21:24:53 +0700</pubDate>
-            <description>Last updated: 1 January 2027 · Docker Engine 29.9, Docker Compose v5.7. In a recent development, the short fix: Docker's default json-file logging driver never rotates, so each container's log grows at /var/lib/docker/containers//-json.log until the container is removed. Free the...</description>
+            <title>Tech Report: Seven question marks broke a Windows checkout. How do you spot them before cloning?</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/tech-report-seven-question-marks-broke-a-windows-checkout-how-do--7701.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/tech-report-seven-question-marks-broke-a-windows-checkout-how-do--7701.html</guid>
+            <pubDate>Sat, 02 Jan 2027 06:09:59 +0700</pubDate>
+            <description>PowerShell indicates a file doesn't exist. Git can read its first line. Both are right. Here's a small experiment you can run in PowerShell with Git installed. Start somewhere you don't already have a folder called lesson. On Windows, at revision c2f1bb5, the last two commands pr...</description>
         </item>
         <item>
-            <title>Tech Report: 148,003 Coding Agent Trials Across 29 Harnesses: Same LLM Weights, 39.8-Point Accuracy Swing, and an 11.7x Cost Gap</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/tech-report-148003-coding-agent-trials-across-29-harnesses-same-l-7397.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/tech-report-148003-coding-agent-trials-across-29-harnesses-same-l-7397.html</guid>
-            <pubDate>Fri, 01 Jan 2027 21:22:13 +0700</pubDate>
-            <description>Recent findings suggest that most engineering debates about AI coding assistants still treat the CLI or agent loop as thin plumbing around model weights. Pick the strongest open or frontier checkpoint, point any OpenAI-compatible agent at the endpoint, and you should get roughly ...</description>
+            <title>How to Record User Consent Preferences in SaaS Settings — Permission Ownership Explained</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/how-to-record-user-consent-preferences-in-saas-settings-permissio-7704.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/how-to-record-user-consent-preferences-in-saas-settings-permissio-7704.html</guid>
+            <pubDate>Sat, 02 Jan 2027 06:08:04 +0700</pubDate>
+            <description>It has been revealed that short answer: the bill for a consent system is driven by retention and review work, not by the boolean that says whether a player opted in. Keep a small current snapshot for the settings screen, append an immutable decision record for each change, and re...</description>
         </item>
         <item>
-            <title>Latest Update: Did That Invoice Send Twice? Safe Retries for Workflow Automation in Python</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/latest-update-did-that-invoice-send-twice-safe-retries-for-workfl-7399.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/latest-update-did-that-invoice-send-twice-safe-retries-for-workfl-7399.html</guid>
-            <pubDate>Fri, 01 Jan 2027 21:21:55 +0700</pubDate>
-            <description>According to recent reports, A workflow sends an invoice to your finance system. The network times out. Did the invoice arrive or not? It has been revealed that if your automation retries, you may bill the customer twice. If it does not retry, you may not bill them at all. Most "...</description>
+            <title>Tech Report: Radiant Logistics' Adjusted EBITDA Jumps 79%</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/tech-report-radiant-logistics-adjusted-ebitda-jumps-79-7527.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/tech-report-radiant-logistics-adjusted-ebitda-jumps-79-7527.html</guid>
+            <pubDate>Sat, 02 Jan 2027 06:06:42 +0700</pubDate>
+            <description>By The Motley Fool Team – Jan 1, 2027 at 6:06PM EST. 10 stocks we like better than Radiant Logistics ›. Sources indicate that on its first quarter of fiscal 2027 earnings call, held on Nov. 9, 2026, Radiant Logistics (RLGT -0.21%) reported adjusted EBITDA, a measure of core opera...</description>
         </item>
         <item>
-            <title>Filtering fake steps with the Android step sensor</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/filtering-fake-steps-with-the-android-step-sensor-7401.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/filtering-fake-steps-with-the-android-step-sensor-7401.html</guid>
-            <pubDate>Fri, 01 Jan 2027 21:21:36 +0700</pubDate>
-            <description>I build AeroStep, a step counter made with Flutter. This post was drafted with the help of an AI assistant from our source code and checked against it. Shake a phone for ten seconds and many step counters will reward you for a walk you never took. The hardware step sensor is good...</description>
+            <title>Save the Disagreement. Cut the Duplicate: A Practical CRM Deduplication Checklist</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/save-the-disagreement-cut-the-duplicate-a-practical-crm-deduplica-7705.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/save-the-disagreement-cut-the-duplicate-a-practical-crm-deduplica-7705.html</guid>
+            <pubDate>Sat, 02 Jan 2027 06:05:40 +0700</pubDate>
+            <description>Duplicate CRM records are rarely just a tidiness problem. They split conversation history, trigger the same automation twice, inflate pipeline counts, and make two reports disagree about the same person. The tempting fix is to delete anything that looks similar. That is also how ...</description>
         </item>
         <item>
-            <title>Industry News: From 9 to 4 seconds: how we reworked LLM fallback</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/industry-news-from-9-to-4-seconds-how-we-reworked-llm-fallback-7403.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/industry-news-from-9-to-4-seconds-how-we-reworked-llm-fallback-7403.html</guid>
-            <pubDate>Fri, 01 Jan 2027 21:21:02 +0700</pubDate>
-            <description>At EasyRoute, we have several routes to AI models. If a route is slow or unavailable, we can try another one, or fall back to another model. Fairly standard stuff, until we ran into a rather odd situation. Imagine we've sent a request. Three seconds later, the attempt times out, ...</description>
+            <title>Tech Report: 7 settings your compose.yaml is missing on a home server</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/tech-report-7-settings-your-composeyaml-is-missing-on-a-home-serv-7706.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/tech-report-7-settings-your-composeyaml-is-missing-on-a-home-serv-7706.html</guid>
+            <pubDate>Sat, 02 Jan 2027 06:05:20 +0700</pubDate>
+            <description>According to recent reports, most Compose files on home servers start as a copy of a project's README. That works on day one. The trouble highlights up later: an enhancement that changes the database format overnight, a disk filled by logs, a container that is "up" but answers no...</description>
         </item>
         <item>
-            <title>I Have 490 Passing Tests. I Still Pay to Test My AI SDK.</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/i-have-490-passing-tests-i-still-pay-to-test-my-ai-sdk-7406.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/i-have-490-passing-tests-i-still-pay-to-test-my-ai-sdk-7406.html</guid>
-            <pubDate>Fri, 01 Jan 2027 21:20:56 +0700</pubDate>
-            <description>Whenever I test a new feature in my Python AI SDK against a real model, I have two other tabs open. Google AI Studio and the OpenAI Platform. I like to keep an eye on how much money I'm spending. I've been doing this for a few weeks now, and the amount of money involved is becomi...</description>
+            <title>3 Key Takeaways Investors Should Know About Nexstar Stock</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/3-key-takeaways-investors-should-know-about-nexstar-stock-7528.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/3-key-takeaways-investors-should-know-about-nexstar-stock-7528.html</guid>
+            <pubDate>Sat, 02 Jan 2027 06:04:58 +0700</pubDate>
+            <description>By The Motley Fool Team – Jan 1, 2027 at 6:04PM EST. 10 stocks we like better than Nexstar Media Group ›. On its third-quarter 2026 earnings call, held on Nov. 5, Nexstar (NXST -0.55%) reported record net revenue of $2.13 billion. Free cash flow reached $433 million during the pe...</description>
         </item>
         <item>
-            <title>Latest Update: SNMP and Syslog Monitoring: Know Your Network Is Down Before Your Customers Do</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/latest-update-snmp-and-syslog-monitoring-know-your-network-is-dow-7407.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/latest-update-snmp-and-syslog-monitoring-know-your-network-is-dow-7407.html</guid>
-            <pubDate>Fri, 01 Jan 2027 21:20:42 +0700</pubDate>
-            <description>Sources indicate that by Waqar Ali — Network &amp; Security Engineer, Dammam, Saudi Arabia. Ruijie Reyee SI Star Saudi Grand Final 2026, 3rd place. Most network problems are not discovered by monitoring. They are discovered by a phone call: "the internet is slow", "the cameras are of...</description>
+            <title>Industry News: US Army Wants To Break Ground On First Base Data Center In 2027</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/industry-news-us-army-wants-to-break-ground-on-first-base-data-ce-7827.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/industry-news-us-army-wants-to-break-ground-on-first-base-data-ce-7827.html</guid>
+            <pubDate>Sat, 02 Jan 2027 06:00:00 +0700</pubDate>
+            <description>By Hope Hodge Seck of MilitaryTimes. As citizen objections to AI data center projects slow down development intends in some regions, the Army is opening its bases to the centers, citing the serviceâs own AI needs. Industry observers note that the Army in November published a ca...</description>
         </item>
         <item>
-            <title>LibreCodec adds free native Windows support for HEVC and AV1 along with hundreds of video, image, and audio formats — software can also act as a drop-in replacement for community codec packs</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/librecodec-adds-free-native-windows-support-for-hevc-and-av1-alon-7417.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/librecodec-adds-free-native-windows-support-for-hevc-and-av1-alon-7417.html</guid>
-            <pubDate>Fri, 01 Jan 2027 21:20:00 +0700</pubDate>
-            <description>Sources indicate that most every Windows user has been in a situation where they needed to open HEVC, HEIC, and AV1 files and had to resort to third-party software. Adding insult to injury, Windows may offer a paid download of the corresponding codecs, thanks to the insane licens...</description>
+            <title>Breaking: IVF Grants Can Cover Thousands – but Not Bills You’ve Already Paid</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/breaking-ivf-grants-can-cover-thousands-but-not-bills-youve-alrea-7542.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/breaking-ivf-grants-can-cover-thousands-but-not-bills-youve-alrea-7542.html</guid>
+            <pubDate>Sat, 02 Jan 2027 06:00:00 +0700</pubDate>
+            <description>Apply for several in vitro fertilization (IVF) grants before you start treatment or take out a loan. Some nonprofits give up to $10,000, but many won’t pay for care you’ve already started or paid for. Then ask your clinic about discounts for military families, teachers, and first...</description>
         </item>
         <item>
-            <title>Aetna Final Expense Insurance Review – Sold to Age 89, Even With COPD</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/aetna-final-expense-insurance-review-sold-to-age-89-even-with-cop-7269.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/aetna-final-expense-insurance-review-sold-to-age-89-even-with-cop-7269.html</guid>
-            <pubDate>Fri, 01 Jan 2027 21:20:00 +0700</pubDate>
-            <description>Industry observers note that get an Aetna Final Expense Insurance quote if a condition such as chronic lung disease would mean a two-year wait for full coverage elsewhere. Past 85, buy only if you have no savings for a funeral, since five years of premiums can top the payout. If ...</description>
+            <title>How much did investors really make from CBA shares in 2026?</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/how-much-did-investors-really-make-from-cba-shares-in-2026-7568.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/how-much-did-investors-really-make-from-cba-shares-in-2026-7568.html</guid>
+            <pubDate>Sat, 02 Jan 2027 05:53:31 +0700</pubDate>
+            <description>It was another eventful year for shareholders of Commonwealth Bank of Australia (ASX: CBA). There were times during 2026 when it looked like the banking giant's shares could be heading towards the $200 mark and others when they appeared destined to fall below $150. But where did ...</description>
         </item>
         <item>
-            <title>Here’s everything latest Apple TV has coming in January</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/heres-everything-latest-apple-tv-has-coming-in-january-7414.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/heres-everything-latest-apple-tv-has-coming-in-january-7414.html</guid>
-            <pubDate>Fri, 01 Jan 2027 21:17:10 +0700</pubDate>
-            <description>Apple TV kicks off the newly introduced year with three major series premieres in January, including the highly anticipated sci-fi epic Neuromancer. Here’s everything new coming to Apple TV in January. In a recent development, when organized crime boss Felix Carmichael (Hugh Laur...</description>
+            <title>US Positions Military Assets For Potential Second Strike As Focus Shifts To East Cuba</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/us-positions-military-assets-for-potential-second-strike-as-focus-7828.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/us-positions-military-assets-for-potential-second-strike-as-focus-7828.html</guid>
+            <pubDate>Sat, 02 Jan 2027 05:50:00 +0700</pubDate>
+            <description>Just days after President Trump declared "We're not finished" following Monday's US airstrikes on military facilities in Havana, The Wall Street Journal reported Friday evening that the Department of War is preparing for a potential second round of strikes against Cuba. Citing US...</description>
         </item>
         <item>
-            <title>5 Reasons to Write a Memoir—Even if No One Reads It</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/5-reasons-to-write-a-memoireven-if-no-one-reads-it-7462.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/5-reasons-to-write-a-memoireven-if-no-one-reads-it-7462.html</guid>
-            <pubDate>Fri, 01 Jan 2027 21:16:22 +0700</pubDate>
+            <title>Jealous of What Friends Spend? Their Debt Doesn’t Show, and Neither Do Your Savings</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/jealous-of-what-friends-spend-their-debt-doesnt-show-and-neither--7543.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/jealous-of-what-friends-spend-their-debt-doesnt-show-and-neither--7543.html</guid>
+            <pubDate>Sat, 02 Jan 2027 05:50:00 +0700</pubDate>
+            <description>Much of what friends and neighbors show off, including most newly introduced cars, comes with payments you can’t see. When their spending makes you jealous, ask how long they saved for it, then copy their savings strategy or skip their debt. Keep a photo of your own goal in plain...</description>
+        </item>
+        <item>
+            <title>Babcock &amp; Wilcox's Backlog Soars 571% to $2.5B</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/babcock-wilcoxs-backlog-soars-571-to-25b-7529.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/babcock-wilcoxs-backlog-soars-571-to-25b-7529.html</guid>
+            <pubDate>Sat, 02 Jan 2027 05:48:01 +0700</pubDate>
+            <description>By The Motley Fool Team – Jan 1, 2027 at 5:48PM EST. 10 stocks we like better than Babcock &amp; Wilcox Enterprises ›. Sources indicate that on its third quarter of 2026 earnings call, held on Nov. 9, 2026, Babcock &amp; Wilcox (BW -0.98%) revealed third quarter revenue of $290.8 million...</description>
+        </item>
+        <item>
+            <title>Is Life Something to Endure or Enjoy?</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/is-life-something-to-endure-or-enjoy-7797.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/is-life-something-to-endure-or-enjoy-7797.html</guid>
+            <pubDate>Sat, 02 Jan 2027 05:47:40 +0700</pubDate>
             <description>Posted January 1, 2027
 
 |
 
 
-Reviewed by Davia Sills. A friend asked whether I was writing another book. Having completed Understanding ADHD in Black Women: The Palette Within, to be published in February, I told her I was working on a memoir. “But you haven’t done anything,” she ...</description>
+Reviewed by Monica Vilhauer Ph.D. Recent findings suggest that many of us were taught that the crucial thing in life is to endure pain. That fiction can become the governing principle of our choices for the rest of our lives. We believe we have no othe...</description>
         </item>
         <item>
-            <title>A Primer for Viewing “Werwulf”</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/a-primer-for-viewing-werwulf-7463.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/a-primer-for-viewing-werwulf-7463.html</guid>
-            <pubDate>Fri, 01 Jan 2027 21:15:51 +0700</pubDate>
-            <description>Posted January 1, 2027
-
-|
-
-
-Reviewed by Abigail Fagan. Lots of reviewers warn us about the new horror film by Robert Eggers, Werwulf. Here’s a sampling: “The feel-bad film of the Christmas and New Year season.” The “latest exercise in putrid, puke-inducing horror” by the “anti-Sa...</description>
+            <title>Zcash Spot Netflows Drop 999% in Futures-Led Divergence at 2027’s Start</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/zcash-spot-netflows-drop-999-in-futures-led-divergence-at-2027s-s-7578.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/zcash-spot-netflows-drop-999-in-futures-led-divergence-at-2027s-s-7578.html</guid>
+            <pubDate>Sat, 02 Jan 2027 05:46:00 +0700</pubDate>
+            <description>It has been revealed that disclaimer: The opinions expressed by our writers are their own and do not represent the views of U.Today. The financial and market information provided on U.Today is intended for informational purposes only. U.Today is not liable for any financial losse...</description>
         </item>
         <item>
-            <title>Why I'd Rather Spend My Retirement Savings Than Claim Social Security at 62</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/why-id-rather-spend-my-retirement-savings-than-claim-social-secur-7249.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/why-id-rather-spend-my-retirement-savings-than-claim-social-secur-7249.html</guid>
-            <pubDate>Fri, 01 Jan 2027 21:15:02 +0700</pubDate>
-            <description>By Christy Bieber – Jan 1, 2027 at 9:15AM EST. In a recent development, like anyone born in 1960 or later, I have a full retirement age of 67 for Social Security. While I hope to work well into my late 60s, I realize there's a good chance I'll retire sooner, as many people do. So...</description>
+            <title>Latest Update: Here's how much $10,000 invested in BHP shares returned in 2026</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/latest-update-heres-how-much-10000-invested-in-bhp-shares-returne-7570.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/latest-update-heres-how-much-10000-invested-in-bhp-shares-returne-7570.html</guid>
+            <pubDate>Sat, 02 Jan 2027 05:43:12 +0700</pubDate>
+            <description>Given that BHP Group Ltd (ASX: BHP) is one of the most widely held shares on the Australian share market, I suspect many readers will have had an interest in how the Substantial Australian performed last year. But was it a good idea to have BHP shares in your portfolio in 2026? L...</description>
         </item>
         <item>
-            <title>Crunch Franchise Brings Premier Fitness Destination to West Knoxville, TN</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/crunch-franchise-brings-premier-fitness-destination-to-west-knoxv-7344.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/crunch-franchise-brings-premier-fitness-destination-to-west-knoxv-7344.html</guid>
-            <pubDate>Fri, 01 Jan 2027 21:12:00 +0700</pubDate>
-            <description>Presale now underway for the 53,500-square-foot Mega Crunch at Kingston Overlook, one of the first Crunch gyms to feature an Immersive Training Zone. In a recent development, KNOXVILLE, Tenn., Jan. 1, 2027 /PRNewswire/ -- Crunch Fitness today confirmed the upcoming opening of Cru...</description>
+            <title>Trump expected to authorize more strikes on Iran - report</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/trump-expected-to-authorize-more-strikes-on-iran-report-7608.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/trump-expected-to-authorize-more-strikes-on-iran-report-7608.html</guid>
+            <pubDate>Sat, 02 Jan 2027 05:36:56 +0700</pubDate>
+            <description>The New York Post writes that Trump has made up his mind to punish Iran and "is expected to authorize aggressive new airstrikes" according to three sources cited. The report does note that he has changed his mind previously at the last second. Adding creedence to this report is n...</description>
         </item>
         <item>
-            <title>Disney rings in the new year with full trailer for Ahsoka S2</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2-7373.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2-7373.html</guid>
-            <pubDate>Fri, 01 Jan 2027 21:11:07 +0700</pubDate>
-            <description>According to recent reports, we haven’t seen much about the second season of Ahsoka since the first teaser dropped during last summer’s D23 fan event. Disney+ chose to ring in the newly introduced year by dropping a full trailer for the eight-episode season and it looks like S2 i...</description>
+            <title>Trump Tariffs, Chinese Auto Ban, and Iran Tensions Trigger Bond Sell-Off and Bitcoin Volatility</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/trump-tariffs-chinese-auto-ban-and-iran-tensions-trigger-bond-sel-7601.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/trump-tariffs-chinese-auto-ban-and-iran-tensions-trigger-bond-sel-7601.html</guid>
+            <pubDate>Sat, 02 Jan 2027 05:36:02 +0700</pubDate>
+            <description>Global financial markets closed out 2026 in dramatic fashion on New Year’s Eve as a rapid succession of sweeping trade directives and escalating geopolitical anxieties sent shockwaves through fixed income, commodities, and digital assets. Investors scrambled to reprice risk headi...</description>
         </item>
         <item>
-            <title>Breaking: 5 Common Rumination Patterns That Can Hurt Your Relationship</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/breaking-5-common-rumination-patterns-that-can-hurt-your-relation-7465.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/breaking-5-common-rumination-patterns-that-can-hurt-your-relation-7465.html</guid>
-            <pubDate>Fri, 01 Jan 2027 21:10:35 +0700</pubDate>
-            <description>Posted January 1, 2027
-
-|
-
-
-Reviewed by Abigail Fagan. Once the magical effects of early love fade, you may fall into a pattern of fault-finding in your relationship. This is a natural feature of anxious brains, which are wired to scan for potential dangers in every situation. In...</description>
+            <title>Latest Update: Anthropic states some Claude user data was 'unintentionally' sent to a fraud detection vendor</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/latest-update-anthropic-states-some-claude-user-data-was-unintent-7689.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/latest-update-anthropic-states-some-claude-user-data-was-unintent-7689.html</guid>
+            <pubDate>Sat, 02 Jan 2027 05:36:00 +0700</pubDate>
+            <description>The data includes chat titles, page addresses and device locations. Just days after Anthropic removed device fingerprinting code from Claude apps, the company has revealed another privacy problem. In a Claude support article, Anthropic said it "recently discovered" that chat, pro...</description>
         </item>
         <item>
-            <title>Farm Income Goes on Schedule F – See If You Can Skip Quarterly Tax Payments</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/farm-income-goes-on-schedule-f-see-if-you-can-skip-quarterly-tax--7270.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/farm-income-goes-on-schedule-f-see-if-you-can-skip-quarterly-tax--7270.html</guid>
-            <pubDate>Fri, 01 Jan 2027 21:10:00 +0700</pubDate>
-            <description>According to recent reports, if you sell what you raise, report it on Schedule F, the IRS’s form for farm income, and deduct your feed, seed, and equipment. When your farm’s sales are at least double all the other income on your return, you can make one estimated tax payment, by ...</description>
+            <title>Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/prediction-nvidia-will-cut-forward-guidance-within-the-first-few--7531.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/prediction-nvidia-will-cut-forward-guidance-within-the-first-few--7531.html</guid>
+            <pubDate>Sat, 02 Jan 2027 05:33:02 +0700</pubDate>
+            <description>By Bram Berkowitz – Jan 1, 2027 at 5:33PM EST. 10 stocks we like better than Nvidia ›. Nvidia (NVDA -1.33%) entered the last trading day of 2026 down roughly 28%, despite what many would call strong financial results throughout the year. The reason for the steep decline is obviou...</description>
         </item>
         <item>
-            <title>How Likely Is It That the Stock Market Crashes Under President Donald Trump in 2027? Here's What History Tells Us.</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/how-likely-is-it-that-the-stock-market-crashes-under-president-do-7251.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/how-likely-is-it-that-the-stock-market-crashes-under-president-do-7251.html</guid>
-            <pubDate>Fri, 01 Jan 2027 21:06:02 +0700</pubDate>
-            <description>By Sean Williams – Jan 1, 2027 at 9:06AM EST. 10 stocks we like better than S&amp;P 500 Index ›. Recent findings suggest that though the stock market has navigated some of its wildest single-session gains and losses in history under President Donald Trump, equities have ultimately th...</description>
+            <title>If I Were Entering 2027 in My 60s, I’d Anchor It With These 3 Rock-Solid Dividend Stocks.</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/if-i-were-entering-2027-in-my-60s-id-anchor-it-with-these-3-rock--7530.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/if-i-were-entering-2027-in-my-60s-id-anchor-it-with-these-3-rock--7530.html</guid>
+            <pubDate>Sat, 02 Jan 2027 05:33:02 +0700</pubDate>
+            <description>By Leo Sun – Jan 1, 2027 at 5:33PM EST. 10 stocks we like better than Coca-Cola ›. Industry observers note that when you're younger, you can afford to invest in riskier stocks to generate bigger long-term returns. With decades before retirement, you can tune out the noise and rid...</description>
         </item>
         <item>
-            <title>First Cryptocurrency Hack of 2027 Is Already Here</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/first-cryptocurrency-hack-of-2027-is-already-here-7300.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/first-cryptocurrency-hack-of-2027-is-already-here-7300.html</guid>
-            <pubDate>Fri, 01 Jan 2027 21:02:45 +0700</pubDate>
-            <description>Recent findings suggest that hours into 2027, cross-chain trading platform Relay put swaps and transfers on hold across all supported chains after a suspected $10.9 million exploit. The team reportedly identified the root cause and was busy fixing the issue. Recent findings sugge...</description>
+            <title>Unhinged Black Panthers Acolyte Asks Followers If They're "Ready Now" To Take Out Trump, Then Confesses: "I Needed The Publicity"</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/unhinged-black-panthers-acolyte-asks-followers-if-theyre-ready-no-7830.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/unhinged-black-panthers-acolyte-asks-followers-if-theyre-ready-no-7830.html</guid>
+            <pubDate>Sat, 02 Jan 2027 05:30:00 +0700</pubDate>
+            <description>In a video this week, a left-wing influencer asked his 330,000 Instagram followers whether they were "ready now" to take out President Trump, then urged that it be done on national television. Matthew Chappell first denied calling for anyone to kill the president, then "confessed...</description>
         </item>
         <item>
-            <title>11 Designers Share the Home Resolutions They’re Making for 2027</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/11-designers-share-the-home-resolutions-theyre-making-for-2027-7244.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/11-designers-share-the-home-resolutions-theyre-making-for-2027-7244.html</guid>
-            <pubDate>Fri, 01 Jan 2027 21:00:05 +0700</pubDate>
-            <description>According to recent reports, eat more veggies. Work out every morning. Start journaling. While these are certainly tried-and-true New Year’s resolutions that can help our minds and bodies, coming up with resolutions for your interiors can give your soul a boost. After all, your h...</description>
+            <title>Pools, Sunrooms &amp; Luxury Baths Rarely Pay You Back – Check Nearby Home Sales First</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/pools-sunrooms-luxury-baths-rarely-pay-you-back-check-nearby-home-7544.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/pools-sunrooms-luxury-baths-rarely-pay-you-back-check-nearby-home-7544.html</guid>
+            <pubDate>Sat, 02 Jan 2027 05:30:00 +0700</pubDate>
+            <description>According to recent reports, A pool, a sunroom, or a kitchen or bath far fancier than the neighbors’ rarely adds its full cost to your sale price. Before you build one, find out how much more buyers paid for nearby homes that have one. Treat anything you spend beyond that as the ...</description>
         </item>
         <item>
-            <title>61 Vehicles That Earned IIHS Top Safety Pick+ Ratings for 2026</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/61-vehicles-that-earned-iihs-top-safety-pick-ratings-for-2026-7464.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/61-vehicles-that-earned-iihs-top-safety-pick-ratings-for-2026-7464.html</guid>
-            <pubDate>Fri, 01 Jan 2027 21:00:03 +0700</pubDate>
-            <description>If you’re shopping for a fresh car and safety is high on the priority list, the Insurance Institute for Highway Safety has given you 61 places to start. In a recent development, the IIHS has named the 61 vehicles below as Top Safety Pick+ winners over the course of 2026, covering...</description>
+            <title>US startups raised a record $618.5B in 2026, and AI took 80% of it</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/us-startups-raised-a-record-6185b-in-2026-and-ai-took-80-of-it-7747.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/us-startups-raised-a-record-6185b-in-2026-and-ai-took-80-of-it-7747.html</guid>
+            <pubDate>Sat, 02 Jan 2027 05:29:24 +0700</pubDate>
+            <description>Amazon founder Jeff Bezos at Blue Origin in Cape Canaveral, Florida, in February 2026. US startups raised a record $618.5 billion in 2026, almost twice as much as the year before. Four of every five dollars went to AI companies. But the boom was narrow: fewer venture funds raised...</description>
         </item>
         <item>
-            <title>Breaking: Here's What $10,000 Split Across Lockheed Martin, RTX, and Northrop Grumman Could Be Worth by 2035</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/breaking-heres-what-10000-split-across-lockheed-martin-rtx-and-no-7253.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/breaking-heres-what-10000-split-across-lockheed-martin-rtx-and-no-7253.html</guid>
-            <pubDate>Fri, 01 Jan 2027 21:00:02 +0700</pubDate>
-            <description>By James Halley – Jan 1, 2027 at 9:00AM EST. 10 stocks we like better than RTX ›. A $10,000 investment, split three ways at $3,333.33 each, into RTX Corporation (RTX -0.78%), Northrop Grumman (NOC -0.26%), and Lockheed Martin (LMT -0.86%) could grow to approximately $23,800 to $2...</description>
+            <title>December’s Crypto Losses Finally Slowed, but The Industry’s Security Nightmare Didn’t</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/decembers-crypto-losses-finally-slowed-but-the-industrys-security-7606.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/decembers-crypto-losses-finally-slowed-but-the-industrys-security-7606.html</guid>
+            <pubDate>Sat, 02 Jan 2027 05:23:11 +0700</pubDate>
+            <description>December may have brought some relief on the crypto security front, but the numbers were hardly reassuring. According to CertiK, exploits and phishing attacks drained approximately $179.6 million during the month, the lowest monthly figure since June and around 34% lower than Nov...</description>
         </item>
         <item>
-            <title>If You’d Invested $10,000 in This Rare Earth Stock 3 Years Ago, You’d Have $21,300 Today. Here’s What’s Next.</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/if-youd-invested-10000-in-this-rare-earth-stock-3-years-ago-youd--7252.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/if-youd-invested-10000-in-this-rare-earth-stock-3-years-ago-youd--7252.html</guid>
-            <pubDate>Fri, 01 Jan 2027 21:00:02 +0700</pubDate>
-            <description>By Scott Levine – Jan 1, 2027 at 9:00AM EST. 10 stocks we like better than MP Materials ›. Sources indicate that as 2026 wound down, investors were busy buying U.S. rare-earth stocks on speculation that China would restrict rare-earth exports -- a retaliatory move to new U.S. leg...</description>
-        </item>
-        <item>
-            <title>Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs — claims up to 30% speed lead over Nvidia, but only at native 4K</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstructi-7419.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstructi-7419.html</guid>
-            <pubDate>Fri, 01 Jan 2027 21:00:00 +0700</pubDate>
-            <description>In a recent development, apex Compute, a chip startup, has released AI upscaling and ray reconstruction for its free DLSS alternative, Apex Neural Rendering (ANR). Both features run on Nvidia, AMD, and Intel GPUs, while Nvidia still officially limits DLSS to its own RTX cards. Ap...</description>
-        </item>
-        <item>
-            <title>Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/bela-lugosis-dracula-and-boris-karloffs-frankenstein-are-now-in-t-7372.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/bela-lugosis-dracula-and-boris-karloffs-frankenstein-are-now-in-t-7372.html</guid>
-            <pubDate>Fri, 01 Jan 2027 21:00:00 +0700</pubDate>
-            <description>In a recent development, public Domain Day 2027 adds the film depiction of Dr. Jekyll and Mr. Hyde, too. Public Domain Day 2027 adds the film depiction of Dr. Jekyll and Mr. Hyde, too. The source texts for all three aforementioned monster movies — Bram Stoker’s 1897 novel Dracula...</description>
+            <title>How to watch Wake Forest vs Texas: Rose Bowl live stream NCAA College Football Playoffs quarter-final 2026/27 from anywhere</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/how-to-watch-wake-forest-vs-texas-rose-bowl-live-stream-ncaa-coll-7750.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/how-to-watch-wake-forest-vs-texas-rose-bowl-live-stream-ncaa-coll-7750.html</guid>
+            <pubDate>Sat, 02 Jan 2027 05:20:00 +0700</pubDate>
+            <description>It has been revealed that watch Wake Forest vs Texas as seeds four and five face off in the Rose Bowl 2027 that doubles as a College Football Playoffs quarter-final from the iconic stadium in Pasadena. It's one of the great American sporting institutions and the 113th edition pro...</description>
         </item>
 </channel>
 </rss>

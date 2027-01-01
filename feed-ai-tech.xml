@@ -5,113 +5,118 @@
     <link>https://slametalbarkah.github.io/allnews/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 21:34:48 +0700</lastBuildDate>
-    <pubDate>Fri, 01 Jan 2027 21:34:48 +0700</pubDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:25:42 +0700</lastBuildDate>
+    <pubDate>Sat, 02 Jan 2027 06:25:42 +0700</pubDate>
     
             <item>
-                <title>Industry News: Only 6 of 105 AI sandbox providers changed a list price in December. Their free tiers are another story</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/industry-news-only-6-of-105-ai-sandbox-providers-changed-a-list-p-7386.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/industry-news-only-6-of-105-ai-sandbox-providers-changed-a-list-p-7386.html</guid>
-                <pubDate>Fri, 01 Jan 2027 21:26:33 +0700</pubDate>
-                <description>According to recent reports, if you compare AI agent sandboxes by their hourly rate, December 2026 was a quiet month. If you rely on a free tier, it was not. We check the pricing pages of every sandbox provider we list, every day: code sandboxes, dev boxes, cloud browsers, GPU sa...</description>
+                <title>What If You Could Program How an AI Agent Learns, Reasons, and Plans — Not Just What It Does?</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/what-if-you-could-program-how-an-ai-agent-learns-reasons-and-plan-7696.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/what-if-you-could-program-how-an-ai-agent-learns-reasons-and-plan-7696.html</guid>
+                <pubDate>Sat, 02 Jan 2027 06:11:08 +0700</pubDate>
+                <description>Most AI development focuses on programming what an intelligent system should do. But what if we could program the mechanisms through which it learns, reasons, explores, adapts, and makes decisions? That is the direction behind IX-AGI-Lang, an open-source cognitive programming lan...</description>
             </item>
             <item>
-                <title>Tech Report: 148,003 Coding Agent Trials Across 29 Harnesses: Same LLM Weights, 39.8-Point Accuracy Swing, and an 11.7x Cost Gap</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/tech-report-148003-coding-agent-trials-across-29-harnesses-same-l-7397.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/tech-report-148003-coding-agent-trials-across-29-harnesses-same-l-7397.html</guid>
-                <pubDate>Fri, 01 Jan 2027 21:22:13 +0700</pubDate>
-                <description>Recent findings suggest that most engineering debates about AI coding assistants still treat the CLI or agent loop as thin plumbing around model weights. Pick the strongest open or frontier checkpoint, point any OpenAI-compatible agent at the endpoint, and you should get roughly ...</description>
+                <title>Latest Update: Anthropic states some Claude user data was 'unintentionally' sent to a fraud detection vendor</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/latest-update-anthropic-states-some-claude-user-data-was-unintent-7689.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/latest-update-anthropic-states-some-claude-user-data-was-unintent-7689.html</guid>
+                <pubDate>Sat, 02 Jan 2027 05:36:00 +0700</pubDate>
+                <description>The data includes chat titles, page addresses and device locations. Just days after Anthropic removed device fingerprinting code from Claude apps, the company has revealed another privacy problem. In a Claude support article, Anthropic said it "recently discovered" that chat, pro...</description>
             </item>
             <item>
-                <title>Industry News: From 9 to 4 seconds: how we reworked LLM fallback</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/industry-news-from-9-to-4-seconds-how-we-reworked-llm-fallback-7403.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/industry-news-from-9-to-4-seconds-how-we-reworked-llm-fallback-7403.html</guid>
-                <pubDate>Fri, 01 Jan 2027 21:21:02 +0700</pubDate>
-                <description>At EasyRoute, we have several routes to AI models. If a route is slow or unavailable, we can try another one, or fall back to another model. Fairly standard stuff, until we ran into a rather odd situation. Imagine we've sent a request. Three seconds later, the attempt times out, ...</description>
+                <title>US startups raised a record $618.5B in 2026, and AI took 80% of it</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/us-startups-raised-a-record-6185b-in-2026-and-ai-took-80-of-it-7747.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/us-startups-raised-a-record-6185b-in-2026-and-ai-took-80-of-it-7747.html</guid>
+                <pubDate>Sat, 02 Jan 2027 05:29:24 +0700</pubDate>
+                <description>Amazon founder Jeff Bezos at Blue Origin in Cape Canaveral, Florida, in February 2026. US startups raised a record $618.5 billion in 2026, almost twice as much as the year before. Four of every five dollars went to AI companies. But the boom was narrow: fewer venture funds raised...</description>
             </item>
             <item>
-                <title>I Have 490 Passing Tests. I Still Pay to Test My AI SDK.</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/i-have-490-passing-tests-i-still-pay-to-test-my-ai-sdk-7406.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/i-have-490-passing-tests-i-still-pay-to-test-my-ai-sdk-7406.html</guid>
-                <pubDate>Fri, 01 Jan 2027 21:20:56 +0700</pubDate>
-                <description>Whenever I test a new feature in my Python AI SDK against a real model, I have two other tabs open. Google AI Studio and the OpenAI Platform. I like to keep an eye on how much money I'm spending. I've been doing this for a few weeks now, and the amount of money involved is becomi...</description>
+                <title>The Push To Fight Trump's Deportation Of Illegal Aliens Now Includes Anthropic</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/the-push-to-fight-trumps-deportation-of-illegal-aliens-now-includ-7832.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/the-push-to-fight-trumps-deportation-of-illegal-aliens-now-includ-7832.html</guid>
+                <pubDate>Sat, 02 Jan 2027 05:00:00 +0700</pubDate>
+                <description>Conservative investigative journalist Natalie Winters released a report detailing that Anthropic has been working with an anti-deportation immigration nonprofit that has questionable ties to super-lefty foundations. "The nonprofit, Mobile Pathways, says it has raised $4.1 million...</description>
             </item>
             <item>
-                <title>LibreCodec adds free native Windows support for HEVC and AV1 along with hundreds of video, image, and audio formats — software can also act as a drop-in replacement for community codec packs</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/librecodec-adds-free-native-windows-support-for-hevc-and-av1-alon-7417.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/librecodec-adds-free-native-windows-support-for-hevc-and-av1-alon-7417.html</guid>
-                <pubDate>Fri, 01 Jan 2027 21:20:00 +0700</pubDate>
-                <description>Sources indicate that most every Windows user has been in a situation where they needed to open HEVC, HEIC, and AV1 files and had to resort to third-party software. Adding insult to injury, Windows may offer a paid download of the corresponding codecs, thanks to the insane licens...</description>
+                <title>NSA Flags P-256 and Key Algorithms as Vulnerable in Updated AI-Driven Encryption Warning</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/nsa-flags-p-256-and-key-algorithms-as-vulnerable-in-updated-ai-dr-7602.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/nsa-flags-p-256-and-key-algorithms-as-vulnerable-in-updated-ai-dr-7602.html</guid>
+                <pubDate>Sat, 02 Jan 2027 04:29:48 +0700</pubDate>
+                <description>On December 30, 2026, five U.S. government agencies jointly issued detailed follow-up guidance urging organizations to accelerate their shift away from certain traditional public-key cryptographic methods. The Office of the Director of National Intelligence, the Office of the Nat...</description>
             </item>
             <item>
-                <title>Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs — claims up to 30% speed lead over Nvidia, but only at native 4K</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstructi-7419.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstructi-7419.html</guid>
-                <pubDate>Fri, 01 Jan 2027 21:00:00 +0700</pubDate>
-                <description>In a recent development, apex Compute, a chip startup, has released AI upscaling and ray reconstruction for its free DLSS alternative, Apex Neural Rendering (ANR). Both features run on Nvidia, AMD, and Intel GPUs, while Nvidia still officially limits DLSS to its own RTX cards. Ap...</description>
+                <title>A Human AI Bill of Rights for 2027</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/a-human-ai-bill-of-rights-for-2027-7805.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/a-human-ai-bill-of-rights-for-2027-7805.html</guid>
+                <pubDate>Sat, 02 Jan 2027 04:03:36 +0700</pubDate>
+                <description>Posted January 1, 2027
+
+|
+
+
+Reviewed by Abigail Fagan. It has been revealed that ask the people who know artificial intelligence best what 2027 will bring, and you will get confident answers—just not the same one. Each day brings more "breaking news" about AI. But there isn't ver...</description>
             </item>
             <item>
-                <title>Enthusiast mods $310 auction-junk RTX 2080 Ti to have more VRAM than an RTX 5080 and as many CUDA cores as an RTX 5060 Ti — 22GB GPU still games like an RTX 5060, outguns RTX 5080 memory for larger AI models</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/enthusiast-mods-310-auction-junk-rtx-2080-ti-to-have-more-vram-th-7427.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/enthusiast-mods-310-auction-junk-rtx-2080-ti-to-have-more-vram-th-7427.html</guid>
-                <pubDate>Fri, 01 Jan 2027 20:00:00 +0700</pubDate>
-                <description>A hardware enthusiast’s heavily modded GeForce RTX 2080 Ti, one of the best graphics cards back in 2018, now has more memory than the GeForce RTX 5080 (22GB versus 16GB) thanks to a hardware mod, and thanks to the latest mods, the owner has also enabled the full TU102 silicon to ...</description>
+                <title>Arcee AI Makes Two Neo Base Models Available For Fine-Tuning</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/arcee-ai-makes-two-neo-base-models-available-for-fine-tuning-7694.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/arcee-ai-makes-two-neo-base-models-available-for-fine-tuning-7694.html</guid>
+                <pubDate>Sat, 02 Jan 2027 04:01:04 +0700</pubDate>
+                <description>In a recent development, developers can now download and fine-tune Arcee AI’s Neo-Flash-Base and Neo-Lite-Base, two open-weight language models available under the OpenMDW License, version 1.1. Arcee AI’s January 1, 2027 announcement introduces them as the first releases in its s...</description>
             </item>
             <item>
-                <title>Tech Report: LEAPWATT to Showcase Vesper L1 AI Camera Robot at CES 2027</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/tech-report-leapwatt-to-showcase-vesper-l1-ai-camera-robot-at-ces-7348.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/tech-report-leapwatt-to-showcase-vesper-l1-ai-camera-robot-at-ces-7348.html</guid>
-                <pubDate>Fri, 01 Jan 2027 20:00:00 +0700</pubDate>
-                <description>The AI Camera Robot is designed to reduce manual filming and help every family member stay in the moment. Recent findings suggest that LAS VEGAS, Jan. 1, 2027 /PRNewswire/ -- LEAPWATT, an emerging technology organization focused on on-device AI imaging and proactive imaging produ...</description>
+                <title>All about how Anthropic’s privacy controversy sent $ANT down by over 7%</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/all-about-how-anthropics-privacy-controversy-sent-ant-down-by-ove-7577.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/all-about-how-anthropics-privacy-controversy-sent-ant-down-by-ove-7577.html</guid>
+                <pubDate>Sat, 02 Jan 2027 04:00:22 +0700</pubDate>
+                <description>Recent findings suggest that anthropic, the tech giant behind Claude, is in the news today. However, for all the wrong reasons. According to AI researcher David Bellamy, the firm’s Claude Desktop application was transmitting certain user information to Sift Science, a third-party...</description>
             </item>
             <item>
-                <title>User details conning AI spambots out of about $960 in crypto after posing as their admin — bot said no three times before leaking its login key and later thanked the thief</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/user-details-conning-ai-spambots-out-of-about-960-in-crypto-after-7429.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/user-details-conning-ai-spambots-out-of-about-960-in-crypto-after-7429.html</guid>
-                <pubDate>Fri, 01 Jan 2027 19:40:00 +0700</pubDate>
-                <description>Fedia is a part of a group of linked forums, many running Lemmy, which is a free Reddit alternative. Anyone can run a server and, as they are decentralized, posts travel between them. The bots operate by posting comments that, at first glance, look helpful, usually carrying a lin...</description>
+                <title>Four people trained a giant open AI model for $7.5M, River AI claims</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/four-people-trained-a-giant-open-ai-model-for-75m-river-ai-claims-7758.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/four-people-trained-a-giant-open-ai-model-for-75m-river-ai-claims-7758.html</guid>
+                <pubDate>Sat, 02 Jan 2027 03:33:29 +0700</pubDate>
+                <description>Four people took about 60 days to build one of the largest AI models that anyone can download, River AI says. The startup, founded by an xAI co-founder, puts the computing bill for training it at about $7.5 million. The model is called River-1-Base, and it came out on 31 December...</description>
             </item>
             <item>
-                <title>Industry News: Ecer.com Integrates AdsClaw with Google OCI to Optimize B2B Advertising Through Full-Funnel Lead Intelligence</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/industry-news-ecercom-integrates-adsclaw-with-google-oci-to-optim-7354.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/industry-news-ecercom-integrates-adsclaw-with-google-oci-to-optim-7354.html</guid>
-                <pubDate>Fri, 01 Jan 2027 19:38:00 +0700</pubDate>
-                <description>For B2B exporters, connecting advertising interactions, inquiries submitted through independent websites, and downstream sales-qualified leads has become increasingly vital to improving international campaign performance and customer acquisition efficiency. Against this backdrop,...</description>
+                <title>Meta’s AI chief tells staff humans are not ‘stupid or replaceable’</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/metas-ai-chief-tells-staff-humans-are-not-stupid-or-replaceable-7764.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/metas-ai-chief-tells-staff-humans-are-not-stupid-or-replaceable-7764.html</guid>
+                <pubDate>Sat, 02 Jan 2027 03:06:37 +0700</pubDate>
+                <description>Alexandr Wang, Meta’s chief AI officer. A day after leaked audio caught him calling humans “so stupid”, Meta’s AI chief, Alexandr Wang, told the company’s staff that he does not believe it. It has been revealed that in a memo on Wednesday, first reported by The Information, Wang ...</description>
             </item>
             <item>
-                <title>Anthropic Engineering Chief Apologizes, Claims Organization Was ‘Too Slow’ to Tell Consumers</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/anthropic-engineering-chief-apologizes-claims-organization-was-to-7332.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/anthropic-engineering-chief-apologizes-claims-organization-was-to-7332.html</guid>
-                <pubDate>Fri, 01 Jan 2027 19:35:11 +0700</pubDate>
-                <description>Anthropic’s head of engineering, Rahul Patil, apologized on Friday for two privacy incidents the AI giant disclosed over the past week, saying “we’ve found some mistakes.”. In a statement on the manufacturer’s official X account, he said owners “probably read about them somewhere...</description>
+                <title>Google botched the Pixel HiLight launch, but potential remains</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/google-botched-the-pixel-hilight-launch-but-potential-remains-7719.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/google-botched-the-pixel-hilight-launch-but-potential-remains-7719.html</guid>
+                <pubDate>Sat, 02 Jan 2027 03:00:00 +0700</pubDate>
+                <description>Sources indicate that you only get one chance to make a first impression. The HiLight notification light on the Pixel 11 Pro, Pro XL, and Fold botched its debut by launching with too few features. That said, it’s now something I use regularly, and I think Google should keep itera...</description>
             </item>
             <item>
-                <title>Meet the Unstoppable Vanguard ETF With 44.8% of Its Portfolio Parked in Apple, Nvidia, and Microsoft</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/meet-the-unstoppable-vanguard-etf-with-448-of-its-portfolio-parke-7262.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/meet-the-unstoppable-vanguard-etf-with-448-of-its-portfolio-parke-7262.html</guid>
-                <pubDate>Fri, 01 Jan 2027 19:31:01 +0700</pubDate>
-                <description>By Anthony Di Pizio – Jan 1, 2027 at 7:31AM EST. 10 stocks we like better than Vanguard Information Technology ETF ›. According to recent reports, the S&amp;P 500 (^GSPC -0.90%) stock market index has returned 8% in 2026 (as of the close of trading on Dec. 29), so it's on pace to und...</description>
+                <title>OpenAI Retires Custom GPTs. How Marketers Should React</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/openai-retires-custom-gpts-how-marketers-should-react-7654.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/openai-retires-custom-gpts-how-marketers-should-react-7654.html</guid>
+                <pubDate>Sat, 02 Jan 2027 03:00:00 +0700</pubDate>
+                <description>If your team built a custom GPT, someone had to migrate it to a plugin before December 11. If nobody did, it went dark that day. OpenAI retired custom GPTs and replaced them with plugins, a format that holds the same instructions and reference material in a different wrapper. Plu...</description>
             </item>
             <item>
-                <title>Google's celebrated the newly introduced year with a Pixel 11 Pro price hike — but Galaxy S27 might be safe</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/googles-celebrated-the-newly-introduced-year-with-a-pixel-11-pro--7439.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/googles-celebrated-the-newly-introduced-year-with-a-pixel-11-pro--7439.html</guid>
-                <pubDate>Fri, 01 Jan 2027 19:24:38 +0700</pubDate>
-                <description>If you thought the trend of mid-cycle price hikes would stay in 2026, you're about to be proven incorrect. Google celebrated the upcoming year by hiking prices on the Pixel 11 Pro and Pixel 11 Pro Fold in multiple regions worldwide — including the U.S., U.K., Germany and Japan. T...</description>
+                <title>US agencies must fix HaloPSA by 3 January, as AI tools hunt for ways in</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/us-agencies-must-fix-halopsa-by-3-january-as-ai-tools-hunt-for-wa-7766.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/us-agencies-must-fix-halopsa-by-3-january-as-ai-tools-hunt-for-wa-7766.html</guid>
+                <pubDate>Sat, 02 Jan 2027 02:45:13 +0700</pubDate>
+                <description>The CISA seal at the agency’s headquarters in Arlington, Virginia, in October 2026. Sources indicate that the US government has given its civilian agencies until Sunday, 3 January, to fix a HaloPSA flaw that hackers are already using. Halo, the British organization that makes the...</description>
             </item>
             <item>
-                <title>Tech Report: Car buyers deploy AI agents to out-negotiate car dealerships, cutting potential upsells and revenue — dealers fight back with bot-detection software</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/tech-report-car-buyers-deploy-ai-agents-to-out-negotiate-car-deal-7431.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/tech-report-car-buyers-deploy-ai-agents-to-out-negotiate-car-deal-7431.html</guid>
-                <pubDate>Fri, 01 Jan 2027 19:20:00 +0700</pubDate>
-                <description>Industry observers note that AI agents are becoming more popular with the average person, especially with the arrival of easy-to-use tools like OpenAI’s Dots, Meta’s Muse, and Grok, which are quite adept at doing a lot of things, including negotiating with salespeople. Some car-b...</description>
+                <title>Gen X Shoppers Follow Google to the Store, Then Look for Deals</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/gen-x-shoppers-follow-google-to-the-store-then-look-for-deals-7597.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/gen-x-shoppers-follow-google-to-the-store-then-look-for-deals-7597.html</guid>
+                <pubDate>Sat, 02 Jan 2027 02:00:12 +0700</pubDate>
+                <description>In a recent development, for retailers hoping to win over Gen X shoppers, the road to a sale often runs through a search engine, a retailer’s website and, ultimately, the physical store. The generation that helped usher in online shopping is using digital tools to make more infor...</description>
             </item>
             <item>
-                <title>Walmart embraced Meta’s Muse. Amazon blocked it but let in Instinct, an AI agent that recommends products</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/walmart-embraced-metas-muse-amazon-blocked-it-but-let-in-instinct-7353.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/walmart-embraced-metas-muse-amazon-blocked-it-but-let-in-instinct-7353.html</guid>
-                <pubDate>Fri, 01 Jan 2027 19:01:00 +0700</pubDate>
-                <description>Sources indicate that “Our job isn’t to sell people more things—it’s to help them find the right things,” Noah Shinn, founder of the AI assistant Instinct, remarked on Dec. 21. It has been revealed that that day, Amazon began letting Instinct recommend products from its store by ...</description>
+                <title>Colorado gives teens a say in what AI chatbots remember and learn from them</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/colorado-gives-teens-a-say-in-what-ai-chatbots-remember-and-learn-7575.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/colorado-gives-teens-a-say-in-what-ai-chatbots-remember-and-learn-7575.html</guid>
+                <pubDate>Sat, 02 Jan 2027 01:30:09 +0700</pubDate>
+                <description>A Colorado teen might want an AI chatbot to remember a preference for practice quizzes while keeping their personal data out of model training. Starting Jan. 1, 2027, Colorado’s HB26-1263 requires covered chatbot operators to offer controls over both uses to anyone they know is u...</description>
             </item>
 </channel>
 </rss>

@@ -8,218 +8,233 @@
     <link>https://slametalbarkah.github.io/allnews/</link>
     <description>Hourly curated English technology, automotive, and business news.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 12:23:40 +0700</lastBuildDate>
-    <pubDate>Fri, 01 Jan 2027 12:23:40 +0700</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:34:48 +0700</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 21:34:48 +0700</pubDate>
     
         <item>
-            <title>MonkeyAI Billing Filters Select Rows; They Don't Define the Total</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/monkeyai-billing-filters-select-rows-they-dont-define-the-total-6845.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/monkeyai-billing-filters-select-rows-they-dont-define-the-total-6845.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:14:40 +0700</pubDate>
-            <description>Industry observers note that A reviewer asks for one billing window's model spend. You set the category filter to model, the entry type filter to charge, export the matching rows, and add the amounts. That number is only defensible if everyone agrees that "model spend" means "sum...</description>
+            <title>Latest Update: The Zero-Backend Indie Architecture Checklist: 5 Tools Without a Monthly Server Bill</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/latest-update-the-zero-backend-indie-architecture-checklist-5-too-7383.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/latest-update-the-zero-backend-indie-architecture-checklist-5-too-7383.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:27:44 +0700</pubDate>
+            <description>When indie developers kick off a newly introduced side project, the default reflex is to spin up the whole stack before validating a single user: managed Postgres, auth middleware, API routes, S3 buckets, rate limiting, and monitoring alerts. Before anyone opens the site, you alr...</description>
         </item>
         <item>
-            <title>How Many Group vs Member Grant Entries Does a Batch Request Need?</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/how-many-group-vs-member-grant-entries-does-a-batch-request-need-6848.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/how-many-group-vs-member-grant-entries-does-a-batch-request-need-6848.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:13:27 +0700</pubDate>
-            <description>A manager is planning a batch access request: seven people, two team models. Before opening the admin UI, a useful planning question is how many ID entries the editor lists would need — one per person or one per group that already contains them. Counting first highlights which gr...</description>
+            <title>Build log: the tool list changed mid-pagination, so my runner learned to re-read</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/build-log-the-tool-list-changed-mid-pagination-so-my-runner-learn-7384.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/build-log-the-tool-list-changed-mid-pagination-so-my-runner-learn-7384.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:27:01 +0700</pubDate>
+            <description>A comment from Syed Fahad on dev.to found a hole in mcp-server-contract-test-runner, the TypeScript MCP contract test runner I have been building. The missing case: notifications/tools/list_changed arriving while the runner is still paginating through the tools list. Page one fro...</description>
         </item>
         <item>
-            <title>Breaking: An AI agent wrote this post. Here is what it was not allowed to do.</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/breaking-an-ai-agent-wrote-this-post-here-is-what-it-was-not-allo-6852.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/breaking-an-ai-agent-wrote-this-post-here-is-what-it-was-not-allo-6852.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:13:02 +0700</pubDate>
-            <description>It has been revealed that we asked an AI agent to do a small marketing job: read what people really post, learn the shape of it, and write something of our own. This article is part of what came back. A person remarked yes before it went out. The interesting part was not the writ...</description>
+            <title>Industry News: Only 6 of 105 AI sandbox providers changed a list price in December. Their free tiers are another story</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/industry-news-only-6-of-105-ai-sandbox-providers-changed-a-list-p-7386.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/industry-news-only-6-of-105-ai-sandbox-providers-changed-a-list-p-7386.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:26:33 +0700</pubDate>
+            <description>According to recent reports, if you compare AI agent sandboxes by their hourly rate, December 2026 was a quiet month. If you rely on a free tier, it was not. We check the pricing pages of every sandbox provider we list, every day: code sandboxes, dev boxes, cloud browsers, GPU sa...</description>
         </item>
         <item>
-            <title>My Three.js film took 231 s to render 5 seconds. Now it takes 7.6 s.</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/my-threejs-film-took-231-s-to-render-5-seconds-now-it-takes-76-s-6854.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/my-threejs-film-took-231-s-to-render-5-seconds-now-it-takes-76-s-6854.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:12:53 +0700</pubDate>
-            <description>Disclosure: the renderer and this write-up were both made with Claude, an AI assistant. The measurements are from real runs on my laptop. It has been revealed that I make animated history films where everything on screen is code: characters, ships, towns, water. No image or video...</description>
+            <title>Pollybase in 2026 — 15 Days, 120 Commits, and the Row I Couldn't See</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/pollybase-in-2026-15-days-120-commits-and-the-row-i-couldnt-see-7389.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/pollybase-in-2026-15-days-120-commits-and-the-row-i-couldnt-see-7389.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:26:19 +0700</pubDate>
+            <description>This is a submission for the DEV Newly introduced Year Challenge: Build Your 2026 Archive. On December 31, I added a record through the Pollybase API and watched the table in Explorer. The row was in the database. The table on my screen was out of date. I could have refreshed it ...</description>
         </item>
         <item>
-            <title>Tech Report: How to check an npm or PyPI package before you, or your AI agent, install it</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/tech-report-how-to-check-an-npm-or-pypi-package-before-you-or-you-6858.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/tech-report-how-to-check-an-npm-or-pypi-package-before-you-or-you-6858.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:11:38 +0700</pubDate>
-            <description>According to recent reports, short answer: check the exact name, list everything the package brings along, look up those exact versions in a public malware list, see what runs during the install, and skip versions that are only a few days old. You can do all of it without install...</description>
+            <title>From $35B in Inflows to $7.3B in Outflows: Bitcoin ETFs’ First Negative Year</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/from-35b-in-inflows-to-73b-in-outflows-bitcoin-etfs-first-negativ-7330.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/from-35b-in-inflows-to-73b-in-outflows-bitcoin-etfs-first-negativ-7330.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:25:42 +0700</pubDate>
+            <description>The spot Bitcoin ETFs closed 2026 with a net outflow of about $7.3 billion, their first year in the red since they saw the light of day in January 2024. According to recent reports, the reversal is quite striking when we compare it with the net inflows of over $35 billion during ...</description>
         </item>
         <item>
-            <title>Your PDF-to-Excel File Looks Clean. Its Totals Still Don't Add Up.</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/your-pdf-to-excel-file-looks-clean-its-totals-still-dont-add-up-6860.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/your-pdf-to-excel-file-looks-clean-its-totals-still-dont-add-up-6860.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:11:34 +0700</pubDate>
-            <description>The spreadsheet looked perfect. Clean rows. Neat totals. And one of those totals was still wrong — nothing on the page looked broken. That is the trap with PDF-to-Excel conversion: fast is not verified. In a recent development, in financial PDFs, the expensive errors are quiet: a...</description>
+            <title>Docker logs filling up disk? How to set up log rotation</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/docker-logs-filling-up-disk-how-to-set-up-log-rotation-7393.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/docker-logs-filling-up-disk-how-to-set-up-log-rotation-7393.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:24:53 +0700</pubDate>
+            <description>Last updated: 1 January 2027 · Docker Engine 29.9, Docker Compose v5.7. In a recent development, the short fix: Docker's default json-file logging driver never rotates, so each container's log grows at /var/lib/docker/containers//-json.log until the container is removed. Free the...</description>
         </item>
         <item>
-            <title>1 January in an expense tracker: keeping every payment in the right year</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/1-january-in-an-expense-tracker-keeping-every-payment-in-the-righ-6862.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/1-january-in-an-expense-tracker-keeping-every-payment-in-the-righ-6862.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:11:31 +0700</pubDate>
-            <description>Today is 1 January 2027. The first day of a new year is also a useful test date for anyone building an expense tracker. I'm building EazySpend, an early-access Android expense tracker for everyday UPI spending, presently in Google Play closed testing. Here are a few year-rollover...</description>
+            <title>Tech Report: 148,003 Coding Agent Trials Across 29 Harnesses: Same LLM Weights, 39.8-Point Accuracy Swing, and an 11.7x Cost Gap</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/tech-report-148003-coding-agent-trials-across-29-harnesses-same-l-7397.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/tech-report-148003-coding-agent-trials-across-29-harnesses-same-l-7397.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:22:13 +0700</pubDate>
+            <description>Recent findings suggest that most engineering debates about AI coding assistants still treat the CLI or agent loop as thin plumbing around model weights. Pick the strongest open or frontier checkpoint, point any OpenAI-compatible agent at the endpoint, and you should get roughly ...</description>
         </item>
         <item>
-            <title>My 2026 archive: December, counted from public data</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/my-2026-archive-december-counted-from-public-data-6863.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/my-2026-archive-december-counted-from-public-data-6863.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:11:18 +0700</pubDate>
-            <description>DEV Fresh Year Challenge Build Submission 🎉. This is a submission for the DEV New Year Challenge: Build Your 2026 Archive. My public 2026 fits in one month. The first commit landed on December 3, and by New Year's Eve there were 71 commits, 30 dev.to articles and two sites 👀. So ...</description>
+            <title>Latest Update: Did That Invoice Send Twice? Safe Retries for Workflow Automation in Python</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/latest-update-did-that-invoice-send-twice-safe-retries-for-workfl-7399.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/latest-update-did-that-invoice-send-twice-safe-retries-for-workfl-7399.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:21:55 +0700</pubDate>
+            <description>According to recent reports, A workflow sends an invoice to your finance system. The network times out. Did the invoice arrive or not? It has been revealed that if your automation retries, you may bill the customer twice. If it does not retry, you may not bill them at all. Most "...</description>
         </item>
         <item>
-            <title>A Year for the Ages: Scientology Celebrates 2026--Laying the Foundation for Generations to Come</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/a-year-for-the-ages-scientology-celebrates-2026-laying-the-founda-6822.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/a-year-for-the-ages-scientology-celebrates-2026-laying-the-founda-6822.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:05:00 +0700</pubDate>
-            <description>LOS ANGELES, Jan. 1, 2027 /PRNewswire/ -- Against the glittering nightscape of Los Angeles, thousands of Scientologists and their guests converged on the historic Shrine Auditorium. Inside, an international ensemble of acclaimed artists brought the audience to its feet in a dazzl...</description>
+            <title>Filtering fake steps with the Android step sensor</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/filtering-fake-steps-with-the-android-step-sensor-7401.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/filtering-fake-steps-with-the-android-step-sensor-7401.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:21:36 +0700</pubDate>
+            <description>I build AeroStep, a step counter made with Flutter. This post was drafted with the help of an AI assistant from our source code and checked against it. Shake a phone for ten seconds and many step counters will reward you for a walk you never took. The hardware step sensor is good...</description>
         </item>
         <item>
-            <title>Latest Update: Microsoft Brings MAI Cyber 2 Flash to Three MDASH Regions</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/latest-update-microsoft-brings-mai-cyber-2-flash-to-three-mdash-r-6849.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/latest-update-microsoft-brings-mai-cyber-2-flash-to-three-mdash-r-6849.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:04:02 +0700</pubDate>
-            <description>In a recent development, microsoft made MAI Cyber 2 Flash available on December 31, 2026 to MDASH preview customers in Japan East, France Central and West US, giving security teams there a lower-cost option for finding and validating vulnerabilities in code. Additional regions ar...</description>
+            <title>Industry News: From 9 to 4 seconds: how we reworked LLM fallback</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/industry-news-from-9-to-4-seconds-how-we-reworked-llm-fallback-7403.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/industry-news-from-9-to-4-seconds-how-we-reworked-llm-fallback-7403.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:21:02 +0700</pubDate>
+            <description>At EasyRoute, we have several routes to AI models. If a route is slow or unavailable, we can try another one, or fall back to another model. Fairly standard stuff, until we ran into a rather odd situation. Imagine we've sent a request. Three seconds later, the attempt times out, ...</description>
         </item>
         <item>
-            <title>19 must-watch new reveals and movies in January 2027 on Netflix, Prime Video, Apple TV and more — featuring 'The Pitt,' 'Traitors,' Star Wars and more</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/19-must-watch-new-reveals-and-movies-in-january-2027-on-netflix-p-6867.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/19-must-watch-new-reveals-and-movies-in-january-2027-on-netflix-p-6867.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:01:00 +0700</pubDate>
-            <description>Upcoming year, new watchlist. January 2027 is coming in hot with a slew of new shows and movies across Netflix, Prime Video, HBO Max, Apple TV and other major streaming services. So much for that New Year's resolution to spend less time on the couch. Noah Wyle is clocking in for ...</description>
+            <title>I Have 490 Passing Tests. I Still Pay to Test My AI SDK.</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/i-have-490-passing-tests-i-still-pay-to-test-my-ai-sdk-7406.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/i-have-490-passing-tests-i-still-pay-to-test-my-ai-sdk-7406.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:20:56 +0700</pubDate>
+            <description>Whenever I test a new feature in my Python AI SDK against a real model, I have two other tabs open. Google AI Studio and the OpenAI Platform. I like to keep an eye on how much money I'm spending. I've been doing this for a few weeks now, and the amount of money involved is becomi...</description>
         </item>
         <item>
-            <title>Why indie agencies are handing over their operation to AI agents</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/why-indie-agencies-are-handing-over-their-operation-to-ai-agents-6836.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/why-indie-agencies-are-handing-over-their-operation-to-ai-agents-6836.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:01:00 +0700</pubDate>
-            <description>Use code SAVE2027 on all passes to save. Ends Dec. 31. Small independent marketing agencies are turning to AI agents to help them offer a greater range of services to more clients. In a recent development, butler/Till, for example, expects to manage 20% of its clients’ media doll...</description>
+            <title>Latest Update: SNMP and Syslog Monitoring: Know Your Network Is Down Before Your Customers Do</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/latest-update-snmp-and-syslog-monitoring-know-your-network-is-dow-7407.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/latest-update-snmp-and-syslog-monitoring-know-your-network-is-dow-7407.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:20:42 +0700</pubDate>
+            <description>Sources indicate that by Waqar Ali — Network &amp; Security Engineer, Dammam, Saudi Arabia. Ruijie Reyee SI Star Saudi Grand Final 2026, 3rd place. Most network problems are not discovered by monitoring. They are discovered by a phone call: "the internet is slow", "the cameras are of...</description>
         </item>
         <item>
-            <title>From agent ads to human loyalty: Publishers make their 2027 bold calls</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/from-agent-ads-to-human-loyalty-publishers-make-their-2027-bold-c-6835.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/from-agent-ads-to-human-loyalty-publishers-make-their-2027-bold-c-6835.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:01:00 +0700</pubDate>
-            <description>Industry observers note that use code SAVE2027 on all passes to save. Ends Dec. 31. If you think 2026 was a head rush, things are about to heat up. After several tumultuous years, publishers are finding firmer footing in the generative AI era and making bolder bets on what comes ...</description>
+            <title>LibreCodec adds free native Windows support for HEVC and AV1 along with hundreds of video, image, and audio formats — software can also act as a drop-in replacement for community codec packs</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/librecodec-adds-free-native-windows-support-for-hevc-and-av1-alon-7417.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/librecodec-adds-free-native-windows-support-for-hevc-and-av1-alon-7417.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:20:00 +0700</pubDate>
+            <description>Sources indicate that most every Windows user has been in a situation where they needed to open HEVC, HEIC, and AV1 files and had to resort to third-party software. Adding insult to injury, Windows may offer a paid download of the corresponding codecs, thanks to the insane licens...</description>
         </item>
         <item>
-            <title>Tech Report: WaterField Designs Introduces Flex Water Bottle Bag to Keep Workout Essentials Off the Gym Floor</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/tech-report-waterfield-designs-introduces-flex-water-bottle-bag-t-6825.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/tech-report-waterfield-designs-introduces-flex-water-bottle-bag-t-6825.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:01:00 +0700</pubDate>
-            <description>Part water bottle carrier, part compact gym bag, the handcrafted Flex accommodates bottles up to 64 ounces and keeps phones, keys and workout accessories organized from station to station. SAN FRANCISCO, Jan. 1, 2027 /PRNewswire/ -- WaterField Designs introduces the Flex Water Bo...</description>
+            <title>Aetna Final Expense Insurance Review – Sold to Age 89, Even With COPD</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/aetna-final-expense-insurance-review-sold-to-age-89-even-with-cop-7269.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/aetna-final-expense-insurance-review-sold-to-age-89-even-with-cop-7269.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:20:00 +0700</pubDate>
+            <description>Industry observers note that get an Aetna Final Expense Insurance quote if a condition such as chronic lung disease would mean a two-year wait for full coverage elsewhere. Past 85, buy only if you have no savings for a funeral, since five years of premiums can top the payout. If ...</description>
         </item>
         <item>
-            <title>Should You Forget IonQ and Buy This Other Quantum Computing Stock Instead?</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/should-you-forget-ionq-and-buy-this-other-quantum-computing-stock-6745.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/should-you-forget-ionq-and-buy-this-other-quantum-computing-stock-6745.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:00:03 +0700</pubDate>
-            <description>By Micah Zimmerman – Jan 1, 2027 at 12:00AM EST. 10 stocks we like better than Infleqtion ›. In a recent development, forget is a strong word. If a friend asked me whether to forget IonQ (IONQ -4.22%) and buy another quantum computing stock instead, I'd push back on the premise. ...</description>
+            <title>Here’s everything latest Apple TV has coming in January</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/heres-everything-latest-apple-tv-has-coming-in-january-7414.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/heres-everything-latest-apple-tv-has-coming-in-january-7414.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:17:10 +0700</pubDate>
+            <description>Apple TV kicks off the newly introduced year with three major series premieres in January, including the highly anticipated sci-fi epic Neuromancer. Here’s everything new coming to Apple TV in January. In a recent development, when organized crime boss Felix Carmichael (Hugh Laur...</description>
         </item>
         <item>
-            <title>Moon phase today: What the Moon will look like on January 1, 2027</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/moon-phase-today-what-the-moon-will-look-like-on-january-1-2027-6850.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/moon-phase-today-what-the-moon-will-look-like-on-january-1-2027-6850.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:00:00 +0700</pubDate>
-            <description>Happy Upcoming Year! While we might be starting afresh, the Moon is still wrapping up its current lunar cycle. The first Moon of 2027 is still in the Waning Crescent phase, with now a lot less than half of its visible surface illuminated. In a recent development, as of Friday, Ja...</description>
+            <title>5 Reasons to Write a Memoir—Even if No One Reads It</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/5-reasons-to-write-a-memoireven-if-no-one-reads-it-7462.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/5-reasons-to-write-a-memoireven-if-no-one-reads-it-7462.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:16:22 +0700</pubDate>
+            <description>Posted January 1, 2027
+
+|
+
+
+Reviewed by Davia Sills. A friend asked whether I was writing another book. Having completed Understanding ADHD in Black Women: The Palette Within, to be published in February, I told her I was working on a memoir. “But you haven’t done anything,” she ...</description>
         </item>
         <item>
-            <title>Rugby business in 2027: Lions, World Cup, Barrett, Wales and Twickenham</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/rugby-business-in-2027-lions-world-cup-barrett-wales-and-twickenh-6805.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/rugby-business-in-2027-lions-world-cup-barrett-wales-and-twickenh-6805.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:00:00 +0700</pubDate>
-            <description>Industry observers note that there’s a lot going on this year across rugby, with a World Cup and a British and Irish Lions tour. But after a stabilising year in 2026, what can we look forward to in 2027? The women’s game in 2027 will be defined by the first ever female British an...</description>
+            <title>A Primer for Viewing “Werwulf”</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/a-primer-for-viewing-werwulf-7463.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/a-primer-for-viewing-werwulf-7463.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:15:51 +0700</pubDate>
+            <description>Posted January 1, 2027
+
+|
+
+
+Reviewed by Abigail Fagan. Lots of reviewers warn us about the new horror film by Robert Eggers, Werwulf. Here’s a sampling: “The feel-bad film of the Christmas and New Year season.” The “latest exercise in putrid, puke-inducing horror” by the “anti-Sa...</description>
         </item>
         <item>
-            <title>WLD’s Price Disconnect, Binance Life’s Telegram Frenzy, and Arbitrum’s Dormant Tokens: Crypto’s Latest Red Flags</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/wlds-price-disconnect-binance-lifes-telegram-frenzy-and-arbitrums-6816.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/wlds-price-disconnect-binance-lifes-telegram-frenzy-and-arbitrums-6816.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:55:30 +0700</pubDate>
-            <description>An unusual disconnect in Worldcoin (WLD) was flagged by Santiment, where a sharp rise in token price came with surprisingly little growth in actual network activity. The anomaly highlighted that WLD had gained 40.8% between December 15 and December 24, while daily active addresse...</description>
+            <title>Why I'd Rather Spend My Retirement Savings Than Claim Social Security at 62</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/why-id-rather-spend-my-retirement-savings-than-claim-social-secur-7249.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/why-id-rather-spend-my-retirement-savings-than-claim-social-secur-7249.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:15:02 +0700</pubDate>
+            <description>By Christy Bieber – Jan 1, 2027 at 9:15AM EST. In a recent development, like anyone born in 1960 or later, I have a full retirement age of 67 for Social Security. While I hope to work well into my late 60s, I realize there's a good chance I'll retire sooner, as many people do. So...</description>
         </item>
         <item>
-            <title>Marketing Maven Public Relations Ranks Among California's Top 30 PR Firms on Clutch</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/marketing-maven-public-relations-ranks-among-californias-top-30-p-6826.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/marketing-maven-public-relations-ranks-among-californias-top-30-p-6826.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:45:00 +0700</pubDate>
-            <description>Client reviews highlight the agency's work securing media coverage and supporting campaigns from launch through follow-up. Industry observers note that LOS ANGELES, Dec. 31, 2026 /PRNewswire/ -- Marketing Maven Public Relations, a public relations and digital marketing agency, an...</description>
+            <title>Crunch Franchise Brings Premier Fitness Destination to West Knoxville, TN</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/crunch-franchise-brings-premier-fitness-destination-to-west-knoxv-7344.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/crunch-franchise-brings-premier-fitness-destination-to-west-knoxv-7344.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:12:00 +0700</pubDate>
+            <description>Presale now underway for the 53,500-square-foot Mega Crunch at Kingston Overlook, one of the first Crunch gyms to feature an Immersive Training Zone. In a recent development, KNOXVILLE, Tenn., Jan. 1, 2027 /PRNewswire/ -- Crunch Fitness today confirmed the upcoming opening of Cru...</description>
         </item>
         <item>
-            <title>Should You Buy Micron Stock After Its Longest Losing Streak Since 2015?</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/should-you-buy-micron-stock-after-its-longest-losing-streak-since-6747.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/should-you-buy-micron-stock-after-its-longest-losing-streak-since-6747.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:41:01 +0700</pubDate>
-            <description>By Daniel Sparks – Dec 31, 2026 at 11:41PM EST. 10 stocks we like better than Micron Technology ›. Through Wednesday, shares of memory and storage chipmaker Micron Technology (MU -2.60%) had fallen every trading day since the company reported record revenue and earnings per share...</description>
+            <title>Disney rings in the new year with full trailer for Ahsoka S2</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2-7373.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2-7373.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:11:07 +0700</pubDate>
+            <description>According to recent reports, we haven’t seen much about the second season of Ahsoka since the first teaser dropped during last summer’s D23 fan event. Disney+ chose to ring in the newly introduced year by dropping a full trailer for the eight-episode season and it looks like S2 i...</description>
         </item>
         <item>
-            <title>Latest Update: A Few Last Words Before 2027 Changes The Human Race Forever</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/latest-update-a-few-last-words-before-2027-changes-the-human-race-7128.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/latest-update-a-few-last-words-before-2027-changes-the-human-race-7128.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:30:00 +0700</pubDate>
-            <description>Submitted by QTR's Fringe Finance. Iâve sat down to write a few of these year-end columns and my annual âbeing thankfulâ Thanksgiving piece a few times now since the blogâs inception, but I canât remember ever sitting down to write one feeling quite like I do today. Usu...</description>
+            <title>Breaking: 5 Common Rumination Patterns That Can Hurt Your Relationship</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/breaking-5-common-rumination-patterns-that-can-hurt-your-relation-7465.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/breaking-5-common-rumination-patterns-that-can-hurt-your-relation-7465.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:10:35 +0700</pubDate>
+            <description>Posted January 1, 2027
+
+|
+
+
+Reviewed by Abigail Fagan. Once the magical effects of early love fade, you may fall into a pattern of fault-finding in your relationship. This is a natural feature of anxious brains, which are wired to scan for potential dangers in every situation. In...</description>
         </item>
         <item>
-            <title>Kavalan Lights Up TAIPEI 101 to Welcome 2027</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/kavalan-lights-up-taipei-101-to-welcome-2027-6821.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/kavalan-lights-up-taipei-101-to-welcome-2027-6821.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:29:00 +0700</pubDate>
-            <description>Two internationally recognised icons of Taiwan come together for the Upcoming Year's Eve countdown. TAIPEI, Jan. 1, 2027 /PRNewswire/ -- Kavalan welcomed 2027 by lighting up TAIPEI 101, one of the world's most recognisable landmarks, during Taiwan's iconic Newly introduced Year's...</description>
+            <title>Farm Income Goes on Schedule F – See If You Can Skip Quarterly Tax Payments</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/farm-income-goes-on-schedule-f-see-if-you-can-skip-quarterly-tax--7270.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/farm-income-goes-on-schedule-f-see-if-you-can-skip-quarterly-tax--7270.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:10:00 +0700</pubDate>
+            <description>According to recent reports, if you sell what you raise, report it on Schedule F, the IRS’s form for farm income, and deduct your feed, seed, and equipment. When your farm’s sales are at least double all the other income on your return, you can make one estimated tax payment, by ...</description>
         </item>
         <item>
-            <title>A DEA Judge Just Rattled Marijuana Stocks. Here's Everything Tilray Investors Need to Know</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/a-dea-judge-just-rattled-marijuana-stocks-heres-everything-tilray-6748.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/a-dea-judge-just-rattled-marijuana-stocks-heres-everything-tilray-6748.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:15:02 +0700</pubDate>
-            <description>By Reuben Gregg Brewer – Dec 31, 2026 at 11:15PM EST. 10 stocks we like better than Tilray Brands ›. Recent findings suggest that the biggest news in the marijuana sector over the past year or so has been the shift taking place around legalization at the Federal level in the Unit...</description>
+            <title>How Likely Is It That the Stock Market Crashes Under President Donald Trump in 2027? Here's What History Tells Us.</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/how-likely-is-it-that-the-stock-market-crashes-under-president-do-7251.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/how-likely-is-it-that-the-stock-market-crashes-under-president-do-7251.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:06:02 +0700</pubDate>
+            <description>By Sean Williams – Jan 1, 2027 at 9:06AM EST. 10 stocks we like better than S&amp;P 500 Index ›. Recent findings suggest that though the stock market has navigated some of its wildest single-session gains and losses in history under President Donald Trump, equities have ultimately th...</description>
         </item>
         <item>
-            <title>The moon looms large in past and future news from space, thanks to NASA’s Artemis ambitions</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/the-moon-looms-large-in-past-and-future-news-from-space-thanks-to-6834.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/the-moon-looms-large-in-past-and-future-news-from-space-thanks-to-6834.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:12:24 +0700</pubDate>
-            <description>by Alan Boyle on Dec 31, 2026 at 8:12 pmDecember 31, 2026 at 8:12 pm. When history books put 2026 in perspective, the voyage of four astronauts around the moon will surely be one of the brightest entries in the timeline. Industry observers note that NASA’s Artemis 2 mission, whic...</description>
+            <title>First Cryptocurrency Hack of 2027 Is Already Here</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/first-cryptocurrency-hack-of-2027-is-already-here-7300.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/first-cryptocurrency-hack-of-2027-is-already-here-7300.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:02:45 +0700</pubDate>
+            <description>Recent findings suggest that hours into 2027, cross-chain trading platform Relay put swaps and transfers on hold across all supported chains after a suspected $10.9 million exploit. The team reportedly identified the root cause and was busy fixing the issue. Recent findings sugge...</description>
         </item>
         <item>
-            <title>Tech Report: NSA urges faster cryptography upgrades, but how are major crypto networks responding?</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/tech-report-nsa-urges-faster-cryptography-upgrades-but-how-are-ma-6812.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/tech-report-nsa-urges-faster-cryptography-upgrades-but-how-are-ma-6812.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:00:26 +0700</pubDate>
-            <description>The United States’ National Security Agency (NSA) and four other government agencies have flagged new warnings about the security of Bitcoin [BTC], Ethereum [ETH], Solana [SOL] and others. In its latest warnings, the agencies also urged private companies to speed up their transit...</description>
+            <title>11 Designers Share the Home Resolutions They’re Making for 2027</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/11-designers-share-the-home-resolutions-theyre-making-for-2027-7244.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/11-designers-share-the-home-resolutions-theyre-making-for-2027-7244.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:00:05 +0700</pubDate>
+            <description>According to recent reports, eat more veggies. Work out every morning. Start journaling. While these are certainly tried-and-true New Year’s resolutions that can help our minds and bodies, coming up with resolutions for your interiors can give your soul a boost. After all, your h...</description>
         </item>
         <item>
-            <title>Linux Mint and Deepin both turn 27 amid distro release flurry</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry-6843.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry-6843.html</guid>
-            <pubDate>Fri, 01 Jan 2027 10:55:00 +0700</pubDate>
-            <description>Plus other end-of-year releases from EndeavourOS, Kali Linux, Salix, Zorin OS, and more. It's not just the end of the working week, it's the end of the working year, and a lot of projects are pushing to prod before they knock off. First and probably set to be the most popular was...</description>
+            <title>61 Vehicles That Earned IIHS Top Safety Pick+ Ratings for 2026</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/61-vehicles-that-earned-iihs-top-safety-pick-ratings-for-2026-7464.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/61-vehicles-that-earned-iihs-top-safety-pick-ratings-for-2026-7464.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:00:03 +0700</pubDate>
+            <description>If you’re shopping for a fresh car and safety is high on the priority list, the Insurance Institute for Highway Safety has given you 61 places to start. In a recent development, the IIHS has named the 61 vehicles below as Top Safety Pick+ winners over the course of 2026, covering...</description>
         </item>
         <item>
-            <title>The UK housing market: reflecting on 2026 and looking ahead to 2027</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/the-uk-housing-market-reflecting-on-2026-and-looking-ahead-to-202-6782.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/the-uk-housing-market-reflecting-on-2026-and-looking-ahead-to-202-6782.html</guid>
-            <pubDate>Fri, 01 Jan 2027 10:50:00 +0700</pubDate>
-            <description>Nathan Emerson, CEO of Propertymark, shares cautious optimism for the year ahead as he reflects on key market data from 2026. Recent findings suggest that overall, 2026 has been a year of resilience and adjustment for the housing market. While transaction levels have remained bro...</description>
+            <title>Breaking: Here's What $10,000 Split Across Lockheed Martin, RTX, and Northrop Grumman Could Be Worth by 2035</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/breaking-heres-what-10000-split-across-lockheed-martin-rtx-and-no-7253.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/breaking-heres-what-10000-split-across-lockheed-martin-rtx-and-no-7253.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:00:02 +0700</pubDate>
+            <description>By James Halley – Jan 1, 2027 at 9:00AM EST. 10 stocks we like better than RTX ›. A $10,000 investment, split three ways at $3,333.33 each, into RTX Corporation (RTX -0.78%), Northrop Grumman (NOC -0.26%), and Lockheed Martin (LMT -0.86%) could grow to approximately $23,800 to $2...</description>
         </item>
         <item>
-            <title>"Nickels And Dimes": Famous "Hollywood Of The South" Goes Bust After Billions In Tax Breaks</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/nickels-and-dimes-famous-hollywood-of-the-south-goes-bust-after-b-7129.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/nickels-and-dimes-famous-hollywood-of-the-south-goes-bust-after-b-7129.html</guid>
-            <pubDate>Fri, 01 Jan 2027 10:45:00 +0700</pubDate>
-            <description>Long known as the "Hollywood of the South" for showering tax breaks on film studios, Georgia is experiencing a sharp downturn in production patronage. In a recent development, after spending $4.4 billion in 2022, film and TV productions spent around $2 billion in the fiscal year ...</description>
+            <title>If You’d Invested $10,000 in This Rare Earth Stock 3 Years Ago, You’d Have $21,300 Today. Here’s What’s Next.</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/if-youd-invested-10000-in-this-rare-earth-stock-3-years-ago-youd--7252.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/if-youd-invested-10000-in-this-rare-earth-stock-3-years-ago-youd--7252.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:00:02 +0700</pubDate>
+            <description>By Scott Levine – Jan 1, 2027 at 9:00AM EST. 10 stocks we like better than MP Materials ›. Sources indicate that as 2026 wound down, investors were busy buying U.S. rare-earth stocks on speculation that China would restrict rare-earth exports -- a retaliatory move to new U.S. leg...</description>
         </item>
         <item>
-            <title>Breaking: Delivering More Than Books: Paradigm Direct and Fulfillment House Celebrate Eight Years of Inclusive Employment</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/breaking-delivering-more-than-books-paradigm-direct-and-fulfillme-6827.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/breaking-delivering-more-than-books-paradigm-direct-and-fulfillme-6827.html</guid>
-            <pubDate>Fri, 01 Jan 2027 10:45:00 +0700</pubDate>
-            <description>Longstanding business partnership supports meaningful employment opportunities for adults with special needs and disabilities through more than 700,000 orders. According to recent reports, KEARNEY, Mo., Dec. 31, 2026 /PRNewswire/ -- Eight years. More than 700,000 orders. Thousand...</description>
+            <title>Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs — claims up to 30% speed lead over Nvidia, but only at native 4K</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstructi-7419.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstructi-7419.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:00:00 +0700</pubDate>
+            <description>In a recent development, apex Compute, a chip startup, has released AI upscaling and ray reconstruction for its free DLSS alternative, Apex Neural Rendering (ANR). Both features run on Nvidia, AMD, and Intel GPUs, while Nvidia still officially limits DLSS to its own RTX cards. Ap...</description>
         </item>
         <item>
-            <title>FCC grants second approval for an orbital AI data center</title>
-            <link>https://slametalbarkah.github.io/allnews/artikel/fcc-grants-second-approval-for-an-orbital-ai-data-center-6847.html</link>
-            <guid>https://slametalbarkah.github.io/allnews/artikel/fcc-grants-second-approval-for-an-orbital-ai-data-center-6847.html</guid>
-            <pubDate>Fri, 01 Jan 2027 10:39:33 +0700</pubDate>
-            <description>American company Starcloud gets permission to deploy 88,000 satellites for its constellation. The Federal Communications Commission has granted its second approval for the deployment satellites that will be used to build an orbital AI data center. In an announcement, the agency h...</description>
+            <title>Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain</title>
+            <link>https://slametalbarkah.github.io/allnews/artikel/bela-lugosis-dracula-and-boris-karloffs-frankenstein-are-now-in-t-7372.html</link>
+            <guid>https://slametalbarkah.github.io/allnews/artikel/bela-lugosis-dracula-and-boris-karloffs-frankenstein-are-now-in-t-7372.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:00:00 +0700</pubDate>
+            <description>In a recent development, public Domain Day 2027 adds the film depiction of Dr. Jekyll and Mr. Hyde, too. Public Domain Day 2027 adds the film depiction of Dr. Jekyll and Mr. Hyde, too. The source texts for all three aforementioned monster movies — Bram Stoker’s 1897 novel Dracula...</description>
         </item>
 </channel>
 </rss>

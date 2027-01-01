@@ -5,113 +5,113 @@
     <link>https://slametalbarkah.github.io/allnews/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:14:20 +0700</lastBuildDate>
-    <pubDate>Fri, 01 Jan 2027 06:14:20 +0700</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:23:40 +0700</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 12:23:40 +0700</pubDate>
     
+            <item>
+                <title>Breaking: An AI agent wrote this post. Here is what it was not allowed to do.</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/breaking-an-ai-agent-wrote-this-post-here-is-what-it-was-not-allo-6852.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/breaking-an-ai-agent-wrote-this-post-here-is-what-it-was-not-allo-6852.html</guid>
+                <pubDate>Fri, 01 Jan 2027 12:13:02 +0700</pubDate>
+                <description>It has been revealed that we asked an AI agent to do a small marketing job: read what people really post, learn the shape of it, and write something of our own. This article is part of what came back. A person remarked yes before it went out. The interesting part was not the writ...</description>
+            </item>
+            <item>
+                <title>Tech Report: How to check an npm or PyPI package before you, or your AI agent, install it</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/tech-report-how-to-check-an-npm-or-pypi-package-before-you-or-you-6858.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/tech-report-how-to-check-an-npm-or-pypi-package-before-you-or-you-6858.html</guid>
+                <pubDate>Fri, 01 Jan 2027 12:11:38 +0700</pubDate>
+                <description>According to recent reports, short answer: check the exact name, list everything the package brings along, look up those exact versions in a public malware list, see what runs during the install, and skip versions that are only a few days old. You can do all of it without install...</description>
+            </item>
+            <item>
+                <title>Latest Update: Microsoft Brings MAI Cyber 2 Flash to Three MDASH Regions</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/latest-update-microsoft-brings-mai-cyber-2-flash-to-three-mdash-r-6849.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/latest-update-microsoft-brings-mai-cyber-2-flash-to-three-mdash-r-6849.html</guid>
+                <pubDate>Fri, 01 Jan 2027 12:04:02 +0700</pubDate>
+                <description>In a recent development, microsoft made MAI Cyber 2 Flash available on December 31, 2026 to MDASH preview customers in Japan East, France Central and West US, giving security teams there a lower-cost option for finding and validating vulnerabilities in code. Additional regions ar...</description>
+            </item>
+            <item>
+                <title>Why indie agencies are handing over their operation to AI agents</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/why-indie-agencies-are-handing-over-their-operation-to-ai-agents-6836.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/why-indie-agencies-are-handing-over-their-operation-to-ai-agents-6836.html</guid>
+                <pubDate>Fri, 01 Jan 2027 12:01:00 +0700</pubDate>
+                <description>Use code SAVE2027 on all passes to save. Ends Dec. 31. Small independent marketing agencies are turning to AI agents to help them offer a greater range of services to more clients. In a recent development, butler/Till, for example, expects to manage 20% of its clients’ media doll...</description>
+            </item>
+            <item>
+                <title>FCC grants second approval for an orbital AI data center</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/fcc-grants-second-approval-for-an-orbital-ai-data-center-6847.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/fcc-grants-second-approval-for-an-orbital-ai-data-center-6847.html</guid>
+                <pubDate>Fri, 01 Jan 2027 10:39:33 +0700</pubDate>
+                <description>American company Starcloud gets permission to deploy 88,000 satellites for its constellation. The Federal Communications Commission has granted its second approval for the deployment satellites that will be used to build an orbital AI data center. In an announcement, the agency h...</description>
+            </item>
+            <item>
+                <title>Anthropic CTO Apologizes for Claude Privacy Lapses and Debuts Audits</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/anthropic-cto-apologizes-for-claude-privacy-lapses-and-debuts-aud-6851.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/anthropic-cto-apologizes-for-claude-privacy-lapses-and-debuts-aud-6851.html</guid>
+                <pubDate>Fri, 01 Jan 2027 10:39:07 +0700</pubDate>
+                <description>Anthropic is auditing all of its vendor relationships and its own data collection after two Claude privacy incidents, with Chief Technology Officer Rahul Patil personally apologizing for the mistakes and the organization’s slow communication. Recent findings suggest that in a sta...</description>
+            </item>
+            <item>
+                <title>Breaking: Anthropic Discloses Erroneous Sharing of Claude Data With Sift</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/breaking-anthropic-discloses-erroneous-sharing-of-claude-data-wit-6853.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/breaking-anthropic-discloses-erroneous-sharing-of-claude-data-wit-6853.html</guid>
+                <pubDate>Fri, 01 Jan 2027 10:13:01 +0700</pubDate>
+                <description>In a recent development, anthropic has disclosed that it unintentionally sent Claude chat, project, and artifact titles to Sift, a vendor it uses to detect fake accounts and fraud, along with page addresses and, in limited cases, mobile device location. Full conversations were no...</description>
+            </item>
+            <item>
+                <title>Tech Report: FCC approves Starcloud’s proposal to put 88,000 AI data center satellites into orbit</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/tech-report-fcc-approves-starclouds-proposal-to-put-88000-ai-data-6839.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/tech-report-fcc-approves-starclouds-proposal-to-put-88000-ai-data-6839.html</guid>
+                <pubDate>Fri, 01 Jan 2027 10:04:57 +0700</pubDate>
+                <description>UPDATED 22:04 EST / DECEMBER 31 2026. Recent findings suggest that starcloud Inc., a startup that’s trying to rival Elon Musk’s Space Exploration Technologies Corp. in the nascent orbital data center business, has just been granted approval by the Federal Communications Commissio...</description>
+            </item>
+            <item>
+                <title>FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/faa-secures-option-to-buy-potential-10-stake-in-ai-startup-air-sp-6840.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/faa-secures-option-to-buy-potential-10-stake-in-ai-startup-air-sp-6840.html</guid>
+                <pubDate>Fri, 01 Jan 2027 09:04:34 +0700</pubDate>
+                <description>UPDATED 21:04 EST / DECEMBER 31 2026. The U.S. government is lining up one more potential startup deal, as the Federal Aviation Administration today said it has acquired a warrant that gives it the option to acquire stock in the artificial intelligence firm Air Space Intelligence...</description>
+            </item>
+            <item>
+                <title>ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/threatsday-fbi-data-breach-record-openssh-fixes-ai-run-ransomware-6838.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/threatsday-fbi-data-breach-record-openssh-fixes-ai-run-ransomware-6838.html</guid>
+                <pubDate>Fri, 01 Jan 2027 09:03:00 +0700</pubDate>
+                <description>It has been revealed that some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets ...</description>
+            </item>
+            <item>
+                <title>ChatGPT Desktop bug sent users’ code to OpenAI servers</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/chatgpt-desktop-bug-sent-users-code-to-openai-servers-6844.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/chatgpt-desktop-bug-sent-users-code-to-openai-servers-6844.html</guid>
+                <pubDate>Fri, 01 Jan 2027 08:56:12 +0700</pubDate>
+                <description>UPDATED 20:56 EST / DECEMBER 31 2026. A bug in ChatGPT Desktop caused the application to send some users’ data to OpenAI Group PBC without their permission. Sources indicate that mooth Inc., a startup with an artificial intelligence service for detecting cybersecurity risks, reve...</description>
+            </item>
+            <item>
+                <title>Apache Software Foundation data breach exposed backups and credentials</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/apache-software-foundation-data-breach-exposed-backups-and-creden-6837.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/apache-software-foundation-data-breach-exposed-backups-and-creden-6837.html</guid>
+                <pubDate>Fri, 01 Jan 2027 08:44:48 +0700</pubDate>
+                <description>The Apache Software Foundation (ASF) revealed last week that a connector included in its enterprise identity management project, Syncope, allowed an attacker to access its internal systems, backups, and credentials. The security notification explained that the breach was made pos...</description>
+            </item>
+            <item>
+                <title>River AI releases cutting-edge River-1-Base model developed in 60 days</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-6846.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-6846.html</guid>
+                <pubDate>Fri, 01 Jan 2027 07:25:14 +0700</pubDate>
+                <description>UPDATED 19:25 EST / DECEMBER 31 2026. River AI Inc. today open-sourced River-1-Base, a large language model with 2.66 trillion parameters. Palo Alto, California-based River was founded in April by three former xAI Corp. researchers. It raised $1.1 billion a few months later from ...</description>
+            </item>
+            <item>
+                <title>OpenAI’s Codex sent private code changes to its servers despite owners disabling analytics</title>
+                <link>https://slametalbarkah.github.io/allnews/artikel/openais-codex-sent-private-code-changes-to-its-servers-despite-ow-6811.html</link>
+                <guid>https://slametalbarkah.github.io/allnews/artikel/openais-codex-sent-private-code-changes-to-its-servers-despite-ow-6811.html</guid>
+                <pubDate>Fri, 01 Jan 2027 06:30:02 +0700</pubDate>
+                <description>OpenAI’s coding app Codex sent local code changes to the firm’s servers even when consumers had switched off analytics, Codex chief Tibo Sottiaux said on Dec. 31. He noted the data went unused and OpenAI honored owners’ separate choice to keep their work out of model training. On...</description>
+            </item>
             <item>
                 <title>Microsoft's 15 AI Warnings for 2027 vs Its $45.2B Data-Center Ledger: Safety Alarm or Tollbooth?</title>
                 <link>https://slametalbarkah.github.io/allnews/artikel/microsofts-15-ai-warnings-for-2027-vs-its-452b-data-center-ledger-6581.html</link>
                 <guid>https://slametalbarkah.github.io/allnews/artikel/microsofts-15-ai-warnings-for-2027-vs-its-452b-data-center-ledger-6581.html</guid>
                 <pubDate>Fri, 01 Jan 2027 06:00:30 +0700</pubDate>
                 <description>Stacking Mustafa Suleyman's Dec 29 '15 Predictions for AI in 2027' beside Microsoft's $45.2B Q1 capex and $677B backlog to unpack the Safety Tollbooth, 3 builder rules, and Public Bet #13. Forty eight hours before twenty twenty seven began, Microsoft AI chief Mustafa Suleyman pub...</description>
-            </item>
-            <item>
-                <title>The Skynet Alibi: A Year of AI Doomaganda</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/the-skynet-alibi-a-year-of-ai-doomaganda-6593.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/the-skynet-alibi-a-year-of-ai-doomaganda-6593.html</guid>
-                <pubDate>Fri, 01 Jan 2027 06:00:08 +0700</pubDate>
-                <description>Personal opinion by Krystal Neely (Kode_Animator). STOP LETTING THEM DRIVE THE FUCKING NARRATIVE. Sources indicate that on December 26 I was bitching to Mega, my ChatGPT assistant, about how much AI doom hype we’d been fed all year. She proceeded to explain what twelve months of ...</description>
-            </item>
-            <item>
-                <title>Latest Update: Your S&amp;P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000.</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/latest-update-your-sp-500-index-fund-doesnt-own-spacex-or-anthrop-6385.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/latest-update-your-sp-500-index-fund-doesnt-own-spacex-or-anthrop-6385.html</guid>
-                <pubDate>Fri, 01 Jan 2027 05:33:01 +0700</pubDate>
-                <description>By Daniel Sparks – Dec 31, 2026 at 5:33PM EST. 10 stocks we like better than S&amp;P 500 Index ›. It has been revealed that from the close of its first day of trading on Nov. 19 through Tuesday's close, shares of artificial intelligence tech giant Anthropic (ANT -5.65%) soared about ...</description>
-            </item>
-            <item>
-                <title>Latest Update: Broadcom Inc. (AVGO) Stock: $15.7B Oracle AI Chip Loan Raises Credit Risks</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/latest-update-broadcom-inc-avgo-stock-157b-oracle-ai-chip-loan-ra-6490.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/latest-update-broadcom-inc-avgo-stock-157b-oracle-ai-chip-loan-ra-6490.html</guid>
-                <pubDate>Fri, 01 Jan 2027 05:25:28 +0700</pubDate>
-                <description>According to recent reports, broadcom Inc. (AVGO) faces rising credit risk after reportedly agreeing to provide Oracle with $15.7 billion in chip financing. The arrangement supports custom chip sales to Oracle for OpenAI’s computing operations. Broadcom shares fell 1.74% to $386....</description>
-            </item>
-            <item>
-                <title>Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-prob-6386.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-prob-6386.html</guid>
-                <pubDate>Fri, 01 Jan 2027 05:19:21 +0700</pubDate>
-                <description>By Robert Izquierdo – Dec 31, 2026 at 5:19PM EST. NASDAQ · As of 4:00 PM ET 12/31/26. Industry observers note that nvidia (NVDA -1.33%), an AI accelerators, graphics chips, and data-center networking hardware provider, closed at $134.85, down 1.33%. Thursday trading reflected pre...</description>
-            </item>
-            <item>
-                <title>It's a Wrap: 2026 — The year inflation returned, yields surged and the AI trade lost its momentum</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/its-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-6488.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/its-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-6488.html</guid>
-                <pubDate>Fri, 01 Jan 2027 05:02:17 +0700</pubDate>
-                <description>If there was one development that defined the financial markets in 2026, it was the reversal in interest rate expectations. Recent findings suggest that the year started with expectations for additional Federal Reserve easing. It ended with the Fed raising rates to 4.00%–4.25%, i...</description>
-            </item>
-            <item>
-                <title>FAA strikes deal for potential stake in AI firm Air Space Intelligence</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/faa-strikes-deal-for-potential-stake-in-ai-firm-air-space-intelli-6397.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/faa-strikes-deal-for-potential-stake-in-ai-firm-air-space-intelli-6397.html</guid>
-                <pubDate>Fri, 01 Jan 2027 04:14:28 +0700</pubDate>
-                <description>The Federal Aviation Administration struck an agreement with artificial intelligence firm Air Space Intelligence that grants the federal agency the option to buy stock in the organization, according to a press release on Thursday. The FAA said the deal would come at no upfront co...</description>
-            </item>
-            <item>
-                <title>Anthropic pledges to make cybersecurity ‘top priority’ in 2027 following AI lab breaches</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/anthropic-pledges-to-make-cybersecurity-top-priority-in-2027-foll-6563.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/anthropic-pledges-to-make-cybersecurity-top-priority-in-2027-foll-6563.html</guid>
-                <pubDate>Fri, 01 Jan 2027 04:09:19 +0700</pubDate>
-                <description>UPDATED 16:09 EST / DECEMBER 31 2026. Anthropic PBC will step up its cybersecurity efforts next year to fend off attempts to steal its artificial intelligence models’ code. “Anthropic is making security its top priority in the newly introduced year,” Chief Executive Officer Dario...</description>
-            </item>
-            <item>
-                <title>Anthropic Blocks Breaches Resembling Hack at Google</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/anthropic-blocks-breaches-resembling-hack-at-google-6469.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/anthropic-blocks-breaches-resembling-hack-at-google-6469.html</guid>
-                <pubDate>Fri, 01 Jan 2027 03:56:39 +0700</pubDate>
-                <description>Anthropic reportedly stopped and prevented attempts to breach its systems similar to the ones revealed by Google this week. Complete the form to unlock this article and enjoy unlimited free access to all PYMNTS content — no additional logins required. Recent findings suggest that...</description>
-            </item>
-            <item>
-                <title>Latest Update: AI Hardware Devices Could Take Center Stage in 2027</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/latest-update-ai-hardware-devices-could-take-center-stage-in-2027-6470.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/latest-update-ai-hardware-devices-could-take-center-stage-in-2027-6470.html</guid>
-                <pubDate>Fri, 01 Jan 2027 03:38:29 +0700</pubDate>
-                <description>Will 2027 be the year of the artificial intelligence-powered device? Complete the form to unlock this article and enjoy unlimited free access to all PYMNTS content — no additional logins required. As the Financial Times (FT) reported Thursday (Dec. 31), a wave of these devices wi...</description>
-            </item>
-            <item>
-                <title>Apple pushes back as OpenAI seeks more time to turn over documents</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-document-6624.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-document-6624.html</guid>
-                <pubDate>Fri, 01 Jan 2027 03:27:31 +0700</pubDate>
-                <description>Recent findings suggest that in a latest court filing, Apple says OpenAI is refusing to conduct a court-mandated search for documents it had previously agreed to look for. Here are the details. Industry observers note that since Apple sued OpenAI, two former employees, and io Pro...</description>
-            </item>
-            <item>
-                <title>NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key--6620.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key--6620.html</guid>
-                <pubDate>Fri, 01 Jan 2027 02:52:04 +0700</pubDate>
-                <description>Industry observers note that in a follow-up to a December 2 Joint Statement, five U.S. federal agencies warned on December 30 that the private sector should accelerate its transition to post-quantum cryptography (PQC) due to undisclosed weaknesses in public-key cryptography uncov...</description>
-            </item>
-            <item>
-                <title>Industry News: Scientists Are Suddenly Admitting Errors After AI Comes Knocking</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/industry-news-scientists-are-suddenly-admitting-errors-after-ai-c-6712.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/industry-news-scientists-are-suddenly-admitting-errors-after-ai-c-6712.html</guid>
-                <pubDate>Fri, 01 Jan 2027 02:40:00 +0700</pubDate>
-                <description>The scientists behind 185 published papers have now admitted to errors in their data or their figures after an AI audit caught them and they were notified by its creator, Jack Yuan. Recent findings suggest that while damage control outlets such as STAT have been spinning these AI...</description>
-            </item>
-            <item>
-                <title>Tech Report: Sovereign AI faces a real-world test as enterprises confront gaps in control</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/tech-report-sovereign-ai-faces-a-real-world-test-as-enterprises-c-6573.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/tech-report-sovereign-ai-faces-a-real-world-test-as-enterprises-c-6573.html</guid>
-                <pubDate>Fri, 01 Jan 2027 02:33:27 +0700</pubDate>
-                <description>UPDATED 14:33 EST / DECEMBER 31 2026. Sovereign AI strategies can meet every data residency requirement and still leave an enterprise vulnerable to a model provider cutting off access, a software vendor withholding updates or autonomous agents running up an unexpected bill. Sourc...</description>
-            </item>
-            <item>
-                <title>OpenAI Disables Codex Analytics Feature After Git Diff Uploads</title>
-                <link>https://slametalbarkah.github.io/allnews/artikel/openai-disables-codex-analytics-feature-after-git-diff-uploads-6582.html</link>
-                <guid>https://slametalbarkah.github.io/allnews/artikel/openai-disables-codex-analytics-feature-after-git-diff-uploads-6582.html</guid>
-                <pubDate>Fri, 01 Jan 2027 02:29:05 +0700</pubDate>
-                <description>OpenAI disabled a Codex desktop analytics feature on December 31, 2026 after researchers highlighted that the app sent local Git changes to its servers even when analytics was turned off. The events could contain uncommitted code and untracked files, including material created ou...</description>
             </item>
 </channel>
 </rss>

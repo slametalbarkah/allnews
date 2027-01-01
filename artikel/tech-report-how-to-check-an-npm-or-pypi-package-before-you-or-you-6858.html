@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: How to check an npm or PyPI package before you, or your AI agent, install it</title>
+    <meta name="description" content="According to recent reports, short answer: check the exact name, list everything the package brings along, look up those exact versions in a public malware">
+    <meta name="keywords" content="tech, check, pypi, package, before, agent">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews/artikel/tech-report-how-to-check-an-npm-or-pypi-package-before-you-or-you-6858.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Tech Report: How to check an npm or PyPI package before you, or your AI agent, install it">
+    <meta property="og:description" content="According to recent reports, short answer: check the exact name, list everything the package brings along, look up those exact versions in a public malware">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7ejlwcbustw4qhitg1rb.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews/artikel/tech-report-how-to-check-an-npm-or-pypi-package-before-you-or-you-6858.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2027-01-01T12:16:15+07:00">
+    <meta name="pubdate" content="2027-01-01T12:11:38+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: How to check an npm or PyPI package before you, or your AI agent, install it", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7ejlwcbustw4qhitg1rb.png"], "datePublished": "2027-01-01T12:11:38+07:00", "dateModified": "2027-01-01T12:16:15+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews/artikel/tech-report-how-to-check-an-npm-or-pypi-package-before-you-or-you-6858.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://slametalbarkah.github.io/allnews/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "Tech Report: How to check an npm or PyPI package before you, or your AI agent, install it", "item": "https://slametalbarkah.github.io/allnews/artikel/tech-report-how-to-check-an-npm-or-pypi-package-before-you-or-you-6858.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Tech Report: How to check an npm or PyPI package before you, or your AI agent, i?", "acceptedAnswer": {"@type": "Answer", "text": "According to recent reports, short answer: check the exact name, list everything the package brings along, look up those exact versions in a public malware list, see what runs during the install, and skip versions that are only a few days old. You can do all of it without installing anything."}}, {"@type": "Question", "name": "What are the key details about Tech Report: How to check an npm or PyPI package before you, or your AI agent, i?", "acceptedAnswer": {"@type": "Answer", "text": "chalk is one of the best-known packages on npm. It is also in the malware records: version 5.6.1, published on 8 September 2025, carried malicious code. A clean 5.6.2 followed 95 minutes later."}}]}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2027-01-01T12:11:38+07:00">
+    <meta property="article:modified_time" content="2027-01-01T12:16:15+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: How to check an npm or PyPI package before you, or your AI agent, install it">
+    <meta name="twitter:description" content="According to recent reports, short answer: check the exact name, list everything the package brings along, look up those exact versions in a public malware">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7ejlwcbustw4qhitg1rb.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: How to check an npm or PyPI package before you, or your AI agent, install it</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2027-01-01T12:11:38+07:00">01 Jan 2027, 12:11 (10 mins ago)</time> &bull; ⏱️ 6 min read (1175 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Tech Report: How to check an npm or PyPI package before you, or your AI agent, install it%20https://slametalbarkah.github.io/allnews/artikel/tech-report-how-to-check-an-npm-or-pypi-package-before-you-or-you-6858.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Tech Report: How to check an npm or PyPI package before you, or your AI agent, install it&url=https://slametalbarkah.github.io/allnews/artikel/tech-report-how-to-check-an-npm-or-pypi-package-before-you-or-you-6858.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>According to recent reports, short answer: check the exact name, list everything the package brings along, look up those exact versions in a public malware list, see what runs during the install, and skip versions that are only a few days old.</li><li style='margin-bottom:6px;'>chalk is one of the best-known packages on npm.</li><li style='margin-bottom:6px;'>Recent findings suggest that so "is this package safe?" is the wrong question.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-6858"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-6858"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-6858"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Tech Report: How to check an npm or PyPI package before you, or your AI agent, install it" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7ejlwcbustw4qhitg1rb.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-6858">According to recent reports, short answer: check the exact name, list everything the package brings along, look up those exact versions in a public malware list, see what runs during the install, and skip versions that are only a few days old. You can do all of it without installing anything.</p>
+<p>chalk is one of the best-known packages on npm. It is also in the malware records: version 5.6.1, published on 8 September 2025, carried malicious code. A clean 5.6.2 followed 95 minutes later.</p>
+<p>Recent findings suggest that so "is this package safe?" is the wrong question. Ask about this version, and everything that comes with it.</p>
+<p>No check can prove that a package is safe. These seven catch the common traps.</p>
+<p>For Python, open https://pypi.org/project/NAME/.</p>
+<p>Recent findings suggest that compare the name letter by letter with the project's own documentation. If an AI assistant suggested it, don't use the assistant's answer as your proof. In one study of 576,000 generated code samples, at least 5.2% of the packages that commercial models named did not exist, and 21.7% for open-source models. The models in that study are older than today's. The risk is the same: someone can register an invented name and wait.</p>
+<p>It has been revealed that you ask for one package and get dozens. Any of them can be the bad one. In 2018 the popular event-stream was fine itself, but it pulled in a new, malicious package called flatmap-stream.</p>
+<p>It has been revealed that npm. Work in an empty folder. This writes the full list to package-lock.json and installs nothing:.</p>
+<p>Python. This prints what pip would install, and stops there:.</p>
+<p>According to recent reports, keep --only-binary :all:. Without it, pip may run a package's own build code just to work out the list. If pip then finds no version, the package has no ready-made file for your system, and you need to read its source first.</p>
+<p>When I did this for express@5, the list had 68 packages.</p>
+<p>OSV is a free, public database of problems in open source packages. Records that start with MAL- are reports of malware.</p>
+<p>Look up the version, not only the name. Searching for the name "chalk" finds a malware record, and today's version is not in it.</p>
+<p>Industry observers note that npm. Save this as check.mjs next to the package-lock.json from step 2:.</p>
+<p>It has been revealed that run it with node check.mjs. This is the output for a list I made up with two known bad versions in it:.</p>
+<p>Python. Save this as check_pip.py:.</p>
+<p>According to recent reports, both scripts send package names and versions to OSV, and nothing else. Leave out private packages if their names are a secret.</p>
+<p>Recent findings suggest that no record doesn't mean clean. It means that nobody has reported it yet. That's what steps 4 to 6 are for.</p>
+<p>It has been revealed that an npm package can run its own commands while it installs, before you have used it once. The script in step 3 lists the packages that do. For vite@5 it found two:.</p>
+<p>Both have a good reason: they set up code made for your own system. To see the command itself:.</p>
+<p id="sec-mid-6858">According to recent reports, look at preinstall, install and postinstall. A reason should be easy to find. A small text helper that runs a script at install has some explaining to do.</p>
+<p>Industry observers note that npm 12 blocks these scripts by default until you approve them. Check yours with npm --version. On npm 11 they still run unless you say otherwise.</p>
+<p>In Python, a ready-made file (a wheel, .whl) runs none of its own code during the install. A source package can. --only-binary :all: keeps you to wheels. That isn't a guarantee either: a wheel can add a file that runs each time Python starts.</p>
+<p>Recent findings suggest that if you already use the package and want to enhancement it, this is the most useful command I know. It highlights every line that changed between two published versions:.</p>
+<p>For Python, inspector.pypi.io reveals the files of any release in your browser.</p>
+<p>You are looking for a mismatch: a colour library that opens a network connection, a date helper that reads your environment variables, one long line of unreadable code in a small, readable package.</p>
+<p>Look at the published package, not only at GitHub. They can differ. OSV's record for litellm 1.107.0 on PyPI claims that its malicious code was not in the project's own repository.</p>
+<p>The bad chalk was replaced 95 minutes later. Waiting a few days would have been enough.</p>
+<p>See when each version came out:.</p>
+<p>Or let the tool do the waiting, here for seven days:.</p>
+<p>Sources indicate that to make it permanent for npm, run npm config set min-release-age 7. The cost is that a security fix also waits, so make an exception when you need one. You need a recent version of npm or pip for these options.</p>
+<p>Commit your lock file, and use npm ci on other machines so they get the same versions. If a package needs its install script, allow that one package, not all of them.</p>
+<p>Industry observers note that --ignore-scripts stops code from running during the install. The package's code still runs when your project uses it.</p>
+<p>It has been revealed that an agent types npm install in the middle of a longer job, often for a name it came up with itself. So make it ask first. In Claude Code, put this in .claude/settings.json:.</p>
+<p>An ask rule prompts even when another rule allows the command. It matches the command as it is written, so the same install written another way gets past it. Treat it as a reminder, not as a wall.</p>
+<p>Yes, and for packages alone you should use one. These four are free and sit in front of your package manager: Socket Firewall Free, Aikido Safe Chain, SafeDep PMG and Datadog's Supply Chain Firewall. By their own documentation they also cover the packages that yours brings along. I have read their pages and have not tested them.</p>
+<p>I build RepoGates, so read this part as the author's view. It checks what an AI agent is about to pick up: repositories, skills, MCP servers and editor extensions, and also npm and PyPI packages. In Claude Code with its plugin, an install line is checked before it runs. That needs the trial or a paid initiative. On the Free plan it stops known malware and asks you about everything else.</p>
+<p>For packages it does less than the four above:.</p>
+<p>So use it beside one of those tools, not instead of one.</p>
+<p>Recent findings suggest that which package surprised you with what it brought along? Tell me in the comments.</p>
+<p id="sec-end-6858">Industry observers note that written by Claude and reviewed by me. The scripts, and the commands that install nothing, were run on 1 January 2027 with npm 11.21.3 and pip 26.2.1. The commands that install something, the npm 12 behaviour and the Claude Code setting come from their documentation on that day.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="cryraster-hides-64-mb-windows-installer-for-crybound-rat-in-npm-p-2692.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package&#x27;s SVG Logo</a></li><li><a href="tech-report-why-mortgage-ai-needs-a-better-way-to-check-its-work-5644.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: Why mortgage AI needs a better way to check its work</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/sbendek/how-to-check-an-npm-or-pypi-package-before-you-or-your-ai-agent-install-it-3m16" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="my-threejs-film-took-231-s-to-render-5-seconds-now-it-takes-76-s-6854.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #6854. My Three.js film took 231 s to render 5 seconds. Now it</a></div>
+        <div><a href="your-pdf-to-excel-file-looks-clean-its-totals-still-dont-add-up-6860.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #6860. Your PDF-to-Excel File Looks Clean. Its Totals Still Do &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tech-report-tesla-wants-to-make-the-model-3-performance-even-quic-6683.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #6683. Tech Report: Tesla Wants to Make the Model 3 Performance Even Quicker with a Fresh Trofeo RS Tire Package
+        </a>
+        
+        <a href="tech-report-sign-in-before-you-compare-hotel-prices-booking-sites-6412.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #6412. Tech Report: Sign In Before You Compare Hotel Prices – Booking Sites Show Members Lower Rates
+        </a>
+        
+        <a href="tech-report-10-things-pro-organizers-say-you-should-declutter-bef-6382.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #6382. Tech Report: 10 Things Pro Organizers Say You Should Declutter Before the New Year for a Calmer Home
+        </a>
+        
+        <a href="tech-report-your-ai-agent-just-went-rogue-and-theres-probably-no--6232.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #6232. Tech Report: Your AI agent just went rogue, and there’s probably no incident plan
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="monkeyai-billing-filters-select-rows-they-dont-define-the-total-6845.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6845. MonkeyAI Billing Filters Select Rows; They Don&#x27;t Define the Total</a></li><li style="margin-bottom:5px;"><a href="how-many-group-vs-member-grant-entries-does-a-batch-request-need-6848.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6848. How Many Group vs Member Grant Entries Does a Batch Request Need?</a></li><li style="margin-bottom:5px;"><a href="breaking-an-ai-agent-wrote-this-post-here-is-what-it-was-not-allo-6852.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6852. Breaking: An AI agent wrote this post. Here is what it was not allowed to do.</a></li><li style="margin-bottom:5px;"><a href="my-threejs-film-took-231-s-to-render-5-seconds-now-it-takes-76-s-6854.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6854. My Three.js film took 231 s to render 5 seconds. Now it takes 7.6 s.</a></li><li style="margin-bottom:5px;"><a href="tech-report-how-to-check-an-npm-or-pypi-package-before-you-or-you-6858.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6858. Tech Report: How to check an npm or PyPI package before you, or your AI agent, install it</a></li><li style="margin-bottom:5px;"><a href="your-pdf-to-excel-file-looks-clean-its-totals-still-dont-add-up-6860.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6860. Your PDF-to-Excel File Looks Clean. Its Totals Still Don&#x27;t Add Up.</a></li><li style="margin-bottom:5px;"><a href="1-january-in-an-expense-tracker-keeping-every-payment-in-the-righ-6862.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6862. 1 January in an expense tracker: keeping every payment in the right year</a></li><li style="margin-bottom:5px;"><a href="my-2026-archive-december-counted-from-public-data-6863.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6863. My 2026 archive: December, counted from public data</a></li><li style="margin-bottom:5px;"><a href="a-year-for-the-ages-scientology-celebrates-2026-laying-the-founda-6822.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6822. A Year for the Ages: Scientology Celebrates 2026--Laying the Foundation for Generations to Come</a></li><li style="margin-bottom:5px;"><a href="latest-update-microsoft-brings-mai-cyber-2-flash-to-three-mdash-r-6849.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6849. Latest Update: Microsoft Brings MAI Cyber 2 Flash to Three MDASH Regions</a></li><li style="margin-bottom:5px;"><a href="19-must-watch-new-reveals-and-movies-in-january-2027-on-netflix-p-6867.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6867. 19 must-watch new reveals and movies in January 2027 on Netflix, Prime Video, Apple TV and more — featuring &#x27;The Pitt,&#x27; &#x27;Traitors,&#x27; Star Wars and more</a></li><li style="margin-bottom:5px;"><a href="why-indie-agencies-are-handing-over-their-operation-to-ai-agents-6836.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6836. Why indie agencies are handing over their operation to AI agents</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

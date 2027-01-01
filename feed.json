@@ -5,363 +5,363 @@
   "feed_url": "https://slametalbarkah.github.io/allnews/feed.json",
   "items": [
     {
-      "id": "6561",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/industry-news-php-82-is-out-of-support-and-with-it-507-of-wordpre-6561.html",
-      "title": "Industry News: PHP 8.2 is out of support, and with it 50.7% of WordPress sites. Who still patches yours?",
-      "content_text": "WordPress.org figures read on December 31, 2026, 23:04 UTC. They move a little every day. Dates and packages by distribution checked on December 31, 2026, at about 14:10 UTC. Short answer: December 31, 2026 is the last day of security support for PHP 8.2. Add 8.2 to the versions that had already ended, and the share of WordPress sites on a PHP that the PHP project no longer fixes goes from 29.3% to 50.7%. According to recent reports, that does not mean 50.7% of WordPress sites are unpatched. Som",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fowv7pk99m9isn65ualp0.png",
-      "date_published": "2027-01-01T06:04:27+07:00",
+      "id": "6845",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/monkeyai-billing-filters-select-rows-they-dont-define-the-total-6845.html",
+      "title": "MonkeyAI Billing Filters Select Rows; They Don't Define the Total",
+      "content_text": "Industry observers note that A reviewer asks for one billing window's model spend. You set the category filter to model, the entry type filter to charge, export the matching rows, and add the amounts. That number is only defensible if everyone agrees that \"model spend\" means \"sum of charge rows.\" The filter controls do not settle that question. In the admin billing details page, category filters (model, tool, environment, other) and entry type filters (charge, grant, reset, refund, adjustment) a",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpd1jjy8wyv2yyhr033xx.png",
+      "date_published": "2027-01-01T12:14:40+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "6570",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/how-to-use-docker-compose-secrets-when-node-doesnt-run-as-root-6570.html",
-      "title": "How to use Docker Compose secrets when Node doesn't run as root",
-      "content_text": "It has been revealed that docker Compose secrets put a value in a file at /run/secrets/, where a container can read it. Whether your app can read it depends on the file's mode and on the machine. Keep the files 0644 inside a 0700 folder and a non-root Node process can read them on Linux too. With mode 0600, the same Compose file and the same container user gave two answers:. docker compose up on a Mac (size and date columns removed). docker compose up on Linux (size and date columns removed). So",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Ffullstack.school%2Fdevto%2Fcover%2Fdocker-compose-secrets.png",
-      "date_published": "2027-01-01T06:01:15+07:00",
+      "id": "6848",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/how-many-group-vs-member-grant-entries-does-a-batch-request-need-6848.html",
+      "title": "How Many Group vs Member Grant Entries Does a Batch Request Need?",
+      "content_text": "A manager is planning a batch access request: seven people, two team models. Before opening the admin UI, a useful planning question is how many ID entries the editor lists would need — one per person or one per group that already contains them. Counting first highlights which group assignments do the work. The count is a planning number only; it does not establish that anyone can use a model. The takeaway: the documented model-editor mapping gives two arrays and their missing-list behavior. Com",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwm9em13nc3ju7moekc7h.png",
+      "date_published": "2027-01-01T12:13:27+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "6444",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/500m-at-risk-ethereum-researcher-warns-privacy-protocol-users-to--6444.html",
-      "title": "$500M at risk? Ethereum researcher warns privacy protocol users to ‘evacuate’",
-      "content_text": "Recent findings suggest that ethereum Foundation researcher Justin Drake has issued a warning that cryptocurrency holdings of almost $500 million in privacy-focused protocols may be vulnerable. This, due to a possible flaw in the cryptographic technology securing these platforms. According to recent reports, this includes Tornado Cash, RAILGUN, and Privacy Pools. Drake believes that with artificial intelligence almost clouding the market, discovering mathematical weaknesses in encryption systems",
-      "image": "https://ambcrypto.com/wp-content/uploads/2026/12/500M-at-Risk-in-Privacy-Protocols-e1798719946548.webp",
-      "date_published": "2027-01-01T06:00:53+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "6578",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/website-hosting-checklist-for-fresh-bloggers-6578.html",
-      "title": "Website Hosting Checklist for Fresh Bloggers",
-      "content_text": "Originally published on geekblender.com. Sources indicate that A website hosting checklist helps you choose a reliable plan before you launch your first blog. Start with the service your site needs, not the biggest discount or the most expensive package. For practical search and publishing checks once the site is running, see our guide to technical seo for bloggers. The right proposal leaves room for growth without paying for resources you cannot use yet. Your hosting proposal contributes to sit",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgwwpy001gh8udyetwc8c.png",
-      "date_published": "2027-01-01T06:00:43+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "6581",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/microsofts-15-ai-warnings-for-2027-vs-its-452b-data-center-ledger-6581.html",
-      "title": "Microsoft's 15 AI Warnings for 2027 vs Its $45.2B Data-Center Ledger: Safety Alarm or Tollbooth?",
-      "content_text": "Stacking Mustafa Suleyman's Dec 29 '15 Predictions for AI in 2027' beside Microsoft's $45.2B Q1 capex and $677B backlog to unpack the Safety Tollbooth, 3 builder rules, and Public Bet #13. Forty eight hours before twenty twenty seven began, Microsoft AI chief Mustafa Suleyman published fifteen dramatic warnings for the coming year. He predicted a hundred times more compute, strict identity checks on leading model interfaces, and even a direct tax on tokens. Yet his own boss, Satya Nadella, just ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flc8a371xgtjjofwe4i9s.png",
-      "date_published": "2027-01-01T06:00:30+07:00",
+      "id": "6852",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/breaking-an-ai-agent-wrote-this-post-here-is-what-it-was-not-allo-6852.html",
+      "title": "Breaking: An AI agent wrote this post. Here is what it was not allowed to do.",
+      "content_text": "It has been revealed that we asked an AI agent to do a small marketing job: read what people really post, learn the shape of it, and write something of our own. This article is part of what came back. A person remarked yes before it went out. The interesting part was not the writing. It was the list of things the agent had to stop at. \"Look at real posts on a few networks, match their length and their pictures, and write our own version.\" That is the sort of task that used to eat an afternoon: o",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2cchre81e5n5xtae99il.jpg",
+      "date_published": "2027-01-01T12:13:02+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "6587",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/tech-report-what-a-manual-wcag-audit-checks-on-websites-and-web-a-6587.html",
-      "title": "Tech Report: What a Manual WCAG Audit Checks on Websites and Web Apps",
-      "content_text": "Sources indicate that in a manual WCAG audit, a person uses your website or web app with only a keyboard, with a screen reader, at higher zoom levels and on different screen sizes. The tester completes whole tasks and records each barrier against the Web Content Accessibility Guidelines (WCAG). Automated scanners are still part of a good audit, but they only evaluate what can be tested with programmed rules. To show the difference, consider a hypothetical project management web app where a user ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F27c8csvr4t7qwupv9tyh.png",
-      "date_published": "2027-01-01T06:00:12+07:00",
+      "id": "6854",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/my-threejs-film-took-231-s-to-render-5-seconds-now-it-takes-76-s-6854.html",
+      "title": "My Three.js film took 231 s to render 5 seconds. Now it takes 7.6 s.",
+      "content_text": "Disclosure: the renderer and this write-up were both made with Claude, an AI assistant. The measurements are from real runs on my laptop. It has been revealed that I make animated history films where everything on screen is code: characters, ships, towns, water. No image or video generation, just Three.js. The first test scene was 5 seconds long. It took 231 seconds to render. At that speed a 10-minute film takes more than 7 hours, and every fix means waiting again. The same scene now renders in",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frsdqq79kr4gbytvijw07.png",
+      "date_published": "2027-01-01T12:12:53+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "6593",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/the-skynet-alibi-a-year-of-ai-doomaganda-6593.html",
-      "title": "The Skynet Alibi: A Year of AI Doomaganda",
-      "content_text": "Personal opinion by Krystal Neely (Kode_Animator). STOP LETTING THEM DRIVE THE FUCKING NARRATIVE. Sources indicate that on December 26 I was bitching to Mega, my ChatGPT assistant, about how much AI doom hype we’d been fed all year. She proceeded to explain what twelve months of that would sound like to somebody who doesn’t work with AI. Sources indicate that she’d just taken everything out of the one video we were discussing and fed it back to me as a year in review. Nice try. Go get the rest o",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnhznuly3mzld145n4myn.png",
-      "date_published": "2027-01-01T06:00:08+07:00",
+      "id": "6858",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/tech-report-how-to-check-an-npm-or-pypi-package-before-you-or-you-6858.html",
+      "title": "Tech Report: How to check an npm or PyPI package before you, or your AI agent, install it",
+      "content_text": "According to recent reports, short answer: check the exact name, list everything the package brings along, look up those exact versions in a public malware list, see what runs during the install, and skip versions that are only a few days old. You can do all of it without installing anything. chalk is one of the best-known packages on npm. It is also in the malware records: version 5.6.1, published on 8 September 2025, carried malicious code. A clean 5.6.2 followed 95 minutes later. Recent findi",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7ejlwcbustw4qhitg1rb.png",
+      "date_published": "2027-01-01T12:11:38+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "6665",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/chief-justices-year-end-report-warns-against-intemperate-criticis-6665.html",
-      "title": "Chief justice’s year-end report warns against “intemperate criticism” of the judiciary",
-      "content_text": "Recent findings suggest that following a year that saw President Donald Trump condemn some members of the Supreme Court as “a disgrace to our nation” and “very unpatriotic and disloyal to our Constitution,” and Sen. Richard Blumenthal – a Democrat from Connecticut – tell the justices that “there will be blood on your hands” if they strike down state bans on AR-15s, Chief Justice John Roberts on Thursday, while not citing any specific critic or comment, warned against “intemperate criticism.” In ",
-      "image": "https://cdn.sanity.io/images/pito4za5/production/0820c22efb4da53346116135341b12b14957664a-1024x683.jpg?rect=0,75,1024,535&w=1200&h=627&fit=crop",
-      "date_published": "2027-01-01T06:00:00+07:00",
+      "id": "6860",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/your-pdf-to-excel-file-looks-clean-its-totals-still-dont-add-up-6860.html",
+      "title": "Your PDF-to-Excel File Looks Clean. Its Totals Still Don't Add Up.",
+      "content_text": "The spreadsheet looked perfect. Clean rows. Neat totals. And one of those totals was still wrong — nothing on the page looked broken. That is the trap with PDF-to-Excel conversion: fast is not verified. In a recent development, in financial PDFs, the expensive errors are quiet: a total that is off by a rounding trail, an Indian-format number quietly mangled by float arithmetic, a repeated page header counted as a data row, or a scanned page where OCR invents digits that were never on the page. B",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftzlnpa8vmpvunm595wen.png",
+      "date_published": "2027-01-01T12:11:34+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "6383",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/stock-market-today-dec-31-jetblue-falls-13-as-oil-spike-squeezes--6383.html",
-      "title": "Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins",
-      "content_text": "By Robert Izquierdo – Dec 31, 2026 at 5:59PM EST. NASDAQ · As of 4:00 PM ET 12/31/26. According to recent reports, jetBlue Airways (JBLU -13.13%), a low-cost passenger airline, closed at $2.91, down 13.13%. JetBlue sold off as oil prices surged about 6%, lifting expected jet fuel costs and pressuring airline margins. Sources indicate that trading volume reached 36.1 million shares, coming in about 43% above its three-month average of 25.3 million shares. JetBlue Airways IPO'd in 2002 and has fal",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fc2b3877e49e52e086fdd162fb71088b41c59bf55-1280x853.jpg&w=1200&op=resize",
-      "date_published": "2027-01-01T05:59:46+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "6555",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/breaking-datadog-confirms-leaked-employee-credentials-gave-hacker-6555.html",
-      "title": "Breaking: Datadog confirms leaked employee credentials gave hackers access to partner accounts",
-      "content_text": "UPDATED 17:59 EST / DECEMBER 31 2026. Observability and security platform organization Datadog Inc. today confirmed that the leaked credentials of an employee gave hackers access to accounts belonging to a small number of its partners. Citing The Information, which first broke the news, Reuters reported that Datadog sent a security notice about the incident to at least one partner on Wednesday. The notice reportedly remarked an unauthorized party had used an application key stored in one of Data",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/datadogbreach.png",
-      "date_published": "2027-01-01T05:59:21+07:00",
+      "id": "6862",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/1-january-in-an-expense-tracker-keeping-every-payment-in-the-righ-6862.html",
+      "title": "1 January in an expense tracker: keeping every payment in the right year",
+      "content_text": "Today is 1 January 2027. The first day of a new year is also a useful test date for anyone building an expense tracker. I'm building EazySpend, an early-access Android expense tracker for everyday UPI spending, presently in Google Play closed testing. Here are a few year-rollover cases I'd put in a test suite for monthly budgets and bank SMS. Suppose a Newly introduced Year payment happened at 00:10 IST on 1 January 2027. In UTC, that same moment is still 31 December 2026, 18:40. If a monthly bu",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpcnyw9nnaikfi5v8dxua.png",
+      "date_published": "2027-01-01T12:11:31+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "6669",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/latest-update-were-living-longer-who-will-care-for-our-aging-mind-6669.html",
-      "title": "Latest Update: We're Living Longer. Who Will Care for Our Aging Minds?",
-      "content_text": "Posted December 31, 2026\n\n|\n\n\nReviewed by Margaret Foley. When I began directing UCLA’s geriatric psychiatry fellowship program in 1988, I was excited about the future of my subspecialty. It was the heyday of the neuroscience of aging; research on Alzheimer’s disease was picking up pace; new medications were being used to treat geriatric depression; and young doctors were gaining awareness of the mental health needs of older adults. Baby boomers like me were approaching middle age, and I was opt",
-      "image": "https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/teaser_image/blog_entry/2026-12/worried_elderly_man_in_doctor_s_office.png.jpg?itok=HFiJl_tl",
-      "date_published": "2027-01-01T05:54:56+07:00",
+      "id": "6863",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/my-2026-archive-december-counted-from-public-data-6863.html",
+      "title": "My 2026 archive: December, counted from public data",
+      "content_text": "DEV Fresh Year Challenge Build Submission 🎉. This is a submission for the DEV New Year Challenge: Build Your 2026 Archive. My public 2026 fits in one month. The first commit landed on December 3, and by New Year's Eve there were 71 commits, 30 dev.to articles and two sites 👀. So I built a 2026 archive that reads the public record and lays it out on one page:. The numbers on the page as of December 31, 2026 (Toronto time):. I decided what belonged in it with one rule: only count what I actually d",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpaxtechnologyservices%2Fagent-blast-radius%2Fmain%2F2026-archive%2Fscreenshots%2Fcover-1000x420.png",
+      "date_published": "2027-01-01T12:11:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "6483",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/stellantis-nv-stla-stock-falls-as-automaker-exits-812m-battery-ve-6483.html",
-      "title": "Stellantis N.V. (STLA) Stock: Falls as Automaker Exits $812M Battery Venture",
-      "content_text": "Stellantis N.V. (STLA) stock fell after the automaker agreed to exit a major American battery manufacturing venture. Shares dropped 0.99% to $3.00 before shedding another 0.41% to $2.9877 in after-hours trading. The $812 million deal supports a shift toward vehicles with stronger customer demand. Recent findings suggest that stellantis agreed on December 30 to sell its 49% stake in StarPlus Energy to Samsung SDI. The transaction will give the South Korean battery manufacturer full ownership of t",
-      "image": "https://blockonomi.com/wp-content/uploads/2026/07/Stellantis-1.webp",
-      "date_published": "2027-01-01T05:52:17+07:00",
-      "language": "en",
-      "tags": [
-        "EV & Auto"
-      ]
-    },
-    {
-      "id": "6407",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/use-dating-apps-free-first-if-you-pay-buy-one-month-not-six-6407.html",
-      "title": "Use Dating Apps Free First – If You Pay, Buy One Month, Not Six",
-      "content_text": "Don’t pay for a dating app until its free version reveals you which limit gets in your way. Then buy one month of the cheapest plan that lifts it, on the one app that’s getting you dates. Turn off auto-renewal the same day, since you keep the paid features until the month ends. In a recent development, you can match and chat on Tinder, Hinge, and Bumble without paying. A subscription mostly removes limits, such as a cap on likes. Some limits cost you only time. Free Hinge members can see everyon",
-      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/free-dating-app-heart-phone-smiling-couple.webp",
-      "date_published": "2027-01-01T05:50:00+07:00",
+      "id": "6822",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/a-year-for-the-ages-scientology-celebrates-2026-laying-the-founda-6822.html",
+      "title": "A Year for the Ages: Scientology Celebrates 2026--Laying the Foundation for Generations to Come",
+      "content_text": "LOS ANGELES, Jan. 1, 2027 /PRNewswire/ -- Against the glittering nightscape of Los Angeles, thousands of Scientologists and their guests converged on the historic Shrine Auditorium. Inside, an international ensemble of acclaimed artists brought the audience to its feet in a dazzling concert heralding the arrival of 2027. In a recent development, yet the occasion marked far more than the passage of another year. For all the accomplishments of 2026, there was an even greater sense of anticipation ",
+      "image": "https://mmx.prnewswire.com/media/MS2059843/scientiology-new-years-celebration-2027_03c2625-f32bb7fd.jpg?id=OA3147793&p=facebook",
+      "date_published": "2027-01-01T12:05:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "6485",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/xrps-multi-year-triangle-signals-15-target-as-analyst-maps-buy-zo-6485.html",
-      "title": "XRP’s Multi-Year Triangle Signals $15 Target as Analyst Maps Buy Zone",
-      "content_text": "Sources indicate that XRP is approaching a multi-year support zone that could determine its next major price move, crypto analyst Ali Charts noted on December 31. The analyst identified $0.60 to $0.75 as a potential long-term accumulation range, with a conditional upside target of $15.61. His outlook relies on an ascending triangle pattern visible on XRP’s monthly chart. However, the cryptocurrency would first need to secure a monthly close above $3.66 to confirm a bullish breakout. The chart de",
-      "image": "https://blockonomi.com/wp-content/uploads/2018/08/ripple-xrp-price.jpg",
-      "date_published": "2027-01-01T05:48:50+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "6670",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/do-you-fear-the-fresh-year-6670.html",
-      "title": "Do You Fear the Fresh Year?",
-      "content_text": "Posted December 31, 2026\n\n|\n\n\nReviewed by Tyler Woods. As a newly introduced year dawns, do you wonder whether you’ll survive it? Recent findings suggest that do you picture screaming ambulances, blood-soaked bandages, exploding bombs, and trains aflame? Seeing that new four-digit number everywhere, does your mind conjure crematoria, final goodbyes, and flooded towns? I was raised to dread each fresh year as history’s potential worst. In a recent development, my mother could have hidden her crip",
-      "image": "https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/teaser_image/blog_entry/2026-12/shutterstock_4232508639.jpg?itok=u4ar5A_y",
-      "date_published": "2027-01-01T05:48:16+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "6706",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/they-wanted-their-way-mayor-johnson-turns-chicago-budget-loss-int-6706.html",
-      "title": "\"'They' Wanted Their Way\": Mayor Johnson Turns Chicago Budget Loss Into Attack On Israel's Backers",
-      "content_text": "Authored by Jonathan Turley via JonathanTurley.org,. \"'They' wanted 'their way.'\" Those words from Chicago Mayor Brandon Johnson left little doubt about who \"they\" are in the budget fight that came close to shutting down the city this week. It was the same \"they\" that demagogues have attacked throughout history. Johnson tied the refusal to adopt his disastrous budget strategy to those who were upset with his stand against Israel. While not referring to the Jews directly, it was clear to many who",
-      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/12822-1-Brandon_Johnson_2024.jpg",
-      "date_published": "2027-01-01T05:45:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "6673",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/make-your-best-new-years-resolution-ever-6673.html",
-      "title": "Make Your Best New Year's Resolution Ever",
-      "content_text": "Posted December 31, 2026\n\n|\n\n\nReviewed by Margaret Foley. Industry observers note that people often start the upcoming year with terrific intentions based on their contemplation of a change they’d like to make and a resolution to do it better or differently in the coming year. On average, people stick with New Year's resolutions for about four months, according to the Forbes Health/Talker survey, and while statistics vary widely, some polls have found that as few as 8 percent make it the full ye",
-      "image": "https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/teaser_image/blog_entry/2026-12/pexels-pavel-danilyuk-6405783.jpg?itok=5bhQFH9c",
-      "date_published": "2027-01-01T05:42:57+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "6484",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/exchanges-in-iran-now-face-mandatory-central-bank-licensing-6484.html",
-      "title": "Exchanges in Iran Now Face Mandatory Central Bank Licensing",
-      "content_text": "Iran is taking a more direct approach to regulating its crypto industry, and exchanges operating in the country will now have to deal with a formal licensing process. The Central Bank of Iran (CBI) announced on December 30 that the cabinet had approved a resolution giving it official authority to supervise crypto trading platforms under the country’s existing central banking law. Recent findings suggest that this is not just a requirement for businesses planning to launch newly introduced exchan",
-      "image": "https://cryptopotato.com/wp-content/uploads/2020/10/iran_cover.jpg",
-      "date_published": "2027-01-01T05:42:28+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "6487",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/snap-inc-snap-stock-slide-4-as-snap-agrees-to-500m-child-safety-s-6487.html",
-      "title": "Snap Inc. (SNAP) Stock: Slide 4% as Snap Agrees to $500M Child Safety Settlement",
-      "content_text": "Legal troubles weighed on Snap Inc. (SNAP) stock after the organization agreed to a major child safety settlement. Shares fell 4.07% to $5.66 before sliding another 1.06% to $5.60 in after-hours trading. The agreement requires payments of up to $500 million and changes to Snapchat’s safety features. Snap reached an agreement with 39 state attorneys general over concerns surrounding child safety and mental health. The tech giant also resolved a separate legal action from Nevada. Together, the agr",
-      "image": "https://blockonomi.com/wp-content/uploads/2026/08/Snap-1-scaled-1.webp",
-      "date_published": "2027-01-01T05:39:42+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "6557",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tes-6557.html",
-      "title": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
-      "content_text": "UPDATED 17:35 EST / DECEMBER 31 2026. Elon Musk’s artificial intelligence company SpaceXSI today introduced a beta of Grok 5, its new frontier large language model for coding, engineering and knowledge work. It has been revealed that engineering is where SpaceXSI is making its strongest claims for the upcoming model. The company says no publicly available model matches Grok 5 on real-world engineering benchmarks built from work at Space Exploration Technologies Corp. and Tesla Inc. Designed arou",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/grok5.png",
-      "date_published": "2027-01-01T05:35:14+07:00",
-      "language": "en",
-      "tags": [
-        "EV & Auto"
-      ]
-    },
-    {
-      "id": "6619",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/the-mac-i-want-is-linux-6619.html",
-      "title": "The Mac I Want is Linux",
-      "content_text": "I've been a Mac user since the 90s. I took some time off to play around with Windows between Windows 8 and Windows 10, but Microsoft did its best to make Windows worse, so I ended up back on the Mac. I love Mac OS. I love the clear design language that makes user interfaces obvious and aesthetically pleasing. I love the Unix underpinnings that give me full access to my system using the shell. I love the responsiveness and stability. I love the amazing third-party support with native apps that fu",
-      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
-      "date_published": "2027-01-01T05:35:04+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "6385",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/latest-update-your-sp-500-index-fund-doesnt-own-spacex-or-anthrop-6385.html",
-      "title": "Latest Update: Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000.",
-      "content_text": "By Daniel Sparks – Dec 31, 2026 at 5:33PM EST. 10 stocks we like better than S&P 500 Index ›. It has been revealed that from the close of its first day of trading on Nov. 19 through Tuesday's close, shares of artificial intelligence tech giant Anthropic (ANT -5.65%) soared about 55%. The S&P 500 (^GSPC -0.90%) rose just 3% over this same period. In a recent development, but investors looking through the list of stocks the Vanguard S&P 500 ETF (VOO -0.87%) owned at the end of November won't find ",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F6b417004f6f88493a9efe0aaabf03a1d914ee525-1290x860.jpg&w=1200&op=resize",
-      "date_published": "2027-01-01T05:33:01+07:00",
+      "id": "6849",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/latest-update-microsoft-brings-mai-cyber-2-flash-to-three-mdash-r-6849.html",
+      "title": "Latest Update: Microsoft Brings MAI Cyber 2 Flash to Three MDASH Regions",
+      "content_text": "In a recent development, microsoft made MAI Cyber 2 Flash available on December 31, 2026 to MDASH preview customers in Japan East, France Central and West US, giving security teams there a lower-cost option for finding and validating vulnerabilities in code. Additional regions are planned for January 2027. Existing customers using the MAI profile are being upgraded automatically from MAI Cyber 1.1 Flash, with no action required. Fresh customers must request access and deploy through the Microsof",
+      "image": "https://www.unite.ai/wp-content/uploads/2027/01/microsoft-brings-mai-cyber-2-flash-to-three-mdash-regions.webp",
+      "date_published": "2027-01-01T12:04:02+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "6384",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/prediction-nvidia-stock-will-trade-at-this-price-by-the-end-of-20-6384.html",
-      "title": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027",
-      "content_text": "By Harsh Chauhan – Dec 31, 2026 at 5:33PM EST. 10 stocks we like better than Nvidia ›. Artificial intelligence (AI) bellwether Nvidia (NVDA -1.33%) is entering the Latest Year with a lot of baggage, primarily due to recent developments involving its co-founder and CEO, Jensen Huang. In a recent development, huang's involvement with a Chinese business executive has opened a can of worms for Nvidia. Investors are concerned about the potential fallout from Huang's alleged affair, as authorities are",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F68f19fd828e6ae50f1f0e0a61c8c2855d6d4247c-1280x854.jpg&w=1200&op=resize",
-      "date_published": "2027-01-01T05:33:01+07:00",
-      "language": "en",
-      "tags": [
-        "Hardware & Chips"
-      ]
-    },
-    {
-      "id": "6678",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/demystifying-motivation-6678.html",
-      "title": "Demystifying Motivation",
-      "content_text": "Posted December 31, 2026\n\n|\n\n\nReviewed by Tyler Woods. In a recent development, isn’t it frustrating when you tell yourself you are going to do something or make a change, and then don’t do it? Why do we procrastinate, never get started, or give up on so many of our good ideas? Well, one reason is that while it might be easy to want or hope for something, it’s quite another to make it happen—to maintain the motivation to see it through. The tricky part is all the effort and discipline that is ty",
-      "image": "https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/teaser_image/blog_entry/2026-12/markus-spiske-sfydxgrt5oa-unsplash.jpg?itok=6uWP8oA8",
-      "date_published": "2027-01-01T05:32:13+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "6408",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/breaking-contribute-5-for-the-full-tsp-match-older-accounts-may-b-6408.html",
-      "title": "Breaking: Contribute 5% for the Full TSP Match – Older Accounts May Be Set at 3%",
-      "content_text": "It has been revealed that put at least 5% of your basic pay into the Thrift Savings Plan (TSP), the 401(k)-style plan for federal workers and service members, to get the full match. If you joined before October 2020, check your percentage and your fund, since an old default may have you saving too little in a slow-growing fund. Sources indicate that about 1 in 9 federal employees save too little to get the full match in their Thrift Savings Initiative (TSP), the government’s 401(k), the plan’s 2",
-      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/tsp-match-eagle-nest-two-golden-eggs.webp",
-      "date_published": "2027-01-01T05:30:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "6614",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/apple-stock-closes-2026-up-24-continues-longest-positive-streak-s-6614.html",
-      "title": "Apple stock closes 2026 up 24%, continues longest positive streak since 2014",
-      "content_text": "In a year marked by AI-related headwinds, component shortages, a CEO transition, and regulatory uncertainty, Apple closed 2026 as the best-performing organization among its peers. Here are the details. Apple stock closed at $337.33 today, down 0.78% for the day and $23.50 below its all-time intraday high of $360.83, reached on November 13. Still, compared to the $271.86 at which it closed on the last trading day of 2025, the tech giant’s stock was up 24.08% for the year, nearly tripling last yea",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/john-ternus-sep-2026-keynote.jpg?quality=82&strip=all&resize=1200,628",
-      "date_published": "2027-01-01T05:27:26+07:00",
+      "id": "6867",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/19-must-watch-new-reveals-and-movies-in-january-2027-on-netflix-p-6867.html",
+      "title": "19 must-watch new reveals and movies in January 2027 on Netflix, Prime Video, Apple TV and more — featuring 'The Pitt,' 'Traitors,' Star Wars and more",
+      "content_text": "Upcoming year, new watchlist. January 2027 is coming in hot with a slew of new shows and movies across Netflix, Prime Video, HBO Max, Apple TV and other major streaming services. So much for that New Year's resolution to spend less time on the couch. Noah Wyle is clocking in for another stressful shift in season 3 of \"The Pitt,\" while Jeremy Renner bids farewell to \"Mayor of Kingstown.\" Sci-fi fans are particularly spoiled this month between the return of Netflix's \"3 Body Problem,\" \"Star Wars: ",
+      "image": "https://cdn.mos.cms.futurecdn.net/LDaVJSHF6arTUE8y2YfVwi-2000-80.jpg",
+      "date_published": "2027-01-01T12:01:00+07:00",
       "language": "en",
       "tags": [
         "Gadgets"
       ]
     },
     {
-      "id": "6490",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/latest-update-broadcom-inc-avgo-stock-157b-oracle-ai-chip-loan-ra-6490.html",
-      "title": "Latest Update: Broadcom Inc. (AVGO) Stock: $15.7B Oracle AI Chip Loan Raises Credit Risks",
-      "content_text": "According to recent reports, broadcom Inc. (AVGO) faces rising credit risk after reportedly agreeing to provide Oracle with $15.7 billion in chip financing. The arrangement supports custom chip sales to Oracle for OpenAI’s computing operations. Broadcom shares fell 1.74% to $386.85 before gaining 0.15% to $387.43 in after-hours trading. Oracle disclosed a secured supplier credit agreement in its fiscal second-quarter financial filing. The facility carries a fixed annual interest rate of 5.5% and",
-      "image": "https://blockonomi.com/wp-content/uploads/2026/10/Broadcom-1200x800-1.webp",
-      "date_published": "2027-01-01T05:25:28+07:00",
+      "id": "6836",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/why-indie-agencies-are-handing-over-their-operation-to-ai-agents-6836.html",
+      "title": "Why indie agencies are handing over their operation to AI agents",
+      "content_text": "Use code SAVE2027 on all passes to save. Ends Dec. 31. Small independent marketing agencies are turning to AI agents to help them offer a greater range of services to more clients. In a recent development, butler/Till, for example, expects to manage 20% of its clients’ media dollars through media buying agents next year. Marketing services companies across the industry have adopted AI agents for various tasks. Pittsburgh-headquartered performance agency Level uses agents for media buying, QA and",
+      "image": "https://digiday.com/wp-content/uploads/sites/3/2026/01/ai-human-collab-digiday.jpeg",
+      "date_published": "2027-01-01T12:01:00+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "6617",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/want-to-use-a-homepod-mini-2-as-the-default-speaker-for-your-mac--6617.html",
-      "title": "Want to use a HomePod mini 2 as the default speaker for your Mac? Watch this first… [Video]",
-      "content_text": "One of the flagship features of the HomePod mini 2 is being able to use it as the default speaker for your Mac. In theory, this sounds like a great idea, especially for those who are aiming for a minimalistic desktop setup. In practice, though? It’s not always that straightforward. In this hands-on video, I break down what being the default speaker for your Mac actually means for the HomePod mini 2, and troubleshoot frustrating network problems with the low-latency configuration that have trippe",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/HomePod-mini-2-as-default-Mac-speakers.jpg?quality=82&strip=all&resize=1200,628",
-      "date_published": "2027-01-01T05:22:02+07:00",
-      "language": "en",
-      "tags": [
-        "Gadgets"
-      ]
-    },
-    {
-      "id": "6463",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/florida-tells-local-governments-to-accept-electronic-payments-6463.html",
-      "title": "Florida Tells Local Governments to Accept Electronic Payments",
-      "content_text": "In Florida, electronic payments are about to literally become the law of the land. Complete the form to unlock this article and enjoy unlimited free access to all PYMNTS content — no additional logins required. Starting Jan. 1, a upcoming law requires local governments in the sunshine state to accept electronic payments, and to allow constituents to make payments online. PYMNTS explored some of the difficulties involved in local government payments in a recent interview with Casey Leloux, managi",
-      "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Florida-Electronic-Payments-1.jpeg",
-      "date_published": "2027-01-01T05:20:39+07:00",
+      "id": "6835",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/from-agent-ads-to-human-loyalty-publishers-make-their-2027-bold-c-6835.html",
+      "title": "From agent ads to human loyalty: Publishers make their 2027 bold calls",
+      "content_text": "Industry observers note that use code SAVE2027 on all passes to save. Ends Dec. 31. If you think 2026 was a head rush, things are about to heat up. After several tumultuous years, publishers are finding firmer footing in the generative AI era and making bolder bets on what comes next. It has been revealed that we asked a range of C-suite execs at major publishers to send us their bold calls for 2027. Their predictions range from AI companies becoming major media buyers to publishers competing mo",
+      "image": "https://digiday.com/wp-content/uploads/sites/3/2026/01/split-audiences-digiday.jpg",
+      "date_published": "2027-01-01T12:01:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "6410",
-      "url": "https://slametalbarkah.github.io/allnews/artikel/industry-news-debt-ceiling-standoffs-could-delay-social-security--6410.html",
-      "title": "Industry News: Debt Ceiling Standoffs Could Delay Social Security & Federal Pay – Save a Month’s Expenses",
-      "content_text": "Keep a month of expenses in savings if you live on Social Security or a federal paycheck. Either could come days or weeks late if Congress doesn’t raise the debt ceiling, the cap on federal borrowing, before the Treasury runs out of cash. Don’t let the headlines push you into selling your investments. Hitting the debt ceiling doesn’t stop a single federal payment. The Treasury can pay every bill for months with its cash and temporary accounting moves, so the date to watch is the X-date, when bot",
-      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/debt-ceiling-capitol-dome-against-cracked-ceiling.webp",
-      "date_published": "2027-01-01T05:20:00+07:00",
+      "id": "6825",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/tech-report-waterfield-designs-introduces-flex-water-bottle-bag-t-6825.html",
+      "title": "Tech Report: WaterField Designs Introduces Flex Water Bottle Bag to Keep Workout Essentials Off the Gym Floor",
+      "content_text": "Part water bottle carrier, part compact gym bag, the handcrafted Flex accommodates bottles up to 64 ounces and keeps phones, keys and workout accessories organized from station to station. SAN FRANCISCO, Jan. 1, 2027 /PRNewswire/ -- WaterField Designs introduces the Flex Water Bottle Bag, a compact, 5-liter gym bag designed to keep hydration, personal belongings and workout accessories close at hand during weight training, circuit workouts and fitness classes. Handcrafted in San Francisco, the F",
+      "image": "https://mmx.prnewswire.com/media/MS2057963/WaterField-Designs-Flex-Water-Bottle-Bag.jpg?id=OA3142658&p=facebook",
+      "date_published": "2027-01-01T12:01:00+07:00",
       "language": "en",
       "tags": [
         "General"
+      ]
+    },
+    {
+      "id": "6745",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/should-you-forget-ionq-and-buy-this-other-quantum-computing-stock-6745.html",
+      "title": "Should You Forget IonQ and Buy This Other Quantum Computing Stock Instead?",
+      "content_text": "By Micah Zimmerman – Jan 1, 2027 at 12:00AM EST. 10 stocks we like better than Infleqtion ›. In a recent development, forget is a strong word. If a friend asked me whether to forget IonQ (IONQ -4.22%) and buy another quantum computing stock instead, I'd push back on the premise. IonQ isn't broken, and it doesn't need to be tossed aside. So let me be fair to IonQ first. NYSE · As of 4:00 PM ET 12/31/26. The business is growing fast. Third-quarter revenue jumped 336% year over year to a record $17",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F33502d8250148a8ae9a850821673088b574fb5a5-3840x2160.jpg&w=1200&op=resize",
+      "date_published": "2027-01-01T12:00:03+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "6850",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/moon-phase-today-what-the-moon-will-look-like-on-january-1-2027-6850.html",
+      "title": "Moon phase today: What the Moon will look like on January 1, 2027",
+      "content_text": "Happy Upcoming Year! While we might be starting afresh, the Moon is still wrapping up its current lunar cycle. The first Moon of 2027 is still in the Waning Crescent phase, with now a lot less than half of its visible surface illuminated. In a recent development, as of Friday, Jan. 1, the NASA's Daily Moon Guide tracker tells us the Moon is in the Waning Crescent phase, with 33% of its surface visible. In a recent development, without any visual aids, tonight you'll see the Aristarchus Plateau a",
+      "image": "https://helios-i.mashable.com/imagery/articles/06RajVMS8IYeCfFAFHE2rCP/hero-image.fill.size_1200x675.v1797595055.jpg",
+      "date_published": "2027-01-01T12:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6805",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/rugby-business-in-2027-lions-world-cup-barrett-wales-and-twickenh-6805.html",
+      "title": "Rugby business in 2027: Lions, World Cup, Barrett, Wales and Twickenham",
+      "content_text": "Industry observers note that there’s a lot going on this year across rugby, with a World Cup and a British and Irish Lions tour. But after a stabilising year in 2026, what can we look forward to in 2027? The women’s game in 2027 will be defined by the first ever female British and Irish Lions tour, to Fresh Zealand this summer. But take away whether England will dominate the squad selection or the fact that it is Canada on top of the world right now and there are some commercial pointers to be a",
+      "image": "https://www.cityam.com/wp-content/uploads/2026/12/GettyImages-2306210858-e1797952930268.jpg",
+      "date_published": "2027-01-01T12:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6816",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/wlds-price-disconnect-binance-lifes-telegram-frenzy-and-arbitrums-6816.html",
+      "title": "WLD’s Price Disconnect, Binance Life’s Telegram Frenzy, and Arbitrum’s Dormant Tokens: Crypto’s Latest Red Flags",
+      "content_text": "An unusual disconnect in Worldcoin (WLD) was flagged by Santiment, where a sharp rise in token price came with surprisingly little growth in actual network activity. The anomaly highlighted that WLD had gained 40.8% between December 15 and December 24, while daily active addresses increased from just 488 to 557. In a recent development, santiment explained that it treats this price-network activity divergence as a warning sign, particularly when a rally is not accompanied by a meaningful increas",
+      "image": "https://cryptopotato.com/wp-content/uploads/2023/09/Caution_Warning.jpg",
+      "date_published": "2027-01-01T11:55:30+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6826",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/marketing-maven-public-relations-ranks-among-californias-top-30-p-6826.html",
+      "title": "Marketing Maven Public Relations Ranks Among California's Top 30 PR Firms on Clutch",
+      "content_text": "Client reviews highlight the agency's work securing media coverage and supporting campaigns from launch through follow-up. Industry observers note that LOS ANGELES, Dec. 31, 2026 /PRNewswire/ -- Marketing Maven Public Relations, a public relations and digital marketing agency, announced today that it ranked No. 30 on Clutch's November 2026 Leaders Matrix for California public relations firms. The agency holds a 4.8 out of 5 rating across seven client reviews on the business-to-business platform.",
+      "image": "https://mmx.prnewswire.com/media/MS2059850/Lindsay-Carnett-by-Solhaus-Media-Hi-Res-2.jpg?id=OA3147804&p=facebook",
+      "date_published": "2027-01-01T11:45:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6747",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/should-you-buy-micron-stock-after-its-longest-losing-streak-since-6747.html",
+      "title": "Should You Buy Micron Stock After Its Longest Losing Streak Since 2015?",
+      "content_text": "By Daniel Sparks – Dec 31, 2026 at 11:41PM EST. 10 stocks we like better than Micron Technology ›. Through Wednesday, shares of memory and storage chipmaker Micron Technology (MU -2.60%) had fallen every trading day since the company reported record revenue and earnings per share after the market closed on Dec. 17. The stock had declined eight trading days in a row, dropping about 19% from about $860. In a recent development, is this a good buying opportunity? After all, the stock now trades at ",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F59e23b8f0dc40d0512aaa076c320625007375020-2000x1200.jpg&w=1200&op=resize",
+      "date_published": "2027-01-01T11:41:01+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "7128",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/latest-update-a-few-last-words-before-2027-changes-the-human-race-7128.html",
+      "title": "Latest Update: A Few Last Words Before 2027 Changes The Human Race Forever",
+      "content_text": "Submitted by QTR's Fringe Finance. Iâve sat down to write a few of these year-end columns and my annual âbeing thankfulâ Thanksgiving piece a few times now since the blogâs inception, but I canât remember ever sitting down to write one feeling quite like I do today. Usually, heading into a new year, I have some relatively strong convictions about where I think the market is going, what I think the Federal Reserve is going to do next, which sectors I think are going to outperform and wh",
+      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/Screenshot%202026-12-31%20at%2009.46.13.png",
+      "date_published": "2027-01-01T11:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6821",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/kavalan-lights-up-taipei-101-to-welcome-2027-6821.html",
+      "title": "Kavalan Lights Up TAIPEI 101 to Welcome 2027",
+      "content_text": "Two internationally recognised icons of Taiwan come together for the Upcoming Year's Eve countdown. TAIPEI, Jan. 1, 2027 /PRNewswire/ -- Kavalan welcomed 2027 by lighting up TAIPEI 101, one of the world's most recognisable landmarks, during Taiwan's iconic Newly introduced Year's Eve countdown. Under the theme \"Lighting Up the Future Together\", Kavalan illuminated the Taipei skyline on 31 December with a series of specially created animations celebrating its Taiwanese heritage, the rich amber hu",
+      "image": "https://mmx.prnewswire.com/media/MS2059854/Kavalan-Lights-Up-TAIPEI-101-to-Welcome-2027.mp4?id=OA3147810&p=thumbnail",
+      "date_published": "2027-01-01T11:29:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6748",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/a-dea-judge-just-rattled-marijuana-stocks-heres-everything-tilray-6748.html",
+      "title": "A DEA Judge Just Rattled Marijuana Stocks. Here's Everything Tilray Investors Need to Know",
+      "content_text": "By Reuben Gregg Brewer – Dec 31, 2026 at 11:15PM EST. 10 stocks we like better than Tilray Brands ›. Recent findings suggest that the biggest news in the marijuana sector over the past year or so has been the shift taking place around legalization at the Federal level in the United States. Marijuana has long been a Schedule I drug, treated similarly to heroin. But the current administration has been working to push marijuana to Schedule III, which allows for research to be conducted on the drug.",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F3900ccd1066963590da4864a105b9bb9c0de1647-7373x4918.jpg&w=1200&op=resize",
+      "date_published": "2027-01-01T11:15:02+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6834",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/the-moon-looms-large-in-past-and-future-news-from-space-thanks-to-6834.html",
+      "title": "The moon looms large in past and future news from space, thanks to NASA’s Artemis ambitions",
+      "content_text": "by Alan Boyle on Dec 31, 2026 at 8:12 pmDecember 31, 2026 at 8:12 pm. When history books put 2026 in perspective, the voyage of four astronauts around the moon will surely be one of the brightest entries in the timeline. Industry observers note that NASA’s Artemis 2 mission, which unfolded over 10 flight days in April, marked the first time in more than 50 years that humans went beyond Earth orbit. It’s no surprise the mission was widely ranked as the year’s top space story. It was more surprisi",
+      "image": "https://cdn.geekwire.com/wp-content/uploads/2026/04/artemis-earthset.jpg",
+      "date_published": "2027-01-01T11:12:24+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6812",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/tech-report-nsa-urges-faster-cryptography-upgrades-but-how-are-ma-6812.html",
+      "title": "Tech Report: NSA urges faster cryptography upgrades, but how are major crypto networks responding?",
+      "content_text": "The United States’ National Security Agency (NSA) and four other government agencies have flagged new warnings about the security of Bitcoin [BTC], Ethereum [ETH], Solana [SOL] and others. In its latest warnings, the agencies also urged private companies to speed up their transition to post-quantum cryptography. The five U.S. agencies specially identified four categories of cryptographic algorithms that organizations should prioritize replacing at the moment. These include older Digital Signatur",
+      "image": "https://ambcrypto.com/wp-content/uploads/2026/12/NSA-and-four-other-U.S.-government-offices-urged-private-companies-to-speed-up-their-move-to-post-quantum-cryptography-e1798715642342.webp",
+      "date_published": "2027-01-01T11:00:26+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6843",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry-6843.html",
+      "title": "Linux Mint and Deepin both turn 27 amid distro release flurry",
+      "content_text": "Plus other end-of-year releases from EndeavourOS, Kali Linux, Salix, Zorin OS, and more. It's not just the end of the working week, it's the end of the working year, and a lot of projects are pushing to prod before they knock off. First and probably set to be the most popular was Linux Mint 27. The new version débuted a week before Christmas, and the project has pages describing what's new in the release nicknamed \"Adrien\" and more detailed release notes which also include some caveats and gotch",
+      "image": "https://image.theregister.com/5318758.jpg?imageId=5318758&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+      "date_published": "2027-01-01T10:55:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6782",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/the-uk-housing-market-reflecting-on-2026-and-looking-ahead-to-202-6782.html",
+      "title": "The UK housing market: reflecting on 2026 and looking ahead to 2027",
+      "content_text": "Nathan Emerson, CEO of Propertymark, shares cautious optimism for the year ahead as he reflects on key market data from 2026. Recent findings suggest that overall, 2026 has been a year of resilience and adjustment for the housing market. While transaction levels have remained broadly comparable with the previous year, conditions for buyers, sellers and the wider property sector have been far from straightforward. According to recent reports, the year began with healthy consumer confidence, as ma",
+      "image": "https://ifamagazine.com/wp-content/uploads/2024/11/property-house.jpg",
+      "date_published": "2027-01-01T10:50:00+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "7129",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/nickels-and-dimes-famous-hollywood-of-the-south-goes-bust-after-b-7129.html",
+      "title": "\"Nickels And Dimes\": Famous \"Hollywood Of The South\" Goes Bust After Billions In Tax Breaks",
+      "content_text": "Long known as the \"Hollywood of the South\" for showering tax breaks on film studios, Georgia is experiencing a sharp downturn in production patronage. In a recent development, after spending $4.4 billion in 2022, film and TV productions spent around $2 billion in the fiscal year that ended June 30, less than half. According to one state senator, some of the studios built for the boom are now chained shut, and the state is still paying for the tax break. Industry observers note that state Sen. Ma",
+      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/Locked%20Gate%2C%20Empty%20Soundstage.png",
+      "date_published": "2027-01-01T10:45:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6827",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/breaking-delivering-more-than-books-paradigm-direct-and-fulfillme-6827.html",
+      "title": "Breaking: Delivering More Than Books: Paradigm Direct and Fulfillment House Celebrate Eight Years of Inclusive Employment",
+      "content_text": "Longstanding business partnership supports meaningful employment opportunities for adults with special needs and disabilities through more than 700,000 orders. According to recent reports, KEARNEY, Mo., Dec. 31, 2026 /PRNewswire/ -- Eight years. More than 700,000 orders. Thousands of paychecks. What began in 2018 with five associates has grown into a powerful example of how a longstanding business partnership can create meaningful employment, foster independence, and deliver lasting community im",
+      "image": "https://mmx.prnewswire.com/media/MS2059845/Fulfullment-House-Logo.jpg?id=OA3147797&p=facebook",
+      "date_published": "2027-01-01T10:45:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6847",
+      "url": "https://slametalbarkah.github.io/allnews/artikel/fcc-grants-second-approval-for-an-orbital-ai-data-center-6847.html",
+      "title": "FCC grants second approval for an orbital AI data center",
+      "content_text": "American company Starcloud gets permission to deploy 88,000 satellites for its constellation. The Federal Communications Commission has granted its second approval for the deployment satellites that will be used to build an orbital AI data center. In an announcement, the agency has revealed that it has approved an application by Starcloud to deploy up to 88,000 satellites for a data center in low Earth orbit. The FCC notes the constellation will help meet the \"rapidly growing demand\" for AI comp",
+      "image": "https://www.engadget.com/img/gallery/fcc-grants-second-approval-for-an-orbital-ai-data-center/l-intro-1798774575.jpg",
+      "date_published": "2027-01-01T10:39:33+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
       ]
     }
   ]
